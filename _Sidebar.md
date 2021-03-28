@@ -19,7 +19,7 @@
 
 * [Yunus Emre Topal](https://github.com/bounswe/2021SpringGroup1/wiki/Yunus-Emre-Topal)
 
-<strike>Osman Aka</strike>
+* <strike>Osman Aka</strike>
 
 </details>
 
