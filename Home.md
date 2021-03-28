@@ -26,8 +26,12 @@ We are a group of 9 students gathered for the course CMPE352: Fundamentals of So
 
 <strike>Osman Aka</strike>
 
-## 📱Communication Channels
+## 💯 Personal Efforts
+You can access our weekly personal assessments on our [wiki pages](https://github.com/bounswe/2021SpringGroup1/wiki/Home/_edit#group-members).
+
+## 📱Communication
 We have a slack channel!
+
 ## 🗉Meeting Notes
 [Meeting 1](https://github.com/bounswe/2021SpringGroup1/wiki/Meeting-1)
 ## 
