@@ -7,7 +7,7 @@ We are a group of 9 students gathered for the course CMPE352: Fundamentals of So
 ## Group Members
 <strike>Osman Aka</strike>
 
-[Elif Akalın](www.google.com)
+[Elif Akalın](Elif Akalın)
 
 [Berke Argın](www.google.com)
 
