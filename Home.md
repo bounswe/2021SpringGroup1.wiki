@@ -5,7 +5,6 @@ We are a group of 9 students gathered for the course CMPE352: Fundamentals of So
 ![About Us](https://user-images.githubusercontent.com/60771978/112765004-cb07da80-9013-11eb-9c23-075fbcdc382c.jpeg)
 
 ## Group Members
-<strike>Osman Aka</strike>
 
 [Elif Akalın](https://github.com/bounswe/2021SpringGroup1/wiki/Elif-Akal%C4%B1n)
 
@@ -24,6 +23,8 @@ We are a group of 9 students gathered for the course CMPE352: Fundamentals of So
 [Bilal Tekin](https://github.com/bounswe/2021SpringGroup1/wiki/Bilal-Tekin)
 
 [Yunus Emre Topal](https://github.com/bounswe/2021SpringGroup1/wiki/Yunus-Emre-Topal)
+
+<strike>Osman Aka</strike>
 
 ## Communication Channels
 We have a slack channel!
