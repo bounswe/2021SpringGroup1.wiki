@@ -4,7 +4,12 @@ I am a computer engineering student from Boğaziçi University and this is my pe
 
 ## Contact
 You can contact me via:
-* My email: <a href="mailto:emretopal20@gmail.com">emretopal20@gmail.com</a>
+* Email: <a href="mailto:emretopal20@gmail.com">emretopal20@gmail.com</a>
 * My [GitHub](https://github.com/yunus-topal) account
+* My [LinkedIn](https://www.linkedin.com/in/yunus-emre-topal-a89478194/?locale=en_US) account
 
 # Time Tracking
+## Week 1
+* Attended our first meeting
+* Added a repository on our Favorite Github Repositories
+* Write down these very first letters on my personal page.
