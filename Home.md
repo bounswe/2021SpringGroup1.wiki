@@ -27,7 +27,7 @@ We are a group of 9 students gathered for the course CMPE352: Fundamentals of So
 <strike>Osman Aka</strike>
 
 ## 💯 Personal Efforts
-You can access our weekly personal assessments on our [wiki pages](#group-members).
+You can access our weekly personal assessments on our [wiki pages](https://github.com/bounswe/2021SpringGroup1/wiki#-group-members).
 
 ## 📱 Communication
 Our meeting plans can be accessed [here](https://github.com/bounswe/2021SpringGroup1/wiki/Schedule)
