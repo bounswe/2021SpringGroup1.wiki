@@ -28,5 +28,5 @@ We are a group of 9 students gathered for the course CMPE352: Fundamentals of So
 ## Communication Channels
 We have a slack channel!
 ## Meeting Notes
-[Meeting 1](www.google.com)
+[Meeting 1](https://github.com/bounswe/2021SpringGroup1/wiki/Meeting-1)
 ## 
