@@ -5,10 +5,10 @@ Hi, I am Cem. I am an EE Major, CMPE Minor at Bogazici University.
 
 ## Skills
 * C/C++
+* ROS
 * Python
 * Java
 * Matlab/Octave
-* Java
 * HTML/CSS
 * VHDL/Verilog
 
