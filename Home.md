@@ -1,10 +1,10 @@
 # Welcome to CMPE 352 Group 1 Wiki!
-## 📷About Us
+## 📷 About Us
 We are a group of 9 students gathered for the course CMPE352: Fundamentals of Software Engineering. In this course, we will learn how to function as a team of software developers and develop software together. 
 
 ![About Us](https://user-images.githubusercontent.com/60771978/112765004-cb07da80-9013-11eb-9c23-075fbcdc382c.jpeg)
 
-## 👤Group Members
+## 👤 Group Members
 
 [Elif Akalın](https://github.com/bounswe/2021SpringGroup1/wiki/Elif-Akal%C4%B1n)
 
@@ -29,9 +29,16 @@ We are a group of 9 students gathered for the course CMPE352: Fundamentals of So
 ## 💯 Personal Efforts
 You can access our weekly personal assessments on our [wiki pages](https://github.com/bounswe/2021SpringGroup1/wiki#group-members).
 
-## 📱Communication
-We have a slack channel!
+## 📱 Communication
+Our meeting plans can be accessed [here](https://github.com/bounswe/2021SpringGroup1/wiki/Schedule)
 
-## 🗉Meeting Notes
-[Meeting 1](https://github.com/bounswe/2021SpringGroup1/wiki/Meeting-1)
-## 
+## 🗉 Meeting Notes
+You can access our meeting details and notes below. 
+
+* [Meeting Notes 1 (28.03.2020)](https://github.com/bounswe/2021SpringGroup1/wiki/Meeting-1)
+
+##  🔍 Favorite Github Repositories
+[These](https://github.com/bounswe/2021SpringGroup1/wiki/Favorite-Repos) are some of the github repos that we liked.
+
+## 🕐 Git version management system
+To efficiently use github, we first familiarized ourselves with git. [These](https://github.com/bounswe/2021SpringGroup1/wiki/Git-Guides) are some of our favorite informative sources.
