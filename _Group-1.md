@@ -1,0 +1,33 @@
+ <details>
+ <summary> 👤 Group Members</summary>  
+
+* [Elif Akalın](https://github.com/bounswe/2021SpringGroup1/wiki/Elif-Akal%C4%B1n)
+
+* [Berke Argın](https://github.com/bounswe/2021SpringGroup1/wiki/Berke-Arg%C4%B1n)
+
+* [Hakan Balık](https://github.com/bounswe/2021SpringGroup1/wiki/Hakan-Bal%C4%B1k)
+
+* [Emrah Doğan](https://github.com/bounswe/2021SpringGroup1/wiki/Emrah-Do%C4%9Fan)
+
+* [Muhammed Göktepe](https://github.com/bounswe/2021SpringGroup1/wiki/Muhammed-G%C3%B6ktepe)
+
+* [Cem Kaya](https://github.com/bounswe/2021SpringGroup1/wiki/Cem-Kaya)
+
+* [Emir Hıfsı Öztoprak](https://github.com/bounswe/2021SpringGroup1/wiki/Emir-H%C4%B1fs%C4%B1-%C3%96ztoprak)
+
+* [Bilal Tekin](https://github.com/bounswe/2021SpringGroup1/wiki/Bilal-Tekin)
+
+* [Yunus Emre Topal](https://github.com/bounswe/2021SpringGroup1/wiki/Yunus-Emre-Topal)
+
+<strike>Osman Aka</strike>
+
+</details>
+
+### 📜 Project Plan
+* [Communication Plan](https://github.com/bounswe/2021SpringGroup1/wiki/Schedule)
+
+### 🗉 Meeting Notes
+* [Meeting Notes 1 (28.03.2020)](https://github.com/bounswe/2021SpringGroup1/wiki/Meeting-1)
+
+### 🔍 Favorite Github Repositories
+* [Our Favorites](https://github.com/bounswe/2021SpringGroup1/wiki/Favorite-Repos)
