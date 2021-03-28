@@ -7,7 +7,7 @@ We are a group of 9 students gathered for the course CMPE352: Fundamentals of So
 ## Group Members
 <strike>Osman Aka</strike>
 
-[Elif Akalın](Elif Akalın)
+[Elif Akalın](https://github.com/bounswe/2021SpringGroup1/wiki/Elif-Akal%C4%B1n)
 
 [Berke Argın](www.google.com)
 
