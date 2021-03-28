@@ -1,10 +1,10 @@
 # Welcome to CMPE 352 Group 1 Wiki!
-## About Us
+## 📷About Us
 We are a group of 9 students gathered for the course CMPE352: Fundamentals of Software Engineering. In this course, we will learn how to function as a team of software developers and develop software together. 
 
 ![About Us](https://user-images.githubusercontent.com/60771978/112765004-cb07da80-9013-11eb-9c23-075fbcdc382c.jpeg)
 
-## Group Members
+## 👤Group Members
 
 [Elif Akalın](https://github.com/bounswe/2021SpringGroup1/wiki/Elif-Akal%C4%B1n)
 
@@ -26,8 +26,8 @@ We are a group of 9 students gathered for the course CMPE352: Fundamentals of So
 
 <strike>Osman Aka</strike>
 
-## Communication Channels
+## 📱Communication Channels
 We have a slack channel!
-## Meeting Notes
+## 🗉Meeting Notes
 [Meeting 1](https://github.com/bounswe/2021SpringGroup1/wiki/Meeting-1)
 ## 
