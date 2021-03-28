@@ -9,21 +9,21 @@ We are a group of 9 students gathered for the course CMPE352: Fundamentals of So
 
 [Elif Akalın](https://github.com/bounswe/2021SpringGroup1/wiki/Elif-Akal%C4%B1n)
 
-[Berke Argın](www.google.com)
+[Berke Argın](https://github.com/bounswe/2021SpringGroup1/wiki/Berke-Arg%C4%B1n)
 
-[Hakan Balık](www.google.com)
+[Hakan Balık](https://github.com/bounswe/2021SpringGroup1/wiki/Hakan-Bal%C4%B1k)
 
-[Emrah Doğan](www.google.com)
+[Emrah Doğan](https://github.com/bounswe/2021SpringGroup1/wiki/Emrah-Do%C4%9Fan)
 
-[Muhammed Göktepe](www.google.com)
+[Muhammed Göktepe](https://github.com/bounswe/2021SpringGroup1/wiki/Muhammed-G%C3%B6ktepe)
 
-[Cem Kaya](www.google.com)
+[Cem Kaya](https://github.com/bounswe/2021SpringGroup1/wiki/Cem-Kaya)
 
-[Emir Hıfsı Öztoprak](www.google.com)
+[Emir Hıfsı Öztoprak](https://github.com/bounswe/2021SpringGroup1/wiki/Emir-H%C4%B1fs%C4%B1-%C3%96ztoprak)
 
-[Bilal Tekin](www.google.com)
+[Bilal Tekin](https://github.com/bounswe/2021SpringGroup1/wiki/Bilal-Tekin)
 
-[Yunus Emre Topal](www.google.com)
+[Yunus Emre Topal](https://github.com/bounswe/2021SpringGroup1/wiki/Yunus-Emre-Topal)
 
 ## Communication Channels
 We have a slack channel!
