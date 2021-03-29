@@ -4,6 +4,6 @@ I'm Elif Akalın. I'm a Computer Engineering student in Boğaziçi University. T
 ## Contact
 
 * [LinkedIn](https://www.linkedin.com/in/elifakalin/)
-* [Github](https://github.com/elxif)
+* [GitHub](https://github.com/elxif)
 * [elifnurakalin@gmail.com](mailto:elifnurakalin@gmail.com)
 
