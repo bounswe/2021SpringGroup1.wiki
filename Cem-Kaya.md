@@ -1,7 +1,7 @@
 ![cem](https://user-images.githubusercontent.com/60771978/112768032-99e2d680-9022-11eb-82c3-90baf7eb0684.jpeg)
 
 ## About Me
-Hi, I am Cem. I am an EE Major, CMPE Minor at Bogazici University.
+Hi, I am Cem. I am a senior EE Major, CMPE Minor at Bogazici University.
 
 ## Skills
 * C/C++
@@ -16,4 +16,52 @@ Hi, I am Cem. I am an EE Major, CMPE Minor at Bogazici University.
 cem.kaya1@boun.edu.tr
 
 ## Weekly Assessments
-Nothing Here.
+ <details> <summary> <b>Week1</b> </summary>
+  <table style="width:100%">
+  <tr>
+    <th>Task</th>
+    <th>Duration</th>
+    <th>Type of Work</th>
+  </tr>
+  <tr>
+    <td>First Meeting</td>
+    <td>30 min</td>
+    <td>Meeting</td>
+  </tr>
+  <tr>
+    <td>Weekly Meeting</td>
+    <td> 1h 15min</td>
+    <td>Meeting</td>
+  </tr>
+  <tr>
+    <td>Getting Familiar with github markdown</td>
+    <td>30min</td>
+    <td>Research</td>
+  </tr>
+  <tr>
+    <td>Looking for repositories on github</td>
+    <td>1h</td>
+    <td>Research</td>
+  </tr>
+  <tr>
+    <td>Creating The Wiki pages</td>
+    <td>2h</td>
+    <td>Documentation</td>
+  </tr>
+  <tr>
+    <td>Creating The Personal Page</td>
+    <td>30min</td>
+    <td>Documentation</td>
+  </tr>
+</table>
+<par>
+This was the first week of the course CMPE352. We got to know each other and created this repository. We assigned some tasks to individuals, and decided to assign other tasks to every member of our group. I was assigned the task of creating the wiki homepage. Firstly, I researched the github markdown. Afterwards, I created the wiki <a href='https://github.com/bounswe/2021SpringGroup1/wiki'>homepage</a>, as well as the sidebar and relevant links in the wiki homepage. I also created empty wiki pages for every member of the team for them to fill accordingly.
+</par> 
+<par>
+While researching github repositories, I could not help but notice the structure of the <a href="https://github.com/koreader/koreader/wiki">KOReader</a> repository. It had an extensive wiki that was very helpful. This wiki inspired me in my task of creating our wiki homepage.
+</par>
+ </details>
+
+
+
+
