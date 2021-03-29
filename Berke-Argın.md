@@ -12,7 +12,7 @@ Hello, I'm Berke. I am a senior student majoring in Mathematics and Computer Eng
 * berke.argin98@gmail.com
 
 # Time Tracking
-###  Week 1
+
 <details>
 <summary>Week 1</summary>
 <br>
@@ -23,6 +23,11 @@ Hello, I'm Berke. I am a senior student majoring in Mathematics and Computer Eng
 | Attended to first meeting to meet with teammates and discuss work share. | 1 hour | Meeting |
 | Edited this personal page, adding personal and contact information. | 15 min | Documentation |
 | Added 3 repositories to the [Favorite Repos ](https://github.com/bounswe/2021SpringGroup1/wiki/Favorite-Repos) page. | 10 min | Documentation |
-This week is mainly about meeting my teammates and refreshing my GitHub and Wiki syntax knowledge.
+
+This week is mainly about meeting my teammates, refreshing my GitHub and Wiki syntax knowledge and creating personal wiki page on this repository.
+
+ ### Issues 
+- [x] [Favorite Repositories](https://github.com/bounswe/2021SpringGroup1/issues/3)
+- [x] [Creating Personel Wiki Pages](https://github.com/bounswe/2021SpringGroup1/issues/2)
 
 </details>
