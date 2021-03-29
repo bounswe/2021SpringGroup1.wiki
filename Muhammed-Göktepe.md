@@ -12,3 +12,8 @@
 * Email: [goktepemuhammed@gmail.com](goktepemuhammed@gmail.com)
 * [Github](https://www.github.com/gktpmuhammed)
 * [Linkedin](https://www.linkedin.com/in/muhammed-göktepe-a961b218b/)
+# Time Tracking
+## Week 1
+* Attanded first group meeting
+* Created issues and edited some labels
+* Added a favorite Github Repository
