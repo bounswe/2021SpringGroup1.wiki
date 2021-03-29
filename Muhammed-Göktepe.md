@@ -19,3 +19,4 @@
 * Learned some basics of Github
 * Added a favorite Github Repository to [Favorite Repos](https://github.com/bounswe/2021SpringGroup1/wiki/Favorite-Repos)
 * Created [personal wiki page](https://github.com/bounswe/2021SpringGroup1/wiki/Muhammed-Göktepe)
+* It took 3-4 hours of efforts for this week.
