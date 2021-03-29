@@ -1,5 +1,5 @@
 ## Personal Information 
-Hello, I'm Berke. I am a senior student majoring in Mathematics and Computer Engineering. I mainly interested in theoretical computer science and quantum computing. I am also interested in game development and music theory.
+Hello, I'm Berke. I am a senior student majoring in Mathematics and Computer Engineering. I am mainly interested in theoretical computer science and quantum computing. I am also interested in game development and music theory.
 
 ## Skills
 * C/ C++/ C# 
