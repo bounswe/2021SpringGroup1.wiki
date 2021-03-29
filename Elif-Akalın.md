@@ -7,4 +7,3 @@ I'm Elif Akalın. I'm a Computer Engineering student in Boğaziçi University. T
 * [Github](https://github.com/elxif)
 * [elifnurakalin@gmail.com](mailto:elifnurakalin@gmail.com)
 
-"*azdan az çoktan çok gıder*" -Elıf Akalın
