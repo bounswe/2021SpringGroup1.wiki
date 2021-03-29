@@ -1,1 +1,22 @@
-Foo
+## About
+Hi, I'm Bilal from CMPE / BOUN. I'm currently working at Computer Center in Boğaziçi University and at the same time I am an entrepreneur in Tamer Capital. When someone asks me that what is your interests ? - Everything about technology.
+
+## Software Languages
+* Java
+  * Spring-MicroServices-Springboot
+* Python
+  * Django
+  * Flask
+* C++
+* Javascript
+  * Nodejs
+  * ReactNative
+  * Reactjs
+
+## Experience
+I have been working in Tamer Capital for 6 months and in Boğaziçi University Computer Center for 1.5 years.
+I have more than 50 repositories and 19 of them which are good projects are private in github.
+
+## Contact
+4teko7@gmail.com
+https://github.com/4teko7
