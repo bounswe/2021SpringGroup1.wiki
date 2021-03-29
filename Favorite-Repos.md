@@ -7,3 +7,4 @@ These are some of our favorite repositories:
 * [Free Programming books](https://github.com/EbookFoundation/free-programming-books)
 * [Coding Interview University](https://github.com/jwasham/coding-interview-university)
 * [Project Based Learning Tutorials](https://github.com/tuvtran/project-based-learning)
+* [AlphaPose](https://github.com/MVIG-SJTU/AlphaPose)
