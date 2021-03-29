@@ -6,3 +6,4 @@ These are some of our favorite repositories:
 * [Pillow](https://github.com/python-pillow/Pillow)
 * [Free Programming books](https://github.com/EbookFoundation/free-programming-books)
 * [Coding Interview University](https://github.com/jwasham/coding-interview-university)
+* [Project Based Learning Tutorials](https://github.com/tuvtran/project-based-learning)
