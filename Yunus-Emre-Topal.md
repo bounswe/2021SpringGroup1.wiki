@@ -11,5 +11,5 @@ You can contact me via:
 # Time Tracking
 ## Week 1
 * Attended our first meeting
-* Added a repository on our Favorite Github Repositories
+* Added a repository on our [Favorite Github Repositories](https://github.com/bounswe/2021SpringGroup1/wiki/Favorite-Repos)
 * Write down these very first letters on my personal page.
