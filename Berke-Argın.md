@@ -13,7 +13,7 @@ Hello, I'm Berke. I am a senior student majoring in Mathematics and Computer Eng
 
 # Time Tracking
 ###  Week 1
-* Examined [Git for Ages 4 and Up](https://www.youtube.com/watch?v=1ffBJ4sVUb4) briefly.
-* Attended to first meeting.
-* Edited this personal page.
-* Added 3 repositories to the [Favorite Repos ](https://github.com/bounswe/2021SpringGroup1/wiki/Favorite-Repos) page.
+* Examined [Git for Ages 4 and Up](https://www.youtube.com/watch?v=1ffBJ4sVUb4) briefly. (30 min)
+* Attended to first meeting. (1 hour)
+* Edited this personal page. (20 min)
+* Added 3 repositories to the [Favorite Repos ](https://github.com/bounswe/2021SpringGroup1/wiki/Favorite-Repos) page. (10 min)
