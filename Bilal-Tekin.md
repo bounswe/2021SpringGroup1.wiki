@@ -30,5 +30,5 @@ https://www.linkedin.com/bilaltekin<br/>
 ### The Week 1
 It took 3 Hours .
 1. I created my Wiki Page.
-2. We create a Communication Plan.
+2. We did our first meeting and decided on plans.
 3. I searched good repository to share with my friends. Repository is https://github.com/4teko7/awesome-python
