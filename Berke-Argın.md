@@ -1,5 +1,5 @@
 ## Personal Information 
-Hello, I'm Berke. I am a senior student majoring in Mathematics and Computer Engineering. I mainly interested in Theoretical Computer Science and Quantum Computing. I am also interested in Game Development and electronic music composition.
+Hello, I'm Berke. I am a senior student majoring in Mathematics and Computer Engineering. I mainly interested in theoretical computer science and quantum computing. I am also interested in game development and music theory.
 
 ## Skills
 * C/ C++/ C# 
@@ -10,3 +10,10 @@ Hello, I'm Berke. I am a senior student majoring in Mathematics and Computer Eng
 ## Contact
 * [GitHub](https://github.com/MrLebowski42)
 * berke.argin98@gmail.com
+
+# Time Tracking
+###  Week 1
+* Examined [Git for Ages 4 and Up](https://www.youtube.com/watch?v=1ffBJ4sVUb4) briefly.
+* Attended to first meeting.
+* Edited this personal page.
+* Added one of my favorite repository to the [Favorite Repos ](https://github.com/bounswe/2021SpringGroup1/wiki/Favorite-Repos) page.
