@@ -31,3 +31,6 @@
 
 ### 🔍 Favorite Github Repositories
 * [Our Favorites](https://github.com/bounswe/2021SpringGroup1/wiki/Favorite-Repos)
+
+### 🕐 Git as a version management system
+* [Some information on git](https://github.com/bounswe/2021SpringGroup1/wiki/Git-Guides)
