@@ -14,6 +14,8 @@
 * [Linkedin](https://www.linkedin.com/in/muhammed-göktepe-a961b218b/)
 # Time Tracking
 ## Week 1
-* Attanded first group meeting
-* Created issues and edited some labels
-* Added a favorite Github Repository
+* Attanded first group meeting in 28.03.2021
+* Created [issues](https://github.com/bounswe/2021SpringGroup1/issues) and edited some labels
+* Learned some basics of Github
+* Added a favorite Github Repository to [Favorite Repos](https://github.com/bounswe/2021SpringGroup1/wiki/Favorite-Repos)
+* Created [personal wiki page](https://github.com/bounswe/2021SpringGroup1/wiki/Muhammed-Göktepe)
