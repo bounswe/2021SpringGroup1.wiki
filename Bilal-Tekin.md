@@ -27,6 +27,7 @@ https://www.github.com/4teko7<br/>
 https://www.linkedin.com/bilaltekin<br/>
 
 ## Time Tracking
+### The Week 1
 It took 3 Hours .
 1. I created my Wiki Page.
 2. We create a Communication Plan.
