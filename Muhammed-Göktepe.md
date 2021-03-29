@@ -20,3 +20,8 @@
 * Added a favorite Github Repository to [Favorite Repos](https://github.com/bounswe/2021SpringGroup1/wiki/Favorite-Repos)
 * Created [personal wiki page](https://github.com/bounswe/2021SpringGroup1/wiki/Muhammed-Göktepe)
 * It took 3-4 hours of efforts for this week.
+* These are the issues I create;
+* [Issue1](https://github.com/bounswe/2021SpringGroup1/issues/5)
+* [Issue2](https://github.com/bounswe/2021SpringGroup1/issues/2)
+* [Issue3](https://github.com/bounswe/2021SpringGroup1/issues/1)
+* And this is the repository I found [Repo](https://github.com/bounswe/2021SpringGroup1/wiki/Favorite-Repos)
