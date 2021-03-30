@@ -8,5 +8,5 @@ These are some of our favorite repositories:
 * [Project Based Learning Tutorials](https://github.com/tuvtran/project-based-learning)
 * [AlphaPose](https://github.com/MVIG-SJTU/AlphaPose)
 * [First Contributions](https://github.com/firstcontributions/first-contributions)
-* [Awesome Python](https://github.com/4teko7/awesome-python)
+* [Awesome Python](https://github.com/vinta/awesome-python)
 
