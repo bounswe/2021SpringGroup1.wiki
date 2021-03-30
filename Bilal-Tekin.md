@@ -31,5 +31,5 @@ https://www.linkedin.com/bilaltekin<br/>
 It took 3 Hours .
 1. I created my Wiki Page.
 2. We did our first meeting and decided on plans.
-3. I searched good repository to share with my friends. Repository is https://github.com/4teko7/awesome-python <br /> -I liked a repository whose link is : https://github.com/4teko7/awesome-python
+3. I searched good repositories to share with my friends. Repository is Awesome Python <br /> -We can reach thi repository with : https://github.com/vinta/awesome-python
 This repository is very popular among developers. If we want to be an expert for the language of python, absolutely we should inspect this repository. It will show us the perfect features of python.
