@@ -1,5 +1,6 @@
 These are some of our favorite repositories:
 * [KOReader](https://github.com/koreader/koreader)
+  - This repository contains a cross-platform e-ink book reader app. It has a modular structure and supports various plugins. The readme wiki pages are very user friendly. The releases are versioned nicely, and there are instructions on how to compile from source code.
 * [Bringing-Old-Photos-Back-to-Life](https://github.com/microsoft/Bringing-Old-Photos-Back-to-Life)
 * [GPU GEMS 2D Fluid Simulation](https://github.com/Scrawk/GPU-GEMS-2D-Fluid-Simulation)
    - This repository contains 2D Fluid Simulation designed for Unity Game Engine based on [this article](https://developer.nvidia.com/gpugems/gpugems/part-vi-beyond-triangles/chapter-38-fast-fluid-dynamics-simulation-gpu). Computations are based on Navier-Stokes equations for fluid mechanics which are made on a discrete, 2D grid to simulate fluid movements on a buoyant environment. Since it uses custom shader code which enables fast, GPU based computations, it provides a very elegant and efficient fluid simulation.
