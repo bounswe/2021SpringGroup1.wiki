@@ -13,6 +13,7 @@ These are some of our favorite repositories:
 * [Coding Interview University](https://github.com/jwasham/coding-interview-university)
   - This repository is created by a self-taught Web Designer initially as a to-do list for studying Google whiteboard interview questions. It consists of a study plan and study resources for those who wants to become a software engineer and prepare for a technical interview at a software company. While it is relatively designed for beginners, it is also great for anyone who wants to review fundamental computer science concepts.
 * [Project Based Learning Tutorials](https://github.com/tuvtran/project-based-learning)
+  - This is a repository that contains many projects with different languages and concepts. For each project it contains multiple sources to study and a lot of tutorial pages and videos. It helps engineer to build his project from scratch. It shows each steps clearly for each project. To get used to software development process, one can look at this repository.
 * [AlphaPose](https://github.com/MVIG-SJTU/AlphaPose)
 * [First Contributions](https://github.com/firstcontributions/first-contributions)
 * [Awesome Python](https://github.com/vinta/awesome-python)
