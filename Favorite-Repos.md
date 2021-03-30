@@ -1,7 +1,10 @@
 These are some of our favorite repositories:
 * [KOReader](https://github.com/koreader/koreader)
   - This repository contains a cross-platform e-ink book reader app. It has a modular structure and supports various plugins. The readme wiki pages are very user friendly. The releases are versioned nicely, and there are instructions on how to compile from source code.
-* [Bringing-Old-Photos-Back-to-Life](https://github.com/microsoft/Bringing-Old-Photos-Back-to-Life)
+* [Bringing Old Photos Back to Life](https://github.com/microsoft/Bringing-Old-Photos-Back-to-Life)
+   - As you can guess from the title, this project is for recoloring and enhancing old photos so that they will look like a brand new photos. But this program is not just recoloring but also detect scratches on photos and get rid of them. And one more thing, it recognizes faces and deal with them specially.
+    That is the main reason why i picked project because i think this is super cool. But besides these features, i should mention repository desing. There is no wiki page, everything is on Readme. This might seem bad but actually Readme page is designed quite well. You can learn how to install, how tu use, what features does this program have (supported with images), what needs to be done next. So i think it is a decent Readme file and you can learn everything you want. And they could have added more labels on issues.
+    
 * [GPU GEMS 2D Fluid Simulation](https://github.com/Scrawk/GPU-GEMS-2D-Fluid-Simulation)
    - This repository contains 2D Fluid Simulation designed for Unity Game Engine based on [this article](https://developer.nvidia.com/gpugems/gpugems/part-vi-beyond-triangles/chapter-38-fast-fluid-dynamics-simulation-gpu). Computations are based on Navier-Stokes equations for fluid mechanics which are made on a discrete, 2D grid to simulate fluid movements on a buoyant environment. Since it uses custom shader code which enables fast, GPU based computations, it provides a very elegant and efficient fluid simulation.
 * [Pillow](https://github.com/python-pillow/Pillow)
