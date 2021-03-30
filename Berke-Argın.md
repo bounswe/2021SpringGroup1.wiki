@@ -30,5 +30,5 @@ This week is mainly about meeting my teammates, refreshing my GitHub and Wiki sy
  ### Issues 
 - [x] [Favorite Repositories](https://github.com/bounswe/2021SpringGroup1/issues/3)
 - [x] [Creating Personel Wiki Pages](https://github.com/bounswe/2021SpringGroup1/issues/2)
-- [X] [Adding explanation on favorite github repos] (https://github.com/bounswe/2021SpringGroup1/issues/6)
+- [X] [Adding explanation on favorite github repos](https://github.com/bounswe/2021SpringGroup1/issues/6)
 </details>
