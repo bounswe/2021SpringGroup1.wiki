@@ -8,6 +8,7 @@ These are some of our favorite repositories:
 * [GPU GEMS 2D Fluid Simulation](https://github.com/Scrawk/GPU-GEMS-2D-Fluid-Simulation)
    - This repository contains 2D Fluid Simulation designed for Unity Game Engine based on [this article](https://developer.nvidia.com/gpugems/gpugems/part-vi-beyond-triangles/chapter-38-fast-fluid-dynamics-simulation-gpu). Computations are based on Navier-Stokes equations for fluid mechanics which are made on a discrete, 2D grid to simulate fluid movements on a buoyant environment. Since it uses custom shader code which enables fast, GPU based computations, it provides a very elegant and efficient fluid simulation.
 * [Pillow](https://github.com/python-pillow/Pillow)
+  - The library provides extensive file format support, an efficient internal representation, and fairly powerful image processing capabilities. The core image library is designed for fast access to data stored in a few basic pixel formats. It should provide a solid foundation for a general image processing tool.
 * [Free Programming books](https://github.com/EbookFoundation/free-programming-books)
   - Title of the repository is self-explanatory. It provides vast pool of programming knowledge consisting books, interactive learning resources and podcasts in many languages. 
 * [Coding Interview University](https://github.com/jwasham/coding-interview-university)
