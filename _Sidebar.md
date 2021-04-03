@@ -34,3 +34,11 @@
 
 ### 🕐 Git as a version management system
 * [Some information on git](https://github.com/bounswe/2021SpringGroup1/wiki/Git-Guides)
+
+
+### ✅ System Requirements
+* [System Requirements](https://github.com/bounswe/2021SpringGroup1/wiki/System-Requirements)
+
+
+### ❓ Questions
+* [Questions](https://github.com/bounswe/2021SpringGroup1/wiki/Questions)
