@@ -48,6 +48,10 @@
 * **1.1.3 Moderating System**
     * **1.1.3.1** Communities needs moderators for group chats to prevent ill behaviour(racism, insulting, trolling etc.)
 
+* **1.1.4 Privacy System**
+    * **1.1.4.1** Users can make their profiles private or public. 
+    * **1.1.4.2** Communities can be made private or public or friends only.
+
 
 </details>
 <details>
