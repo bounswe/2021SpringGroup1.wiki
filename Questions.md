@@ -6,3 +6,5 @@
 6. In Facebook, you can set an option that will allow people to join a group if they are already member of a specific group stated by admins. Do we need to implement such feature?
 7. Do we need to implement recommendation system for just post recommending or do we need to implement user and community recommendation as well?
 8. Does this system will have "saved" or "liked" features?
+9. Group moderators can remove members from groups, but can they ban users?
+10. Do we need to implement a filtering option on group chats for swears/slurs?
