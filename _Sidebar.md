@@ -1,6 +1,6 @@
 ### 👋Welcome to the Wiki of Group 1!
 * [🏠Home](https://github.com/bounswe/2021SpringGroup1/wiki#welcome-to-cmpe-352-group-1-wiki)
-## <details>
+<details>
  <summary> 👤 Group Members</summary>  
 
 * [Elif Akalın](https://github.com/bounswe/2021SpringGroup1/wiki/Elif-Akal%C4%B1n)
