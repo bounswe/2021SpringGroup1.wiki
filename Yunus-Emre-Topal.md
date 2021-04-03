@@ -20,3 +20,8 @@ You can contact me via:
 * Attended our first meeting
 * Added a repository on our [Favorite Github Repositories](https://github.com/bounswe/2021SpringGroup1/wiki/Favorite-Repos)
 * Write down these very first letters on my personal page.
+
+## Week 2
+* Opened an [issue](https://github.com/bounswe/2021SpringGroup1/issues/6)
+* Added some links to our [GitHub information page](https://github.com/bounswe/2021SpringGroup1/wiki/Git-Guides) for this [issue](https://github.com/bounswe/2021SpringGroup1/issues/8).
+* Ranked given projects.
