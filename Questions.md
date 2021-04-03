@@ -8,3 +8,7 @@
 8. Does this system will have "saved" or "liked" features?
 9. Group moderators can remove members from groups, but can they ban users?
 10. Do we need to implement a filtering option on group chats for swears/slurs?
+11. Can users search for posts in a community with a keyword?
+12. Do we need to implement a reaction system such as “like”, “dislike”?
+13. Can users sort communities with different order such as most/least recent posts, all time/monthly/weekly most liked or disliked posts?
+14. Do we need to implement an archive system for posts so that post should not be responded anymore because it is outdated/finished ?
