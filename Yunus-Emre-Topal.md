@@ -25,3 +25,6 @@ You can contact me via:
 * Opened an [issue](https://github.com/bounswe/2021SpringGroup1/issues/6)
 * Added some links to our [GitHub information page](https://github.com/bounswe/2021SpringGroup1/wiki/Git-Guides) for this [issue](https://github.com/bounswe/2021SpringGroup1/issues/8).
 * Ranked given projects.
+* Attended group meeting on Saturday.
+* Added 10 questions on our (Questions)[https://github.com/bounswe/2021SpringGroup1/wiki/Questions] page.
+* Added 2 sections to our (User Requirements)[https://github.com/bounswe/2021SpringGroup1/wiki/System-Requirements#1-formal-requirements].
