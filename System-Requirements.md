@@ -50,7 +50,7 @@
 
 * **1.1.4 Privacy System**
     * **1.1.4.1** Users can make their profiles private or public. 
-    * **1.1.4.2** Communities can be made private or public or friends only.
+    * **1.1.4.2** Communities can be made private or public.
 
 
 </details>
