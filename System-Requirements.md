@@ -1,1 +1,96 @@
-Foo Bar Baz
+#  Comparison
+* **Facebook:** Short Description Here.
+* **Reddit:** Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam
+* **Slack:** nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam
+
+<table style="width:100%">
+  <tr>
+    <th>App</th>
+    <th>Feature1</th>
+    <th>Feature2</th>
+  </tr>
+  <tr>
+    <td>Facebook</td>
+    <td align="center">✅</td>
+    <td align="center">❌</td>
+  </tr>
+  <tr>
+    <td>Reddit</td>
+    <td align="center">❌</td>
+    <td align="center">❌</td>
+  </tr>
+  <tr>
+    <td>Slack</td>
+    <td align="center">✅</td>
+    <td align="center">❌</td>
+  </tr>
+</table>
+
+
+#  Glossary
+* **Foo:** Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam
+* **Bar:** nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam
+
+# Requirements
+## 1. Formal Requirements
+<details>
+<summary><strong>1.1 User Requirements</strong></summary> 
+
+* **1.1.1 Post System**
+
+    * **1.1.1.1 Foo**
+        * **1.1.1.1.1** Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam
+
+* **1.1.2 Recommendation System**
+    * **1.1.2.1** Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam
+    * **1.1.2.2** nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam
+
+
+</details>
+<details>
+<summary><strong> 1.2 System Requirements </strong></summary> 
+
+* **1.2.1 Web and Mobile Apps**
+    * **1.2.1.1 Web Interface**
+        * **1.2.1.1.1** Foo
+    * **1.2.1.2 iOS?**
+        * **1.2.1.2.1** Bar
+
+</details>
+
+
+
+## 2. Project Specific Requirements
+<details>
+<summary><strong> 2.1 Availability </strong></summary>
+
+* **2.1.1** Is a web interface enough? Which platforms do we target?
+
+</details>
+
+<details>
+<summary><strong> 2.2 Standards </strong></summary>
+
+* **2.2.1** Which standards to comply to?
+</details>
+
+<details>
+<summary><strong> 2.3 Privacy </strong></summary>
+
+* **2.3.1** Lorem ipsum
+
+</details>
+
+<details>
+<summary><strong> 2.4 Security </strong></summary>
+
+* **2.4.1** Passwords etc 
+
+</details>
+
+<details>
+<summary><strong> 2.5 Performance </strong></summary>
+
+* **2.5.1** Which languages do we use? Python C C++ etc 
+
+</details>
