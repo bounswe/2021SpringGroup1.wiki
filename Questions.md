@@ -1,1 +1,6 @@
-Lorem Ipsum
+1. Is there a Home page for user to see posts from his/her subscribed communities?
+2. Is there a feed page (like Instagram) to see posts from unsubscribed communities?
+3. Can users filter some subreddits/tags that they don't want to see?
+4. Can users block other users?
+5. Can users report posts/users/communities for ill behaving?
+6. In Facebook, you can set an option that will allow people to join a group if they are already member of a specific group stated by admins. Do we need to implement such feature?
