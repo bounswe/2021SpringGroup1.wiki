@@ -45,6 +45,9 @@
     * **1.1.2.1** Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam
     * **1.1.2.2** nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam
 
+* **1.1.3 Moderating System**
+    * **1.1.3.1** Communities needs moderators for group chats to prevent ill behaviour(racism, insulting, trolling etc.)
+
 
 </details>
 <details>
