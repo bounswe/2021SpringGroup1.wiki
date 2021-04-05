@@ -17,14 +17,14 @@ You can contact me via:
 
 # Time Tracking
 ## Week 1
-* Attended our first meeting
-* Added a repository on our [Favorite Github Repositories](https://github.com/bounswe/2021SpringGroup1/wiki/Favorite-Repos)
-* Write down these very first letters on my personal page.
+* Attended our first meeting (1 hour).
+* Added a repository on our [Favorite Github Repositories](https://github.com/bounswe/2021SpringGroup1/wiki/Favorite-Repos) (30 minutes research).
+* Write down these very first letters on my personal page (30 minutes).
 
 ## Week 2
 * Opened an [issue](https://github.com/bounswe/2021SpringGroup1/issues/6)
-* Added some links to our [GitHub information page](https://github.com/bounswe/2021SpringGroup1/wiki/Git-Guides) for this [issue](https://github.com/bounswe/2021SpringGroup1/issues/8).
+* Added some links to our [GitHub information page](https://github.com/bounswe/2021SpringGroup1/wiki/Git-Guides) for this [issue](https://github.com/bounswe/2021SpringGroup1/issues/8) (20 minutes research).
 * Ranked given projects.
-* Attended group meeting on Saturday.
-* Added 16 questions on our [Questions](https://github.com/bounswe/2021SpringGroup1/wiki/Questions) page.
-* Added 2 sections to our [User Requirements](https://github.com/bounswe/2021SpringGroup1/wiki/System-Requirements#1-formal-requirements).
+* Attended group meeting on Saturday (40 minutes).
+* Added 16 questions on our [Questions](https://github.com/bounswe/2021SpringGroup1/wiki/Questions) page (2 hours).
+* Added 2 sections to our [User Requirements](https://github.com/bounswe/2021SpringGroup1/wiki/System-Requirements#1-formal-requirements). 
