@@ -62,6 +62,29 @@ While researching github repositories, I could not help but notice the structure
 </par>
  </details>
 
+ <details> <summary> <b>Week2</b> </summary>
+  <table style="width:100%">
+  <tr>
+    <td>Weekly Meeting</td>
+    <td> 40min</td>
+    <td>Meeting</td>
+  </tr>
+  <tr>
+    <td>Learning Markdown Language</td>
+    <td>30min</td>
+    <td>Research</td>
+  </tr>
+  <tr>
+    <td>Designing and creating the feature requirements and questions pages</td>
+    <td>1h</td>
+    <td>Documentation</td>
+  </tr>
+</table>
+<par>
+This was the second week of the course CMPE352. We received our project details and tried to determine requirements based on the information given to us. I created the page for the system requirements <a href="https://github.com/bounswe/2021SpringGroup1/wiki/System-Requirements">here</a> , and provided the template for the page(Headers, dropdown menus, icons, tables etc.) and created an issue to remind my colleagues to populate this page.
+</par> 
+ </details>
+
 
 
 
