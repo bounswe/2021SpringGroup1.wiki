@@ -26,5 +26,6 @@ You can contact me via:
 * Added some links to our [GitHub information page](https://github.com/bounswe/2021SpringGroup1/wiki/Git-Guides) for this [issue](https://github.com/bounswe/2021SpringGroup1/issues/8) (20 minutes research).
 * Ranked given projects.
 * Attended group meeting on Saturday (40 minutes).
-* Added 16 questions on our [Questions](https://github.com/bounswe/2021SpringGroup1/wiki/Questions) page (2 hours).
+* Opened an [issue](https://github.com/bounswe/2021SpringGroup1/issues/15) about questions and assign it to myself.
+* Added 17 questions on our [Questions](https://github.com/bounswe/2021SpringGroup1/wiki/Questions) page (2 hours).
 * Added 2 sections to our [User Requirements](https://github.com/bounswe/2021SpringGroup1/wiki/System-Requirements#1-formal-requirements). 
