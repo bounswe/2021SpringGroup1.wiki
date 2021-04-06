@@ -14,3 +14,4 @@
 14. Do we need to implement an archive system for posts so that post should not be responded anymore because it is outdated/finished?
 15. There is group moderators for group chats, but is there any community moderators who can monitor posts and can remove a post?
 16. Can a community be closed by someone like a general moderator?
+17. We know that communities can arrange some events. But how will it be exactly? Can they create an event with custom fields or there will be some templates they have to use?
