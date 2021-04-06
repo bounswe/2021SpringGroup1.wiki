@@ -82,7 +82,8 @@
 <details>
 <summary><strong> 2.2 Standards </strong></summary>
 
-* **2.2.1** Which standards to comply to?
+* **2.2.1** The semantic taggings should be supported with [Wikidata.org](https://www.wikidata.org/wiki/Wikidata:Main_Page)
+* **2.2.2** The system must follow the rules of [W3C Activity Streams Standards 2.0](https://www.w3.org/TR/2015/WD-activitystreams-core-20150129/)
 </details>
 
 <details>
@@ -95,7 +96,7 @@
 <details>
 <summary><strong> 2.4 Security </strong></summary>
 
-* **2.4.1** Passwords etc 
+* **2.4.1** Usernames and e-mails must be unique for each user. 
 
 </details>
 
