@@ -38,15 +38,19 @@
 
 * **1.1.1 Post System**
 
-    * **1.1.1.1 Foo**
-        * **1.1.1.1.1** Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam
+    * **1.1.1.1** Users shall register to app by their e-mail address and password.
+        * **1.1.1.1.1** E-mail addresses of users must be unique.
+        * **1.1.1.1.2** Users shall determine a unique username.
+        * **1.1.1.1.3** Users must confirm their e-mail adresses.
 
 * **1.1.2 Recommendation System**
-    * **1.1.2.1** Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam
-    * **1.1.2.2** nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam
+    * **1.1.2.1** Application should recommend related communities by users interests and communities they follow.
+    * **1.1.2.2** Application should recommend related communities based on followed users. 
 
 * **1.1.3 Moderating System**
     * **1.1.3.1** Communities needs moderators for group chats to prevent ill behaviour(racism, insulting, trolling etc.)
+    * **1.1.3.2** Communities can change moderators by using poll when necessary. 
+    * **1.1.3.3** Moderators shall ban users if the users engage in an ill behaviour.
 
 * **1.1.4 Privacy System**
     * **1.1.4.1** Users can make their profiles private or public. 
