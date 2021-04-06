@@ -15,3 +15,4 @@
 15. There is group moderators for group chats, but is there any community moderators who can monitor posts and can remove a post?
 16. Can a community be closed by someone like a general moderator?
 17. We know that communities can arrange some events. But how will it be exactly? Can they create an event with custom fields or there will be some templates they have to use?
+18. Can users change their status?(like online/away/invisible/don’t disturb/on mobile)
