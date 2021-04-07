@@ -84,12 +84,20 @@
 <summary><strong> 1.2 System Requirements </strong></summary> 
 
 * **1.2.1 Notification**
-    * **1.2.1.1** Application notifies users when they get direct messages.
-    * **1.2.1.2** Application notifies users when there is a new post in their communities
-    * **1.2.1.3** Application notifies users when people like/dislike their posts.
-    * **1.2.1.4** Application notifies users when people comment their posts.
-    * **1.2.1.5** Application notifies users when people like/dislike comments.
-    * **1.2.1.6** Application notifies users when people comment comments.
+    * **1.2.1.1** System notifies users when they get direct messages.
+    * **1.2.1.2** System notifies users when there is a new post in their communities
+    * **1.2.1.3** System notifies users when people like/dislike their posts.
+    * **1.2.1.4** System notifies users when people comment their posts.
+    * **1.2.1.5** System notifies users when people like/dislike comments.
+    * **1.2.1.6** System notifies users when people comment comments.
+
+* **1.2.2 Recommendation**
+    * **1.2.2.1** System recommends groups to the users according to their groups
+    * **1.2.2.2** System recommends the most followed groups to the users
+    * **1.2.2.3** System recommends posts to the users according to their likes or comments.
+    * **1.2.2.4** System recommends the most followed posts to the users
+    * **1.2.2.5** System recommends users according to the users it follows.
+    * **1.2.2.6** System recommends users when people comment their posts.
 
 
 </details>
