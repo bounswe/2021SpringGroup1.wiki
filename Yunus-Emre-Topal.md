@@ -27,4 +27,4 @@ You can contact me via:
 * Ranked given projects.
 * Attended group meeting on Saturday (40 minutes).
 * Added 17 questions on our [Questions](https://github.com/bounswe/2021SpringGroup1/wiki/Questions) page (2 hours).
-* Added 2 sections to our [User Requirements](https://github.com/bounswe/2021SpringGroup1/wiki/System-Requirements#1-formal-requirements). 
+* Edited our [User Requirements](https://github.com/bounswe/2021SpringGroup1/wiki/System-Requirements#1-formal-requirements) section (1 hour). 
