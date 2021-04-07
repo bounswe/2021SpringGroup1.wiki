@@ -1,35 +1,66 @@
 #  Comparison
-* **Facebook:** A social media platform that you can add friends, join/create groups, follow/create pages and coordinate evens.
-* **Reddit:** A social media platform that you can follow other users, join/create communities you interested in and interact with other people.
-* **Slack:** nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam
+* **Facebook:** One of the most popular social media and social networking platform in the web. While it does not directly have a community based structure, it features a user-created groups system with many features.
+* **Reddit:** A bulletin-based social media platform where users can create or post on both public and private boards of specific topics.
+* **Discord:** A VolP and instant messaging platform. It features a community system in which each community is called a "server", where users can engage in chat and voice chat by joining public or private servers.
+* **Tumblr:** A social networking and microblogging platform. It supports a group blog feature where multiple users can edit or post on a single blog. Users can also chat on these shared blogs. 
+* **VK:** A social media and social networking platform mostly popular on Russia. Its structure is nearly identical to Facebook.
+* **4Chan:** A imageboard website that has no user registiration system. Its users can anonymously post images or texts in various threads of topics including maths, science, music and politics. 
 
 <table style="width:100%">
   <tr>
-    <th>App</th>
-    <th>Creating communities</th>
-    <th>Following other users</th>
-    <th>Arrangin events</th>
-    <th>Account privacy</th>
+    <th>Platform</th>
+    <th>Communities</th>
+    <th>Home page</th>
+    <th>News Feed</th>
+    <th>Multimedia Sharing</th>
+    <th>Tags </th>
+    <th>Event sharing </th>
+    <th>Privacy settings </th>
+    <th>Friends/Followers </th>
+    <th>Direct Messaging </th>
+    <th>Video Conferencing</th>
   </tr>
   <tr>
     <td>Facebook</td>
-    <td align="center">✅</td>
-    <td align="center">✅</td>
-    <td align="center">✅</td>
-    <td align="center">✅</td>
+    <td align="center">Yes</td>
+    <td align="center">Yes</td>
+    <td align="center">Yes</td>
+    <td align="center">Video, Image, GIF</td>
+    <td align="center">Yes</td>
+    <td align="center">Yes</td>
+    <td align="center">Yes</td>
+    <td align="center">Yes</td>
+    <td align="center">Yes</td>
+    <td align="center">No</td>
   </tr>
   <tr>
     <td>Reddit</td>
-    <td align="center">✅</td>
-    <td align="center">✅</td>
-    <td align="center">❌</td>
-    <td align="center">✅</td>
+    <td align="center">Yes</td>
+    <td align="center">Yes</td>
+    <td align="center">No</td>
+    <td align="center">Video, Image, GIF</td>
+    <td align="center">Yes</td>
+    <td align="center">No</td>
+    <td align="center">Yes</td>
+    <td align="center">Yes</td>
+    <td align="center">Yes</td>
+    <td align="center">No</td>
   </tr>
   <tr>
-    <td>Slack</td>
+    <td>Tumblr</td>
     <td align="center">✅</td>
     <td align="center">❌</td>
   </tr>
+  <tr>
+    <td>Discord<td>
+    <td align="center">❌</td>
+    <td align="center">❌</td>
+  </tr>
+  <tr>
+    <td>VK<td>
+    <td align="center">❌</td>
+    <td align="center">❌</td>
+  </tr> 
 </table>
 
 
