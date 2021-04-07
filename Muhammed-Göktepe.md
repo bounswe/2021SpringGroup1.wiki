@@ -15,6 +15,7 @@
 # Time Tracking
 
 <details> <summary> <b>Week1</b> </summary>
+
 * Attanded first group meeting in 28.03.2021
 * Created [issues](https://github.com/bounswe/2021SpringGroup1/issues) and edited some labels
 * Learned some basics of Github
@@ -26,6 +27,7 @@
 * [Issue2](https://github.com/bounswe/2021SpringGroup1/issues/2)
 * [Issue3](https://github.com/bounswe/2021SpringGroup1/issues/1)
 * And this is the repository I found [Repo](https://github.com/bounswe/2021SpringGroup1/wiki/Favorite-Repos)
+ </details>
 
 <details> <summary> <b>Week2</b> </summary>
   <table style="width:100%">
@@ -62,3 +64,4 @@
 </table>
 
 * I also create one [issue](https://github.com/bounswe/2021SpringGroup1/issues/16) for creating Personel Efforts page template. I advised my group members to search past years group pages. It priority is low and issue is still open. 
+ </details>
