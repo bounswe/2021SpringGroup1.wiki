@@ -1,10 +1,10 @@
 #  Comparison
 Here are several platforms that features a community system. 
 * **Facebook:** One of the most popular social media and social networking platform in the web. While it does not directly have a community based structure, it features a user-created groups system with many features.
-* **Reddit:** A bulletin-board social media platform where users can create or post on both public and private boards of specific topics.
+* **Reddit:** A social news platform where users can create or post content on both public and private communities which are called "subreddits".
 * **Discord:** A VolP and instant messaging platform. It features a community system in which each community is called a "server", where users can engage in chat and voice chat by joining public or private servers.
 * **Tumblr:** A social networking and microblogging platform. It supports a group blog feature where multiple users can edit or post on a single blog. Users can also chat on these shared blogs. 
-* **VK:** A social media and social networking platform mostly popular on Russia. Its general structure is nearly identical to Facebook.
+* **VK:** A social media and social networking platform that is mostly popular on Russia. Its general structure is nearly identical to Facebook.
 * **4Chan:** A imageboard website that has no user registration system. Its users can anonymously post images or texts in fixed threads of various topics including maths, science, music and politics. 
 
 <table style="width:100%">
@@ -103,19 +103,24 @@ Here are several platforms that features a community system.
 
 
 #  Glossary
-* **VolP:** Abbreviation for Voice over Internet Protocol, which is the general name for communication technologies for multimedia data transfer over Internet Protocols.
+* **Community:** Used in this context as online communities, which is a type of community that interacts through a digital platform.
+* **Event sharing feature:** A feature that enables posting a event announcement with location, dress code and other relative information. Also, it is common for this feature to include a poll on interest over that event.
+* **Friends/Followers feature:** A feature typically seen in social networking platforms. It enables a form of online connection between users that usually gives permission see, and comment on each of their posted contents. One important difference between friending and following someone over these networks is that the former is a mutual relationship while latter is one-sided.
+* **Imageboard:** A type of internet forum where users typically posts images with text to talk and discuss about various topics.
+* **Instant Messaging :** A type of technology that provides real time communication over internet.
+* **User:** A person that uses a digital platform.
+* **Marketplace:** Used in this context as an online platform where users can trade goods and commodities.
+* **Microblogging:** A specific type of blogging where both length and file size of a blog is substantially limited.
+* **News Feed:** A special systme where users access a accumulation of online content which are collected from several sources on the users choosing.
 * **Social Media:** Digital platforms that enables users to create and share contents with other users.
 * **Social Network:** Digital platforms where each user can find, connect and communicate with other users based on their hobbies, careers and other interests.
-* **Bulletin-board system:** nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam
-* **Instant Messaging :** A type of technology that provides real time communication over internet.
-* **Microblogging:** A specific type of blogging where both length and file size of a blog is substantially limited.
-* **Imageboard:** A type of internet forum where users typically posts images with text to talk and discuss about various topics.
 * **Tag:** A keyword that can be assigned to any kind of data that generally enables easy and fast access on it later on.
-* **News Feed:** A special systme where users access a accumulation of online content which are collected from several sources on the users choosing.
-* **Friends/Followers feature:** A feature typically seen in social networking platforms. It enables a form of online connection between users that usually gives permission see, and comment on each of their posted contents. One important difference between friending and following someone over these networks is that the former is a mutual relationship while latter is one-sided.
-* **User:** A person that uses a digital platform.
-* **Community:** Used in this context as online communities, which is a type of community that interacts through a digital platform
-* **Marketplace:** Used in this context as an online platform where users can trade goods and commodities.
+* **VolP:** Abbreviation for Voice over Internet Protocol, which is the general name for communication technologies for multimedia data transfer over Internet Protocols.
+
+
+
+
+
 # Requirements
 ## 1. Functional Requirements
 <details>
