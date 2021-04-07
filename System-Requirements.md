@@ -42,14 +42,24 @@
 <details>
 <summary><strong>1.1 User Requirements</strong></summary> 
 
-* **1.1.1 Post System**
+* **1.1.1 Account Features**
+    * **1.1.1.1** Registration
+        * **1.1.1.1.1** Users shall register to app by their e-mail address and password.
+        * **1.1.1.1.2** E-mail addresses of users must be unique.
+        * **1.1.1.1.3** Users shall determine a unique username.
+        * **1.1.1.1.4** Users must confirm their e-mail adresses.
 
-    * **1.1.1.1** Users shall register to app by their e-mail address and password.
-        * **1.1.1.1.1** E-mail addresses of users must be unique.
-        * **1.1.1.1.2** Users shall determine a unique username.
-        * **1.1.1.1.3** Users must confirm their e-mail adresses.
+    * **1.1.1.2** Changing password/username
+        * **1.1.1.2.1** Users can change their username if the username they wish to user is available.
+        * **1.1.1.2.2** If users forgot their password or just want to change it they can do it with e mail confirmation.
 
-* **1.1.2 Recommendation System**
+    * **1.1.1.3** Account Privacy
+        * **1.1.1.3.1** Users can make their profile public or private.
+        * **1.1.1.3.2** Users can accept follow requests by permission or immediately.
+        * **1.1.1.3.3** Users can block other users so those users can not see their profile/posts.
+    
+
+* **1.1.2 Recommendation Features**
     * **1.1.2.1** Application should recommend related communities by users interests and communities they follow.
     * **1.1.2.2** Application should recommend related communities based on followed users. 
 
