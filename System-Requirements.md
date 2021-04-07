@@ -62,6 +62,11 @@
     * **1.1.4.1** Users can make their profiles private or public. 
     * **1.1.4.2** Communities can be made private or public.
 
+* **1.1.5 Posting Feature**
+    * **1.1.5.1** Users can post in their communities.
+    * **1.1.5.2** Users can arrange events in their communities.
+    * **1.1.5.3** Users can comment on other members posts.
+    
 
 </details>
 <details>
