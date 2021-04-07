@@ -66,9 +66,12 @@
     * **1.1.2.5** In communities, there will be group chat for users to communicate with each other.
     * **1.1.2.6** Communities can be public or private.
 
-* **1.1.2 Recommendation Features**
+* **1.1.2 Recommendation and Searching Features**
     * **1.1.2.1** Application should recommend related communities by users interests and communities they follow.
     * **1.1.2.2** Application should recommend related communities based on followed users. 
+    * **1.1.2.3** Users can search other user accounts.
+    * **1.1.2.4** Users can search for communities.
+    * **1.1.2.5** Users can search for posts in a community.
 
 * **1.1.3 Moderating Features**
     * **1.1.3.1** Communities needs moderators for group chats to prevent ill behaviour(racism, harassing, trolling etc.)
