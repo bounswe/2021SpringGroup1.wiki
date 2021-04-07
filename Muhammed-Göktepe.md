@@ -25,3 +25,39 @@
 * [Issue2](https://github.com/bounswe/2021SpringGroup1/issues/2)
 * [Issue3](https://github.com/bounswe/2021SpringGroup1/issues/1)
 * And this is the repository I found [Repo](https://github.com/bounswe/2021SpringGroup1/wiki/Favorite-Repos)
+
+<details> <summary> <b>Week2</b> </summary>
+  <table style="width:100%">
+  <tr>
+    <th>Task</th>
+    <th>Duration</th>
+    <th>Type of Work</th>
+  </tr>
+  <tr>
+    <td>Weekly Meeting</td>
+    <td>I did not participate due to urgent problem.</td>
+    <td>Meeting</td>
+  </tr>
+  <tr>
+    <td>Inspecting meeting notes and task distribution</td>
+    <td>30min</td>
+    <td>Research</td>
+  </tr>
+  <tr>
+    <td>Searching different kind of social medias and their features</td>
+    <td>2h</td>
+    <td>Research</td>
+  </tr>
+  <tr>
+    <td>Updating user requirements and non-functional requirements in [System Requirements](https://github.com/bounswe/2021SpringGroup1/wiki/System-Requirements) page.</td>
+    <td>1h</td>
+    <td>Documentation</td>
+  </tr>
+  <tr>
+    <td>Updating Personal Page</td>
+    <td>30min</td>
+    <td>Documentation</td>
+  </tr>
+</table>
+
+* I also create one [issue](https://github.com/bounswe/2021SpringGroup1/issues/16) for creating Personel Efforts page template. I advised my group members to search past years group pages. It priority is low and issue is still open. 
