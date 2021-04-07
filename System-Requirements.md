@@ -32,7 +32,7 @@
 * **Bar:** nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam
 
 # Requirements
-## 1. Formal Requirements
+## 1. Functional Requirements
 <details>
 <summary><strong>1.1 User Requirements</strong></summary> 
 
@@ -71,7 +71,7 @@
 
 
 
-## 2. Project Specific Requirements
+## 2. Nonfunctional Requirements
 <details>
 <summary><strong> 2.1 Availability </strong></summary>
 
