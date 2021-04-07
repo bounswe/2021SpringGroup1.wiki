@@ -113,9 +113,9 @@ Here are several platforms that features a community system.
 * **Tag:** A keyword that can be assigned to any kind of data that generally enables easy and fast access on it later on.
 * **News Feed:** A special systme where users access a accumulation of online content which are collected from several sources on the users choosing.
 * **Friends/Followers feature:** A feature typically seen in social networking platforms. It enables a form of online connection between users that usually gives permission see, and comment on each of their posted contents. One important difference between friending and following someone over these networks is that the former is a mutual relationship while latter is one-sided.
-* **User: A person that uses a digital platform.**
-* **Community: Used in this context as online communities, which is a type of community that interacts through a digital platform.**
-* **Marketplace:**Used in this context as an online platform where users can trade goods and commodities.
+* **User:** A person that uses a digital platform.
+* **Community:** Used in this context as online communities, which is a type of community that interacts through a digital platform
+* **Marketplace:** Used in this context as an online platform where users can trade goods and commodities.
 # Requirements
 ## 1. Functional Requirements
 <details>
