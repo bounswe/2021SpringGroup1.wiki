@@ -61,7 +61,7 @@
 * **1.1.2 Community Features**
     * **1.1.2.1** Everyone can create a community unless it is already exists.
     * **1.1.2.2** In communities, users can share posts related to that community.
-    * **1.1.2.3** In communities, users can comment on other users posts.
+    * **1.1.2.3** In communities, users can comment and react(like/dislike) on other users posts.
     * **1.1.2.4** In communities, users can arrange events with details.
     * **1.1.2.5** In communities, there will be group chat for users to communicate with each other.
     * **1.1.2.6** Communities can be public or private.
