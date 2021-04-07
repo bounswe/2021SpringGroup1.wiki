@@ -58,25 +58,23 @@
         * **1.1.1.3.2** Users can accept follow requests by permission or immediately.
         * **1.1.1.3.3** Users can block other users so those users can not see their profile/posts.
     
+* **1.1.2 Community Features**
+    * **1.1.2.1** Everyone can create a community unless it is already exists.
+    * **1.1.2.2** In communities, users can share posts related to that community.
+    * **1.1.2.3** In communities, users can comment on other users posts.
+    * **1.1.2.4** In communities, users can arrange events with details.
+    * **1.1.2.5** In communities, there will be group chat for users to communicate with each other.
+    * **1.1.2.6** Communities can be public or private.
 
 * **1.1.2 Recommendation Features**
     * **1.1.2.1** Application should recommend related communities by users interests and communities they follow.
     * **1.1.2.2** Application should recommend related communities based on followed users. 
 
-* **1.1.3 Moderating System**
-    * **1.1.3.1** Communities needs moderators for group chats to prevent ill behaviour(racism, insulting, trolling etc.)
+* **1.1.3 Moderating Features**
+    * **1.1.3.1** Communities needs moderators for group chats to prevent ill behaviour(racism, harassing, trolling etc.)
     * **1.1.3.2** Communities can change moderators by using poll when necessary. 
-    * **1.1.3.3** Moderators shall ban users if the users engage in an ill behaviour.
-
-* **1.1.4 Privacy System**
-    * **1.1.4.1** Users can make their profiles private or public. 
-    * **1.1.4.2** Communities can be made private or public.
-
-* **1.1.5 Posting Feature**
-    * **1.1.5.1** Users can post in their communities.
-    * **1.1.5.2** Users can arrange events in their communities.
-    * **1.1.5.3** Users can comment on other members posts.
-    
+    * **1.1.3.3** Moderators can ban users if the users engage in an ill behaviour.
+    * **1.1.3.4** Moderators and community creator should put up some rules for newcomers to behave.
 
 </details>
 <details>
