@@ -80,12 +80,9 @@
 <details>
 <summary><strong> 1.2 System Requirements </strong></summary> 
 
-* **1.2.1 Community**
-    * **1.2.1.1** Each member can create a community
-    * **1.2.1.2** Each Community must have a special link
-    * **1.2.1.3** Community admins can pin a post
-    * **1.2.1.4** Community admins can drop a community members from the community.
-    * **1.2.1.5** Community admins can ban permanently a community members from the community   
+* **1.2.1 asdf **
+    * **1.2.1.1** a.sdf
+    
 
     * **1.2.1.2 iOS?**
         * **1.2.1.2.1** Bar
