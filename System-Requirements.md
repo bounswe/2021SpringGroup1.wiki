@@ -1,23 +1,29 @@
 #  Comparison
-* **Facebook:** Short Description Here.
-* **Reddit:** Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam
+* **Facebook:** A social media platform that you can add friends, join/create groups, follow/create pages and coordinate evens.
+* **Reddit:** A social media platform that you can follow other users, join/create communities you interested in and interact with other people.
 * **Slack:** nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam
 
 <table style="width:100%">
   <tr>
     <th>App</th>
-    <th>Feature1</th>
-    <th>Feature2</th>
+    <th>Creating communities</th>
+    <th>Following other users</th>
+    <th>Arrangin events</th>
+    <th>Account privacy</th>
   </tr>
   <tr>
     <td>Facebook</td>
     <td align="center">✅</td>
-    <td align="center">❌</td>
+    <td align="center">✅</td>
+    <td align="center">✅</td>
+    <td align="center">✅</td>
   </tr>
   <tr>
     <td>Reddit</td>
+    <td align="center">✅</td>
+    <td align="center">✅</td>
     <td align="center">❌</td>
-    <td align="center">❌</td>
+    <td align="center">✅</td>
   </tr>
   <tr>
     <td>Slack</td>
