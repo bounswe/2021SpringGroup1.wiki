@@ -204,7 +204,27 @@ Here are several platforms that features a community system.
 <details>
 <summary><strong> 2.3 Privacy </strong></summary>
 
-* **2.3.1** Lorem ipsum
+* **2.3.1** User Privacy
+   * **2.3.1.1** Users can choose whether their activities are public, private or followers only. (their likes/dislikes,posts, comments, the events they attended, etc.).
+   * **2.3.1.2** Users can choose whether the list of groups they are a member of is public, private or followers only.
+   * **2.3.1.3** The username and profile picture of a user are both public.
+   * **2.3.1.4** Users need to accept the privacy policy before registration.
+   * **2.3.1.5** A user can block other users. Blocked users can't see the activities of that user and also can't message them.
+
+* **2.3.2** Community Privacy
+   * **2.3.2.1** The communities can be public or private (members only).
+   * **2.3.2.2** The join requests of users to private groups must be approved by a group moderator.
+   * **2.3.2.3** Users can join public communities freely.
+   * **2.3.2.4** Only community members can share posts in a community.
+   * **2.3.2.5** Moderators can kick/ban members who engage in an ill behaviour (racism, harassing, trolling, etc.).
+
+* **2.3.3** Event Privacy
+   * **2.3.3.1** The events of a community can be public or private.
+   * **2.3.3.2** The event organisations in a community must be approved by a group moderator.
+   * **2.3.3.3** The users who will attend an event will be updated if there are any changes in the plan of that event.
+   * **2.3.3.4** The private informations of an event (meeting time, exact location, etc.) will only be shared with the attending users.
+   * **2.3.3.5** The event organisers are allowed to choose which members will attend their event.
+
 
 </details>
 
