@@ -167,6 +167,11 @@ Here are several platforms that features a community system.
     * **1.2.1.4** System notifies users when people comment their posts.
     * **1.2.1.5** System notifies users when people like/dislike comments.
     * **1.2.1.6** System notifies users when people comment comments.
+    * **1.2.1.7** System gives an option to users disallow notifications that come from
+        * **1.2.1.7.1** direct messages
+        * **1.2.1.7.2** posts
+        * **1.2.1.7.3** comments
+        * **1.2.1.7.4** like/dislike
 
 * **1.2.2 Recommendation**
     * **1.2.2.1** System recommends groups to the users according to their groups
@@ -177,10 +182,28 @@ Here are several platforms that features a community system.
     * **1.2.2.6** System recommends users when people comment their posts.
 
 * **1.2.3 Searching**
-    * **1.2.3.1** 
-    * **1.2.3.2** Users can search other user accounts.
-    * **1.2.3.3** Users can search for communities.
-    * **1.2.3.4** Users can search for posts in a community.
+    * **1.2.3.1** Users can search other user accounts.
+    * **1.2.3.2** Users can search for communities.
+    * **1.2.3.3** Users can search for posts in a community.
+    * **1.2.3.4** Users can search for location.
+
+* **1.2.4 Filtering**
+    * **1.2.4.1** System allows users to filter communities by
+        * **1.2.4.1.1** Name
+        * **1.2.4.1.2** Link
+        * **1.2.4.1.3** Number of like/dislike
+        * **1.2.4.1.4** Number of comments
+        * **1.2.4.1.5** Number of members
+        * **1.2.4.1.6** Tags
+        * **1.2.4.1.7** Location
+
+* **1.2.5 Home Page**
+    * **1.2.5.1** Search bar
+    * **1.2.5.2** Followers / Following People Tabs
+    * **1.2.5.3** Trends Tab
+    * **1.2.5.4** Communities Tab
+    * **1.2.5.5** Posts Tab
+
 
 </details>
 
