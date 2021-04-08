@@ -50,11 +50,6 @@ You can contact me via:
     <td>15 mins</td>
     <td>Documentation</td>
   </tr>
-  <tr>
-    <td>Populating our GitHub information page</td>
-    <td>30 mins</td>
-    <td>Research</td>
-  </tr>
 </table>
 
 <par>
@@ -90,9 +85,17 @@ Since it is our first meeting, there was not much task to do. We introduced ours
     <td>1 hour</td>
     <td>Documentation</td>
   </tr>
+  <tr>
+    <td>Populating our GitHub information page</td>
+    <td>30 mins</td>
+    <td>Research</td>
+  </tr>
 </table>
 We started this week by ranking candidate projects and we project 4 given to us by our instructors. Then we arrange a group meeting to discuss what to do but we didn't assign any job to anyone.
-I filled Questions page with 18 questions.
-After that i arranged our User Requirements section in Requirements page and removed some content to more appropriate sections.
+<br>
+I filled <a href="https://github.com/bounswe/2021SpringGroup1/wiki/Questions">Questions</a> page with 18 questions.
+<br>
+After that i arranged our <a href="https://github.com/bounswe/2021SpringGroup1/wiki/System-Requirements#1-functional-requirements">User Requirements</a> section in Requirements page and removed some content to more appropriate sections.
+<br>
 Also i opened 3 issues this week.
 </details>
