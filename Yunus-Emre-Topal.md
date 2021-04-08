@@ -1,3 +1,4 @@
+## About Me
 Hi, i am Yunus Emre.
 
 I am a computer engineering student from Boğaziçi University and this is my personal page for course CMPE 352. Throughout this semester i will record my contribution to our group on this page. 
@@ -9,22 +10,91 @@ I am a computer engineering student from Boğaziçi University and this is my pe
  * HTML
  * A little bit of Unity and C#
 
-## Contact
+## Contact Me
 You can contact me via:
 * Email: <a href="mailto:emretopal20@gmail.com">emretopal20@gmail.com</a>
 * My [GitHub](https://github.com/yunus-topal) account
 * My [LinkedIn](https://www.linkedin.com/in/yunus-emre-topal-a89478194/?locale=en_US) account
 
-# Time Tracking
-## Week 1
-* Attended our first meeting (1 hour).
-* Added a repository on our [Favorite Github Repositories](https://github.com/bounswe/2021SpringGroup1/wiki/Favorite-Repos) (30 minutes research).
-* Write down these very first letters on my personal page (30 minutes).
 
-## Week 2
-* Opened 3 [issues](https://github.com/bounswe/2021SpringGroup1/issues).
-* Added some links to our [GitHub information page](https://github.com/bounswe/2021SpringGroup1/wiki/Git-Guides) for this [issue](https://github.com/bounswe/2021SpringGroup1/issues/8) (20 minutes research).
-* Ranked given projects.
-* Attended group meeting on Saturday (40 minutes).
-* Added 18 questions on our [Questions](https://github.com/bounswe/2021SpringGroup1/wiki/Questions) page (2 hours).
-* Edited our [User Requirements](https://github.com/bounswe/2021SpringGroup1/wiki/System-Requirements#1-formal-requirements) section and moved some sections to System Requirements(1 hour). 
+## Weekly Assessments
+ <details> <summary> <b>Week1</b> </summary>
+  <table style="width:100%">
+  <tr>
+    <th>Task</th>
+    <th>Duration</th>
+    <th>Type of Work</th>
+  </tr>
+  <tr>
+    <td>Group Meeting</td>
+    <td>1 hour</td>
+    <td>Meeting</td>
+  </tr>
+  <tr>
+    <td>Creating Personal Page</td>
+    <td>1 hour</td>
+    <td>Documentation</td>
+  </tr>
+  <tr>
+    <td>Git Research</td>
+    <td>20 mins</td>
+    <td>Research</td>
+  </tr>
+  <tr>
+    <td>Git Repo Research</td>
+    <td>30 mins</td>
+    <td>Research</td>
+  </tr>
+  <tr>
+    <td>Favorite Repo Introduction</td>
+    <td>15 mins</td>
+    <td>Documentation</td>
+  </tr>
+  <tr>
+    <td>Populating our GitHub information page</td>
+    <td>30 mins</td>
+    <td>Research</td>
+  </tr>
+</table>
+
+<par>
+Since it is our first meeting, there was not much task to do. We introduced ourselves and decided which tasks should be done by next week. This weeks tasks trivial such as creating our personal wiki pages and documenting our favorite github repos etc.
+</par> 
+ </details>
+
+
+<details> <summary> <b>Week2</b> </summary>
+  <table style="width:100%">
+  <tr>
+    <th>Task</th>
+    <th>Duration</th>
+    <th>Type of Work</th>
+  </tr>
+  <tr>
+    <td>Group Meeting</td>
+    <td>40 mins</td>
+    <td>Meeting</td>
+  </tr>
+  <tr>
+    <td>Ranking Projects</td>
+    <td>15 mins</td>
+    <td>Research</td>
+  </tr>
+  <tr>
+    <td>Adding Questions to our Questions page</td>
+    <td>2 hours</td>
+    <td>Documentation</td>
+  </tr>
+  <tr>
+    <td>Arranging our User Requirements section</td>
+    <td>1 hour</td>
+    <td>Documentation</td>
+  </tr>
+</table>
+<par>
+We started this week by ranking candidate projects and we project 4 given to us by our instructors. Then we arrange a group meeting to discuss what to do but we didn't assign any job to anyone.
+I filled [Questions](https://github.com/bounswe/2021SpringGroup1/wiki/Questions) page with 18 questions.
+After that i arranged our [User Requirements](https://github.com/bounswe/2021SpringGroup1/wiki/System-Requirements#1-functional-requirements) section in Requirements page and removed some content to more appropriate sections.
+Also i opened 3 issues this week.
+</par> 
+ </details>
