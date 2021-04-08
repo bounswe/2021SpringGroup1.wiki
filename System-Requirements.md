@@ -19,7 +19,9 @@ Here are several platforms that features a community system.
     <th>Privacy settings </th>
     <th>Friends/Followers </th>
     <th>Direct Messaging </th>
-    <th>Video Conferencing</th>
+    <th>Recommendation System</th>
+    
+
   </tr>
   <tr>
     <td>Facebook</td>
@@ -32,7 +34,7 @@ Here are several platforms that features a community system.
     <td align="center">Yes</td>
     <td align="center">Yes</td>
     <td align="center">Yes</td>
-    <td align="center">Yes</td>
+    <td align="center">For communities and friends</td>
   </tr>
   <tr>
     <td>Reddit</td>
@@ -45,7 +47,7 @@ Here are several platforms that features a community system.
     <td align="center">Yes</td>
     <td align="center">No</td>
     <td align="center">Yes</td>
-    <td align="center">No</td>
+    <td align="center">For communities</td>
   </tr>
   <tr>
     <td>Tumblr</td>
@@ -71,7 +73,7 @@ Here are several platforms that features a community system.
     <td align="center">Yes</td>
     <td align="center">Yes</td>
     <td align="center">Yes</td>
-    <td align="center">Yes</td>
+    <td align="center">No</td>
   </tr>
   <tr>
     <td>VK</td>
@@ -84,7 +86,7 @@ Here are several platforms that features a community system.
     <td align="center">Yes</td>
     <td align="center">Yes</td>
     <td align="center">Yes</td>
-    <td align="center">No</td>
+    <td align="center">For communities and friends</td>
   </tr>
   <tr>
     <td>4Chan</td>
