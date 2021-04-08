@@ -25,7 +25,7 @@ My name is Emrah.  I'm a Computer Engineering student at Bogazici University. Th
 
 <details>
 <summary><strong> Week 2 </strong></summary>
-<b> Total time taken : 2 hours </b>  <br>
+<b> Total time taken : 4 hours </b>  <br>
 <b>Created tabs</b> <br>
 1.2.1, 1.2.1.1, 1.2.1.2, 1.2.1.3, 1.2.1.4, 1.2.1.5, 1.2.1.6, 1.2.1.7, 1.2.1.7.1,  1.2.1.7.2,  1.2.1.7.3,  1.2.1.7.4 <br>
 1.2.2, 1.2.2.1, 1.2.2.2, 1.2.2.3, 1.2.2.4, 1.2.2.5, 1.2.2.6 <br>
