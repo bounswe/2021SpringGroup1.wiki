@@ -238,7 +238,7 @@ Here are several platforms that features a community system.
 
 * **2.3.2** Community Privacy
    * **2.3.2.1** The communities can be public or private (members only).
-   * **2.3.2.2** The join requests of users to private groups must be approved by a community moderator.
+   * **2.3.2.2** The join requests of users to private communities must be approved by a community moderator.
    * **2.3.2.3** Users can join public communities freely.
    * **2.3.2.4** Only community members can share posts in a community.
    * **2.3.2.5** Moderators can kick/ban members who engage in an ill behaviour (racism, harassing, trolling, etc.).
