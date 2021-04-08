@@ -91,10 +91,8 @@ Since it is our first meeting, there was not much task to do. We introduced ours
     <td>Documentation</td>
   </tr>
 </table>
-<par>
 We started this week by ranking candidate projects and we project 4 given to us by our instructors. Then we arrange a group meeting to discuss what to do but we didn't assign any job to anyone.
-I filled [Questions](https://github.com/bounswe/2021SpringGroup1/wiki/Questions) page with 18 questions.
-After that i arranged our [User Requirements](https://github.com/bounswe/2021SpringGroup1/wiki/System-Requirements#1-functional-requirements) section in Requirements page and removed some content to more appropriate sections.
+I filled Questions page with 18 questions.
+After that i arranged our User Requirements section in Requirements page and removed some content to more appropriate sections.
 Also i opened 3 issues this week.
-</par> 
- </details>
+</details>
