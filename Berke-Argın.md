@@ -1,4 +1,4 @@
-## Personal Information 
+## About me
 Hello, I'm Berke. I am a senior student majoring in Mathematics and Computer Engineering. I am mainly interested in theoretical computer science and quantum computing. I am also interested in game development and music theory.
 
 ## Skills
@@ -7,7 +7,7 @@ Hello, I'm Berke. I am a senior student majoring in Mathematics and Computer Eng
 * Python
 * Verilog
 
-## Contact
+## Contact me
 * [GitHub](https://github.com/MrLebowski42)
 * berke.argin98@gmail.com
 
@@ -43,13 +43,15 @@ This week is mainly about meeting my teammates, refreshing my GitHub and Wiki sy
 | Researched some popular applications that have a community system. | 1 hour | Research |
 | Filled in the application comparison table in the requirements page | 2 hours | Documentation |
 | Added several entries to the glossary | 45 min | Documentation |
+| Researched for a suitable software design pattern for the project| 30 min | Research |
 
 
-This week was mainly about brainstorming and research on requirement elitication. I made some research on some mainstream applications and examined their features.
+
+This week was mainly about brainstorming and research on project requirements. I made some research on some mainstream applications and examined their features.
 
  ### Issues
-- [x] [Favorite Repositories](https://github.com/bounswe/2021SpringGroup1/issues/3)
-- [x] [Creating Personel Wiki Pages](https://github.com/bounswe/2021SpringGroup1/issues/2)
-- [X] [Adding explanation on favorite github repos](https://github.com/bounswe/2021SpringGroup1/issues/6)
+- [x] [Populate the wiki pages!](https://github.com/bounswe/2021SpringGroup1/issues/14)
+- [x] [Fill in the application comparison table](https://github.com/bounswe/2021SpringGroup1/issues/18)
+
 </details>
 
