@@ -52,8 +52,8 @@
     <td>Research</td>
   </tr>
   <tr>
-    <td>Updating user requirements and non-functional requirements in [System Requirements](https://github.com/bounswe/2021SpringGroup1/wiki/System-Requirements) page.</td>
-    <td>1h</td>
+    <td>Updating user requirements and non-functional requirements. </td>
+    <td>2h</td>
     <td>Documentation</td>
   </tr>
   <tr>
@@ -63,5 +63,5 @@
   </tr>
 </table>
 
-* I also create one [issue](https://github.com/bounswe/2021SpringGroup1/issues/16) for creating Personel Efforts page template. I advised my group members to search past years group pages. It priority is low and issue is still open. 
+* I also create one [issue](https://github.com/bounswe/2021SpringGroup1/issues/16) for creating Personel Efforts page template. I advised my group members to search past years group pages. Thanks to Cem we create a Personel Wiki Page Template and upload it to Github Wiki page Sidebar.
  </details>
