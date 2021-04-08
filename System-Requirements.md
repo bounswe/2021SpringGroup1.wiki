@@ -1,8 +1,8 @@
 #  Comparison
 Here are several platforms that features a community system. 
-* **Facebook:** One of the most popular social media and social networking platform in the web. While it does not directly have a community based structure, it features a user-created groups system with many features.
+* **Facebook:** One of the most popular social media and social networking platform. While it does not directly have a community based structure, it features a user-created groups system with many features.
 * **Reddit:** A social news platform where users can create or post content on both public and private communities which are called "subreddits".
-* **Discord:** A VolP and instant messaging platform. It features a community system in which each community is called a "server", where users can engage in chat and voice chat by joining public or private servers.
+* **Discord:** A VolP and instant messaging platform. It features a community system in which each community is called a "server", where users can join public or private servers to chat and voice chat with other members of those servers.
 * **Tumblr:** A social networking and microblogging platform. It supports a group blog feature where multiple users can edit or post on a single blog. Users can also chat on these shared blogs. 
 * **VK:** A social media and social networking platform that is mostly popular on Russia. Its general structure is nearly identical to Facebook.
 * **4Chan:** A imageboard website that has no user registration system. Its users can anonymously post images or texts in fixed threads of various topics including maths, science, music and politics. 
@@ -10,7 +10,7 @@ Here are several platforms that features a community system.
 <table style="width:100%">
   <tr>
     <th>Platform</th>
-    <th>Communities</th>
+    <th>User created communities</th>
     <th>News Feed</th>
     <th>Marketplace</th>
     <th>Multimedia Sharing</th>
@@ -90,7 +90,7 @@ Here are several platforms that features a community system.
   </tr>
   <tr>
     <td>4Chan</td>
-    <td align="center">Yes</td>
+    <td align="center">No</td>
     <td align="center">No</td>
     <td align="center">No</td>
     <td align="center">Video, Image, GIF</td>
@@ -113,7 +113,7 @@ Here are several platforms that features a community system.
 * **User:** A person that uses a digital platform.
 * **Marketplace:** Used in this context as an online platform where users can trade goods and commodities.
 * **Microblogging:** A specific type of blogging where both length and file size of a blog is substantially limited.
-* **News Feed:** A special systme where users access a accumulation of online content which are collected from several sources on the users choosing.
+* **News Feed:** A special system where users access a accumulation of online content which are collected from several sources on the users choosing.
 * **Social Media:** Digital platforms that enables users to create and share contents with other users.
 * **Social Network:** Digital platforms where each user can find, connect and communicate with other users based on their hobbies, careers and other interests.
 * **Tag:** A keyword that can be assigned to any kind of data that generally enables easy and fast access on it later on.
