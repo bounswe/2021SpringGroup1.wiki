@@ -215,7 +215,8 @@ Here are several platforms that features a community system.
 <details>
 <summary><strong> 2.1 Availability </strong></summary>
 
-* **2.1.1** Is a web interface enough? Which platforms do we target?
+* **2.1.1** Application shall be available on Android based mobile application stores.
+* **2.1.2** Program shall be available on Web Browsers such as Safari and Chrome.
 
 </details>
 
