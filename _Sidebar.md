@@ -45,3 +45,7 @@
 
 ### ❓ Questions
 * [Questions](https://github.com/bounswe/2021SpringGroup1/wiki/Questions)
+
+
+### Templates
+* [Personel Wiki Page Template](https://github.com/bounswe/2021SpringGroup1/wiki/Personel-Wiki-Page-Template)
