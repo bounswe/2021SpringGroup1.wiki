@@ -36,6 +36,7 @@ Our meeting plans can be accessed [here](https://github.com/bounswe/2021SpringGr
 You can access our meeting details and notes below. 
 
 * [Meeting Notes 1 (28.03.2020)](https://github.com/bounswe/2021SpringGroup1/wiki/Meeting-1)
+* [Meeting Notes 2 (3.04.2021)](https://github.com/bounswe/2021SpringGroup1/wiki/Meeting-2)
 
 ##  🔍 Favorite Github Repositories
 [These](https://github.com/bounswe/2021SpringGroup1/wiki/Favorite-Repos) are some of the github repos that we liked.
