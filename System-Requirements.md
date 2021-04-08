@@ -212,12 +212,23 @@ Here are several platforms that features a community system.
 <summary><strong> 2.4 Security </strong></summary>
 
 * **2.4.1** Usernames and e-mails must be unique for each user. 
-
+* **2.4.2** There should be roles which defines who can what.
+* **2.4.3** We can use JWT or cookies to authenticate users
 </details>
 
 <details>
 <summary><strong> 2.5 Performance </strong></summary>
 
-* **2.5.1** Which languages do we use? Python C C++ etc 
-
+* **2.5.1** Backend must be written for applications. There are some options we can choose.
+  * Java: Springboot
+  * Javascript: Nodejs
+  * Python: Django
+* **2.5.2** Frontend must be written for applications. There are some options we can choose.
+  *  React Native
+  *  Flutter
+  *  Java
+  * Swift
+* **2.5.3** Database is important. We have options.
+  * MongoDB
+  * Mysql 
 </details>
