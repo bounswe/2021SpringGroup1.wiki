@@ -32,3 +32,24 @@ This week is mainly about meeting my teammates, refreshing my GitHub and Wiki sy
 - [x] [Creating Personel Wiki Pages](https://github.com/bounswe/2021SpringGroup1/issues/2)
 - [X] [Adding explanation on favorite github repos](https://github.com/bounswe/2021SpringGroup1/issues/6)
 </details>
+
+<details>
+<summary>Week 2</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Attended to a meeting to discuss project requirements, important questions and this weeks workshare. | 1 hour | Meeting |
+| Researched some popular applications that have a community system. | 1 hour | Research |
+| Filled in the application comparison table in the requirements page | 2 hours | Documentation |
+| Added several entries to the glossary | 45 min | Documentation |
+
+
+This week was mainly about brainstorming and research on requirement elitication. I made some research on some mainstream applications and examined their features.
+
+ ### Issues
+- [x] [Favorite Repositories](https://github.com/bounswe/2021SpringGroup1/issues/3)
+- [x] [Creating Personel Wiki Pages](https://github.com/bounswe/2021SpringGroup1/issues/2)
+- [X] [Adding explanation on favorite github repos](https://github.com/bounswe/2021SpringGroup1/issues/6)
+</details>
+
