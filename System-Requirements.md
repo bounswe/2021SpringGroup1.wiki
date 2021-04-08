@@ -238,14 +238,14 @@ Here are several platforms that features a community system.
 
 * **2.3.2** Community Privacy
    * **2.3.2.1** The communities can be public or private (members only).
-   * **2.3.2.2** The join requests of users to private groups must be approved by a group moderator.
+   * **2.3.2.2** The join requests of users to private groups must be approved by a community moderator.
    * **2.3.2.3** Users can join public communities freely.
    * **2.3.2.4** Only community members can share posts in a community.
    * **2.3.2.5** Moderators can kick/ban members who engage in an ill behaviour (racism, harassing, trolling, etc.).
 
 * **2.3.3** Event Privacy
    * **2.3.3.1** The events of a community can be public or private.
-   * **2.3.3.2** The event organisations in a community must be approved by a group moderator.
+   * **2.3.3.2** The event organisations in a community must be approved by a community moderator.
    * **2.3.3.3** The users who will attend an event will be updated if there are any changes in the plan of that event.
    * **2.3.3.4** The private informations of an event (meeting time, exact location, etc.) will only be shared with the attending users.
    * **2.3.3.5** The event organisers are allowed to choose which members will attend their event.
