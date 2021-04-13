@@ -85,7 +85,7 @@ This was the second week of the course CMPE352. We received our project details 
 </par> 
  </details>
 
-<details> <summary> <b>Week2</b> </summary>
+<details> <summary> <b>Week3</b> </summary>
   <table style="width:100%">
   <tr>
     <td>Customer Meering(PS)</td>
