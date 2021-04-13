@@ -85,6 +85,23 @@ This was the second week of the course CMPE352. We received our project details 
 </par> 
  </details>
 
+<details> <summary> <b>Week2</b> </summary>
+  <table style="width:100%">
+  <tr>
+    <td>Customer Meering(PS)</td>
+    <td> 2h</td>
+    <td>Meeting</td>
+  </tr>
+  <tr>
+    <td>Determining the project requirements and questions</td>
+    <td>-</td>
+    <td>Research</td>
+  </tr>
+</table>
+<par>
+This was the third week of the course CMPE352. We inspected our project details and tried to determine requirements based on the information given to us. The unscheduled PS on tuesday was very informative. We tried and updated our project requirements and project related questions accordingly. I think we require a face-to-face meeting with our customer to better determine the project requirements.</par> 
+ </details>
+
 
 
 
