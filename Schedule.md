@@ -2,6 +2,7 @@
 | -----------------| ------------- | -----------------------| ---------------------- |
 | Team Members     | Zoom          | General Discussion     | Every Thursday at 20.00|
 | Team Members     | Slack         | Weekly Progress Review | When needed            |
+| Team Members     | Discord       | General Discussion     | When needed            |
 | Team Members     | Whatsapp      | Urgent Communication   | When needed            |
 
 
