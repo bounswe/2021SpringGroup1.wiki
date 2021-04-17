@@ -3,7 +3,7 @@
 </p>
 
 ## About
-Hi, I'm Bilal from CMPE / BOUN. I'm currently working at Computer Center in Boğaziçi University and at the same time I am an entrepreneur in Tamer Capital.
+Hi, I'm Bilal from CMPE / BOUN. I'm currently working at Computer Center in Boğaziçi University and at the same time I am an entrepreneur in <a href="https://www.tamercapital.com" >Tamer Capital</a>.
 When someone asks me that what is your interests ? -> Everything about <strong>technology</strong>
 
 ## Software Languages
@@ -19,7 +19,7 @@ When someone asks me that what is your interests ? -> Everything about <strong>t
   * Reactjs
 
 ## Experience
-I have been working in Tamer Capital since 2020 and in Boğaziçi University Computer Center for 1.5 years.<br/>
+I have been working in <a href="https://www.tamercapital.com" >Tamer Capital</a> since 2020 and in Boğaziçi University Computer Center for 1.5 years.<br/>
 I have more than 50 repositories and 19 of them which are good projects are private in github.
 
 ## Contact
