@@ -29,7 +29,7 @@ We made a meeting with our TA Egemen İşgüder about the project and "Scenarios
 # Tasks
 | No | Task | Member(s) | Deadline |
 | - | ------------- | ------------- | ------------- |
-| 1 | Take notes during the meeting | Hakan Balık and Cem Kaya | 16.04.2021 18.00 |
+| 1 | Take notes during the meeting | Hakan Balık and Cem Kaya | Until the meeting is over. |
 | 2 | Create meeting page | Bilal Tekin | 18.04.2021 23.59 |
 | 3 | Scenarios & Mockups Assignment | Everyone | 20.04.2021 23.59 |
 | 4 | Investigate and think about System Requirements | Everyone | 20.04.2021 23.59  |
