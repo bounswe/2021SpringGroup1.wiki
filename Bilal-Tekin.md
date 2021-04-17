@@ -59,3 +59,14 @@ https://www.linkedin.com/bilaltekin<br/>
 * Updating <a href="https://github.com/bounswe/2021SpringGroup1/wiki/Questions">Questions Page</a>
 
 </details>
+
+<details>
+<summary><strong> The Week 4 </strong></summary>
+
+* Attendding Team Meeting and meeting with Egemen İşgüder (TA)
+* Analyzing and updating the <a href="https://github.com/bounswe/2021SpringGroup1/wiki/System-Requirements">System Requirements</a>
+* Discussing and planning about the "Scenarios & Mockups" Assignment.
+* Creating <a href="https://github.com/bounswe/2021SpringGroup1/wiki/Meeting-4" target="_blank">Meeting 4</a> page
+* Updating <a href="https://github.com/bounswe/2021SpringGroup1/wiki/Questions">Questions Page</a>
+
+</details>
