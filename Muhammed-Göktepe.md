@@ -65,3 +65,40 @@
 
 * I also create one [issue](https://github.com/bounswe/2021SpringGroup1/issues/16) for creating Personel Efforts page template. I advised my group members to search past years group pages. Thanks to Cem we create a Personel Wiki Page Template and upload it to Github Wiki page Sidebar.
  </details>
+
+<details> <summary> <b>Week3</b> </summary>
+  <table style="width:100%">
+  <tr>
+    <th>Task</th>
+    <th>Duration</th>
+    <th>Type of Work</th>
+  </tr>
+  <tr>
+    <td>Weekly Meeting</td>
+    <td>1h 30 min</td>
+    <td>Meeting</td>
+  </tr>
+  <tr>
+    <td>Customer Meeting</td>
+    <td>1h 20 min</td>
+    <td>Meeting</td>
+  </tr>
+  <tr>
+    <td>Create mockup pictures w/Emir</td>
+    <td>2h</td>
+    <td>Research and documentation</td>
+  </tr>
+  <tr>
+    <td>Writing mockup story and editing github page w/Emir </td>
+    <td>2h</td>
+    <td>Documentation</td>
+  </tr>
+  <tr>
+    <td>Updating Personal Page</td>
+    <td>30min</td>
+    <td>Documentation</td>
+  </tr>
+</table>
+
+* Emir and I wrote second scenario and designed the UI for this scenario. First we inspect the features of the mockup creation site. Then we designed the UI. Lastly, we wrote the scenario and added all of them to [Scenario 2](https://github.com/bounswe/2021SpringGroup1/wiki/Scenario-2)
+ </details>
