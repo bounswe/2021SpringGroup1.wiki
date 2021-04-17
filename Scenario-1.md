@@ -42,7 +42,7 @@
 * He was logged in and directed to his homepage. He used the sidebar to switch to communities view.
 * He saw the 2 communities he was a part of: Istanbul bisiklet sevdalilari and Boğaziçi Housing. The communities were sorted by latest activity.
 * He tapped Boğaziçi Housing, where he is the admin.
-* He saw 29 pending request, as well as a spam post.
+* He saw 29 pending requests, as well as a spam post.
 * He decided to not only remove the post, but ban the user from the community.
 * He saw a popup to confirm that he was sure.
 * He banned the user from the community.
