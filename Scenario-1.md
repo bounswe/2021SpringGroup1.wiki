@@ -17,20 +17,20 @@
 * He wants to login with his new phone.
 * He wants to check for spam content and ban users.
 ## Acceptance Criteria
-* () Unregistered users shall be able to register either using an username/password or their social media accounts.
-* () Registered users shall be able to login either using their username/password or social media.
-* () Users who forgot their password shall be able to reset their passwords by clicking "Forgot Password?".
-* () Users shall be initially directed to their homepages. 
-* () Users shall be able to switch to their homepage, communities, friends and liked posts. 
-* () Users shall be able to search and filter posts according to several criteria.
-* () Users shall be able to configure privacy options as well as app options from the settings menu.
-* () Users shall be able to search for and sort communities by several criteria.
-* () Users shall be able to see which communities they moderate.
-* () Users shall be able to search for and sort posts by several criteria.
-* () Users shall be able to report posts they deem unfit for the community.
-* () Users shall be able to post on communities they belong to.
-* () Community admins shall see an admin-only toolbar where they see pending requests, reported posts and so on.
-* () Community admins shall be able to either delete posts or ban users.
+* (1.1.1.1) Unregistered users shall be able to register either using an username/password or their social media accounts.
+* (1.1.1.2) Registered users shall be able to login either using their username/password or social media.
+* (1.1.1.3.2) Users who forgot their password shall be able to reset their passwords by clicking "Forgot Password?".
+* (1.1.1.2.4) Users shall be initially directed to their homepages. 
+* (1.2.5.3) Users shall be able to switch to their homepage, communities, friends and liked posts. 
+* (1.2.5.2 and 1.2.5.5) Users shall be able to search and filter posts according to several criteria.
+* (1.2.8) Users shall be able to configure privacy options as well as app options from the settings menu.
+* (1.2.6.2 and 1.2.6.4) Users shall be able to search for and sort communities by several criteria.
+* (1.2.6.3) Users shall be able to see which communities they moderate.
+* (1.2.7.5 and 1.2.7.6) Users shall be able to search for and sort posts by several criteria.
+* (1.2.7.3) Users shall be able to report posts they deem unfit for the community.
+* (1.2.7.4) Users shall be able to post on communities they belong to.
+* (1.2.7.7) Community admins shall see an admin-only toolbar where they see pending requests, reported posts and so on.
+* (1.2.7.8) Community admins shall be able to either delete posts or ban users.
 
 ## Scenario with Mockups
 * John Doe was an admin, but he broke his phone.
