@@ -7,7 +7,7 @@
 * Admin of the Bogazici Housing Community
 ## Story
 * John Doe is an enthusiastic user of our app.
-* He had to change 4 houses in 2 semester, which he did not enjoy. He wants to make sure everyone can find a house in hisarüstu at reasonable prices.
+* He had to change 4 houses in 2 semesters, which he did not enjoy. He wants to make sure everyone can find a house in hisarüstu at reasonable prices.
 * He wants to make sure the Bogazici Housing community is a spam-free place.
 * He checks for spam content daily and bans user accordingly. 
 * He just broke his old phone, and he is using a brand new phone.
