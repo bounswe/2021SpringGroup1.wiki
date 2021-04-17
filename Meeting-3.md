@@ -28,7 +28,7 @@ We had a meeting to make some plans and arrangements about the project given to 
 # Tasks
 | No | Task | Member(s) | Deadline |
 | - | ------------- | ------------- | ------------- |
-| 1 |  Take notes during the meeting | Hakan Balık and Cem Kaya | 10.04.2021 17.00 |
+| 1 |  Take notes during the meeting | Hakan Balık and Cem Kaya | Until the meeting is over. |
 | 2 | Create meeting page | Bilal Tekin | 17.04.2021 23.59 |
 | 4 | Investigate and think about Requirements | Everyone | 17.04.2021 20.00  |
 | 5 | Update Requirements Page | Everyone  | 17.04.2021 23.59  |
