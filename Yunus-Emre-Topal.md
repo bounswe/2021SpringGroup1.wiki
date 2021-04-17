@@ -100,7 +100,25 @@ After that i arranged our <a href="https://github.com/bounswe/2021SpringGroup1/w
 Also i opened 3 issues this week.
 </details>
 
+
  <details> <summary> <b>Week3</b> </summary>
+  <table style="width:100%">
+  <tr>
+    <th>Task</th>
+    <th>Duration</th>
+    <th>Type of Work</th>
+  </tr>
+  <tr>
+    <td>Group Meeting</td>
+    <td>1 hour</td>
+    <td>Meeting</td>
+  </tr>
+<par>
+To be honest i didnt do much this week because there wasn't any task we need to do.
+</par> 
+ </details>
+
+ <details> <summary> <b>Week4</b> </summary>
   <table style="width:100%">
   <tr>
     <th>Task</th>
@@ -122,7 +140,6 @@ Also i opened 3 issues this week.
     <td>30 mins</td>
     <td>Documentation</td>
   </tr>
-
 
 <par>
 On friday, we make a meet up with our teaching assistant and talked about the project.
