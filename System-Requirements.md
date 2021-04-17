@@ -135,6 +135,7 @@ Here are several platforms that features a community system.
         * **1.1.1.1.3** E-mail addresses of users must be unique.
         * **1.1.1.1.4** Users shall determine a unique username.
         * **1.1.1.1.5** Users must confirm their e-mail adresses.
+        * **1.1.1.1.6** Users should be able to register to app by linking their social media accounts(twitter, facebook etc.).
 
     * **1.1.1.2** Log in
         * **1.1.1.2.1** Users can log in to their account with their email/username and password.
@@ -143,13 +144,13 @@ Here are several platforms that features a community system.
         * **1.1.1.2.4** When a user log in, they will directed to their homepage.
 
     * **1.1.1.3** Changing password/username
-        * **1.1.1.2.1** Users can change their username if the username they wish to user is available.
-        * **1.1.1.2.2** If users forgot their password or just want to change it they can do it with e mail confirmation.
+        * **1.1.1.3.1** Users can change their username if the username they wish to user is available.
+        * **1.1.1.3.2** If users forgot their password or just want to change it they can do it with e mail confirmation.
 
-    * **1.1.1.3** Account Privacy
-        * **1.1.1.3.1** Users can make their profile public or private.
-        * **1.1.1.3.2** Users can accept follow requests by permission or immediately.
-        * **1.1.1.3.3** Users can block other users so those users can not see their profile/posts.
+    * **1.1.1.4** Account Privacy
+        * **1.1.1.4.1** Users can make their profile public or private.
+        * **1.1.1.4.2** Users can accept follow requests by permission or immediately.
+        * **1.1.1.4.3** Users can block other users so those users can not see their profile/posts.
     
 * **1.1.2 Community Features**
     * **1.1.2.1** Everyone can create a community unless it is already exists.
@@ -222,12 +223,12 @@ Here are several platforms that features a community system.
 * **1.2.7 Community Page**
     * **1.2.7.1** Users should be able to see posts from that community in that communities page.
     * **1.2.7.2** Users should be able to like or comment posts from that community.
-    * **1.2.7.1** Users should be able to report posts from that community for ill behaving.
-    * **1.2.7.1** Users should be able to create a new post.
-    * **1.2.7.1** Users should be able to sort post by various criteria.
-    * **1.2.7.1** Users should be able to search for posts with keywords from search bar.
-    * **1.2.7.2** Admin users should be able to see join requests for that community.
-    * **1.2.7.7** Admin users should be able to remove posts or ban users from that community.
+    * **1.2.7.3** Users should be able to report posts from that community for ill behaving.
+    * **1.2.7.4** Users should be able to create a new post.
+    * **1.2.7.5** Users should be able to sort post by various criteria.
+    * **1.2.7.6** Users should be able to search for posts with keywords from search bar.
+    * **1.2.7.7** Admin users should be able to see join requests for that community.
+    * **1.2.7.8** Admin users should be able to remove posts or ban users from that community.
 
 </details>
 
