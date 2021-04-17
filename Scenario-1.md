@@ -48,4 +48,4 @@
 * He banned the user from the community.
 
 ![mockup 1](https://user-images.githubusercontent.com/60771978/115111875-1b2aea80-9f8b-11eb-93e1-95d571516bea.png)
-![mockup 2](https://user-images.githubusercontent.com/60771978/115111823-e7e85b80-9f8a-11eb-8728-d383211140d4.png)
+![mockup 2](https://user-images.githubusercontent.com/60771978/115113242-04d45d00-9f92-11eb-9366-73f55cf58879.png)
