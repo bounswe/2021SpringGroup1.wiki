@@ -18,6 +18,7 @@ We made a meeting with our TA Egemen İşgüder about the project and "Scenarios
 * Bilal Tekin
 
 * Yunus Emre Topal
+* Egemen İşgüder (TA)
 
 # Discussion Items
 * Meeting with TA
