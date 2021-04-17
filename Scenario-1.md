@@ -1,18 +1,18 @@
 ## Persona
 * John Doe
 * 23 Years Old
-* Bogazici University Junior Student
+* Boğaziçi University Junior Student
 * Lives in Hisarüstü
 * Currently Pursuing Bachelor's Degree in Computer Engineering
-* Admin of the Bogazici Housing Community
+* Admin of the Boğaziçi Housing Community
 ## Story
 * John Doe is an enthusiastic user of our app.
-* He had to change 4 houses in 2 semesters, which he did not enjoy. He wants to make sure everyone can find a house in hisarüstu at reasonable prices.
-* He wants to make sure the Bogazici Housing community is a spam-free place.
+* He had to change 4 houses in 2 semesters, which he did not enjoy. He wants to make sure everyone can find a house in Hisarüstü at reasonable prices.
+* He wants to make sure the Boğaziçi Housing community is a spam-free place.
 * He checks for spam content daily and bans user accordingly. 
 * He just broke his old phone, and he is using a brand new phone.
 ## Preconditions
-* He is not a first-time user. He actually founded the Bogazici Housing community. However, he just broke his phone and he has to sign in for the first time on this phone.
+* He is not a first-time user. He actually founded the Boğaziçi Housing community. However, he just broke his phone and he has to sign in for the first time on this phone.
 ## Goals
 * He wants to login with his new phone.
 * He wants to check for spam content and ban users.
@@ -40,8 +40,8 @@
 * He entered his username and password. He did not login using his social media, since he uses this app exclusively.
 * He tapped continue.
 * He was logged in and directed to his homepage. He used the sidebar to switch to communities view.
-* He saw the 2 communities he was a part of: Istanbul bisiklet sevdalilari and Bogazici Housing. The communities were sorted by latest activity.
-* He tapped Bogazici Housing, where he is the admin.
+* He saw the 2 communities he was a part of: Istanbul bisiklet sevdalilari and Boğaziçi Housing. The communities were sorted by latest activity.
+* He tapped Boğaziçi Housing, where he is the admin.
 * He saw 29 pending request, as well as a spam post.
 * He decided to not only remove the post, but ban the user from the community.
 * He saw a popup to confirm that he was sure.
