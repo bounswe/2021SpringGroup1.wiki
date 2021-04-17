@@ -212,6 +212,7 @@ Here are several platforms that features a community system.
     * **1.2.5.2** Users should be able to search for posts/users/communities from home pages search bar.
     * **1.2.5.3** Users should be able to switch to another page from home page.
     * **1.2.5.4** Users should be able to like or comment to posts on their home page.
+    * **1.2.5.5** Users should be able to filter posts by keyword or tags.
 
 * **1.2.6 Users Subscribed Communities Page**
     * **1.2.6.1** Users should be able to see communities they subscribed.
