@@ -113,20 +113,20 @@ Also i opened 3 issues this week.
     <td>Meeting</td>
   </tr>
   <tr>
-    <td>Creating MockUp Scenario Page on GitHub</td>
-    <td>1 hour</td>
+    <td>Editing 1st Scenario</td>
+    <td>30 mins</td>
     <td>Documentation</td>
   </tr>
   <tr>
-    <td>Git Research</td>
-    <td>20 mins</td>
-    <td>Research</td>
+    <td>Editing System Requirements Page</td>
+    <td>30 mins</td>
+    <td>Documentation</td>
   </tr>
 
 
 <par>
 On friday, we make a meet up with our teaching assistant and talked about the project.
-On saturday, me and Cem created 1st mockup scenario for our group. He did the most of the writing part but he cannot type some turkish letters so there were some typos. Also we realized we need more system requirements and we couldnt point out them in that scenario. So i WILL add new features and edit 1st scenario page.
+On saturday, me and Cem created 1st mockup scenario for our group. He did the most of the writing part but he cannot type some turkish letters so there were some typos. Also we realized we need more system requirements and we couldnt point out them in that scenario. So i added new features and edited 1st scenario page accordingly.
 </par> 
  </details>
 
