@@ -42,9 +42,20 @@ https://www.linkedin.com/bilaltekin<br/>
 <summary><strong> The Week 2 </strong></summary>
 
 * Attendding Team Meeting
-* Updating Performans and Security sections of System Requirements page
-* updating Questions Page of the project
-* learning github for team usage
+* Updating Performans and Security sections of <a href="https://github.com/bounswe/2021SpringGroup1/wiki/System-Requirements">System Requirements</a> page
+* Updating <a href="https://github.com/bounswe/2021SpringGroup1/wiki/Questions">Questions Page</a> of the project
+* Learning github for team usage
 * Updating my personel wiki for time tracking
+
+</details>
+
+<details>
+<summary><strong> The Week 3 </strong></summary>
+
+* Attendding Team Meeting
+* Analyzing and updating the <a href="https://github.com/bounswe/2021SpringGroup1/wiki/System-Requirements">System Requirements</a>
+* Creating discord server and channels 
+* Creating <a href="https://github.com/bounswe/2021SpringGroup1/wiki/Meeting-3" target="_blank">Meeting 3</a> page
+* Updating <a href="https://github.com/bounswe/2021SpringGroup1/wiki/Questions">Questions Page</a>
 
 </details>
