@@ -20,4 +20,8 @@ These are some of our favorite repositories:
 step by step and shows that everyone can make contributions very easily. I think this is a really useful repository, and it helped a lot of people
 with their first contribution. First Contributions has more than 20,000 commits currently.
 * [Awesome Python](https://github.com/vinta/awesome-python)
+  - A curated list of awesome Python frameworks, libraries, software and resources.
+This repository is very popular among developers. If we want to be an expert for the language of
+python, absolutely we should inspect this repository. It will show us the perfect features of python.
+
 * [AlphaPose](https://github.com/MVIG-SJTU/AlphaPose)
