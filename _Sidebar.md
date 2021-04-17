@@ -42,7 +42,8 @@
 ### ✅ System Requirements
 * [System Requirements](https://github.com/bounswe/2021SpringGroup1/wiki/System-Requirements)
 
-
+###  📃 Mockup Scenarios
+* [Mockup Scenarios](https://github.com/bounswe/2021SpringGroup1/wiki/Mockup-Scenarios)
 ### ❓ Questions
 * [Questions](https://github.com/bounswe/2021SpringGroup1/wiki/Questions)
 
