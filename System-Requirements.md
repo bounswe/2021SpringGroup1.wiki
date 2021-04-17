@@ -131,11 +131,18 @@ Here are several platforms that features a community system.
 * **1.1.1 Account Features**
     * **1.1.1.1** Registration
         * **1.1.1.1.1** Users shall register to app by their e-mail address and password.
-        * **1.1.1.1.2** E-mail addresses of users must be unique.
-        * **1.1.1.1.3** Users shall determine a unique username.
-        * **1.1.1.1.4** Users must confirm their e-mail adresses.
+        * **1.1.1.1.2** Users enter their password 2 times to prevent typos.
+        * **1.1.1.1.3** E-mail addresses of users must be unique.
+        * **1.1.1.1.4** Users shall determine a unique username.
+        * **1.1.1.1.5** Users must confirm their e-mail adresses.
 
-    * **1.1.1.2** Changing password/username
+    * **1.1.1.2** Log in
+        * **1.1.1.2.1** Users can log in to their account with their email/username and password.
+        * **1.1.1.2.2** If a user logged in to their account with their phone, then the next time they open the app they will be logged in automatically.
+        * **1.1.1.2.3** Users can connect their facebook or twitter accounts to log in our app.
+        * **1.1.1.2.4** When a user log in, they will directed to their homepage.
+
+    * **1.1.1.3** Changing password/username
         * **1.1.1.2.1** Users can change their username if the username they wish to user is available.
         * **1.1.1.2.2** If users forgot their password or just want to change it they can do it with e mail confirmation.
 
@@ -200,12 +207,27 @@ Here are several platforms that features a community system.
         * **1.2.4.1.7** Location
 
 * **1.2.5 Home Page**
-    * **1.2.5.1** Search bar
-    * **1.2.5.2** Followers / Following People Tabs
-    * **1.2.5.3** Trends Tab
-    * **1.2.5.4** Communities Tab
-    * **1.2.5.5** Posts Tab
+    * **1.2.5.1** Users should be able to see posts from their communities in their home page.
+    * **1.2.5.2** Users should be able to search for posts/users/communities from home pages search bar.
+    * **1.2.5.3** Users should be able to switch to another page from home page.
+    * **1.2.5.4** Users should be able to like or comment to posts on their home page.
 
+* **1.2.6 Users Subscribed Communities Page**
+    * **1.2.6.1** Users should be able to see communities they subscribed.
+    * **1.2.6.2** Users should be able to search for communities.
+    * **1.2.6.3** Users should be able to see their role in that community (admin or normal user)
+    * **1.2.6.4** Users should be able to sort their communities by various criteria (latest activity/most popular/moderated communities first etc.)
+    * **1.2.6.5** Users should be able to see how many post shared on that community after their last visit.
+
+* **1.2.7 Community Page**
+    * **1.2.7.1** Users should be able to see posts from that community in that communities page.
+    * **1.2.7.2** Users should be able to like or comment posts from that community.
+    * **1.2.7.1** Users should be able to report posts from that community for ill behaving.
+    * **1.2.7.1** Users should be able to create a new post.
+    * **1.2.7.1** Users should be able to sort post by various criteria.
+    * **1.2.7.1** Users should be able to search for posts with keywords from search bar.
+    * **1.2.7.2** Admin users should be able to see join requests for that community.
+    * **1.2.7.7** Admin users should be able to remove posts or ban users from that community.
 
 </details>
 
