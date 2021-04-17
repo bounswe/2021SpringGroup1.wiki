@@ -99,3 +99,34 @@ After that i arranged our <a href="https://github.com/bounswe/2021SpringGroup1/w
 <br>
 Also i opened 3 issues this week.
 </details>
+
+ <details> <summary> <b>Week3</b> </summary>
+  <table style="width:100%">
+  <tr>
+    <th>Task</th>
+    <th>Duration</th>
+    <th>Type of Work</th>
+  </tr>
+  <tr>
+    <td>Group Meeting with TA</td>
+    <td>1 hour</td>
+    <td>Meeting</td>
+  </tr>
+  <tr>
+    <td>Creating MockUp Scenario Page on GitHub</td>
+    <td>1 hour</td>
+    <td>Documentation</td>
+  </tr>
+  <tr>
+    <td>Git Research</td>
+    <td>20 mins</td>
+    <td>Research</td>
+  </tr>
+
+
+<par>
+On friday, we make a meet up with our teaching assistant and talked about the project.
+On saturday, me and Cem created 1st mockup scenario for our group. He did the most of the writing part but he cannot type some turkish letters so there were some typos. Also we realized we need more system requirements and we couldnt point out them in that scenario. So i WILL add new features and edit 1st scenario page.
+</par> 
+ </details>
+
