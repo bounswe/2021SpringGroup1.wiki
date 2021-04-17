@@ -23,9 +23,11 @@ I have been working in Tamer Capital since 2020 and in Boğaziçi University Com
 I have more than 50 repositories and 19 of them which are good projects are private in github.
 
 ## Contact
-4teko7@gmail.com <br/>
-https://www.github.com/4teko7<br/>
-https://www.linkedin.com/bilaltekin<br/>
+:email:    4teko7@gmail.com <br/>
+<img src="https://github.com/fluidicon.png" width="20px" height="20px"/>   https://www.github.com/4teko7<br/>
+<img src="https://image.flaticon.com/icons/png/512/174/174857.png" width="20px" height="20px"/>   https://www.linkedin.com/bilaltekin<br/>
+
+
 
 ## Time Tracking
 <details>
