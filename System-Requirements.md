@@ -231,6 +231,14 @@ Here are several platforms that features a community system.
     * **1.2.7.7** Admin users should be able to see join requests for that community.
     * **1.2.7.8** Admin users should be able to remove posts or ban users from that community.
 
+* **1.2.8 Settings Page**
+    * **1.2.8.1** Users should be ablo to change their accounts privacy options.
+    * **1.2.8.2** Users should be able to change mode of the app (light and dark mode).
+    * **1.2.8.3** Users should be able to disable notifications for direct messages/new posts/pending requests etc.
+    * **1.2.8.4** Users should be able to log out from the app.
+    * **1.2.8.5** Users should be able to change their username if that name is availabble.
+    * **1.2.8.6** Users should be able to add profile pictures from settings menu.
+
 </details>
 
 
