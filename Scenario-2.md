@@ -31,7 +31,7 @@
 * () Users shall be able to see the posts that are liked by their friends. 
 
 ## Scenario with Mockups
-* Sebastian Vettel was an user, and using this app for four months.
+* Sebastian Vettel was a user, and using this app for four months.
 * He opened the app on this phone and tapped sign-in, since he was already an active user.
 * He entered his email and password.
 * He tapped continue.
