@@ -28,7 +28,7 @@
 
 ## Scenario with Mockups
 * Beth is already logged in to the website.
-* She searches the Chess Community via search bar.
+* She searches the Chess Lovers Community via search bar.
 * She opens the Community page.
 * She selects the "chess tournaments" tab.
 * She filters the upcoming tournaments by their location, date and time.
