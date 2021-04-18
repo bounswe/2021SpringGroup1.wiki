@@ -3,39 +3,42 @@
 ## Persona
 * Beth Harmon
 * 73 years old
-* She is from Kentucky and spent her whole life there.
-* Chess prodigy
-* Her FIDE Elo is 2673.
+* Currently resides in Kentucky.
+* Chess prodigy who currently holds a FIDE Elo 2673.
 
 ## Story
 * Beth Harmon is a professional chess player, mostly active in 60's and 70's.
-* She used to attend many chess tournaments in person, but now her knees are in bad condition so she continues her journey online.
-* She enjoys solving chess puzzles posted in the Community page.
-* She is looking for online tournaments in a Chess Community which she is present in.
+* Even though her age, she likes to spend her time in a chess community to study chess and answer other peoples questions.
+* She is currently retired, however she still follows the chess news and participates in tournaments.
 
 ## Preconditions
-* Beth knows how to play chess online.
-* She already has an account and joined several communities.
-* She is familiar with filtering feature of the communities.
+* Beth already has an account and joined several communities.
+* Beth is logged in to the website through a web browser.
+* She is familiar with the community post filtering feature.
 
 ## Goals
 * Beth wants to browse the Chess Community page.
-* She wants to solve some hard end-game puzzles.
 * She wishes to find a tournament which fits her schedule.
 
 ## Acceptance Criteria
-* 
+* Users should be able to stay logged-in after closing the app or browser.
+* Posts must support multiple data field types including text, image, location.
+* For several types of data fields used in posts, there must be some pre-defined comparison methods and queries to be used in filtering posts.
+* Users must use a pre-defined datatype template for posting.
+* Users should be able to add existing tags to their posts.
+* Post datatypes must support some text formatting including dropdown texts and hyperlinks.
+* Users should be able to browse posts in groups based on their datatypes.
+* Users should be search and filter specific types of posts with some pre-defined comparison methods and queries based on the data fields of the post.
+
 
 ## Scenario with Mockups
-* Beth is already logged in to the website.
-* She searches the Chess Lovers Community via search bar.
-* She opens the Community page.
-* She selects the "chess tournaments" tab.
-* She filters the upcoming tournaments by their location, date and time.
-* She wishes to attend a tournament online on 21.04.2021 at 12.00.
+* Beth opens the "Chess Lovers" community page.
+* She selects the "Tournaments" tab.
+* She filters the tournaments posts by their location, date and time.
+* She wishes to attend a tournament on that same day between 11.00 and 18:00.
 * But there is no tournament fitting her preferences. 
-* So she decides to host her own tournament at chess.com and let her fellow chess players know on the community.
+* So she decides to host her own tournament and let her fellow chess players know on the community.
 * She presses the create new post button.
-* She fills the pre-determined fields of the tournament datatype.
-* Addes the link of the tournament and posts it.
+* She fills the pre-determined fields of the tournament datatype and posts it.
+
 
