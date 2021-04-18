@@ -101,4 +101,5 @@
 </table>
 
 * Emir and I wrote second scenario and designed the UI for this scenario. First we inspect the features of the mockup creation site. Then we designed the UI. Lastly, we wrote the scenario and added all of them to [Scenario 2](https://github.com/bounswe/2021SpringGroup1/wiki/Scenario-2)
+* I also create one [issue](https://github.com/bounswe/2021SpringGroup1/issues/27) about what we did while making mockup.
  </details>
