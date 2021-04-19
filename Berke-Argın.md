@@ -11,7 +11,7 @@ Hello, I'm Berke. I am a senior student majoring in Mathematics and Computer Eng
 * [GitHub](https://github.com/MrLebowski42)
 * berke.argin98@gmail.com
 
-# Time Tracking
+# Weekly Assesments
 
 <details>
 <summary>Week 1</summary>
@@ -45,13 +45,42 @@ This week is mainly about meeting my teammates, refreshing my GitHub and Wiki sy
 | Added several entries to the glossary | 45 min | Documentation |
 | Researched for a suitable software design pattern for the project| 30 min | Research |
 
-
-
 This week was mainly about brainstorming and research on project requirements. I made some research on some mainstream applications and examined their features.
 
  ### Issues
 - [x] [Populate the wiki pages!](https://github.com/bounswe/2021SpringGroup1/issues/14)
 - [x] [Fill in the application comparison table](https://github.com/bounswe/2021SpringGroup1/issues/18)
+
+</details>
+<details>
+<summary>Week 3</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Attended to a brief meeting with my teammates on improving communication and project requirements. | 1 hour | Meeting |
+| Attended to the PS holded by TAs . | 1.5 hour | Meeting|
+
+This week was relatively effortless but the PS that I've attended was very informative and cleared some ambiguities in the project description.
+
+</details>
+<details>
+<summary>Week 4</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Attended a meeting with TA where we further discussed project specifications and requirements. | 1 hour | Meeting |
+| Participated in a discussion with teammates on possible scenarios for the project. | 1 hour | Research |
+| Sketched an outline for an extensive user scenario  | 1 hours | Research |
+| Realized a complete user scenario ([Scenario 3](https://github.com/bounswe/2021SpringGroup1/wiki/Scenario-3)) with several team mates on our Discord group's voice channel.| 1 hour | Documentation |
+| Created a mockup for [Scenario 3](https://github.com/bounswe/2021SpringGroup1/wiki/Scenario-3) using an external tool. | 3 h| Documentation |
+| Reviewed other created scenarios and mockups of my group| 30 min | Research |
+
+
+
+This week was mainly about brainstorming and research on project requirements. I made some research on some mainstream applications and examined their features.
+
 
 </details>
 
