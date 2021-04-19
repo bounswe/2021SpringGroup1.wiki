@@ -43,4 +43,5 @@
 * He saw Daniel's bio and see his birthday and hometown.
 * He also sees the hobbies of Daniel and choose a gift based on these.
 
-![Ekran görüntüsü 2021-04-17 201120](https://user-images.githubusercontent.com/48605634/115121084-7a075880-9fb9-11eb-9851-ce52710341a0.png)
+![Ekran görüntüsü 2021-04-19 213729](https://user-images.githubusercontent.com/48605634/115286288-94773880-a157-11eb-9e70-10b2d8ea4d0d.png)
+![Ekran görüntüsü 2021-04-19 213758](https://user-images.githubusercontent.com/48605634/115286370-abb62600-a157-11eb-8b66-6b342888970b.png)
