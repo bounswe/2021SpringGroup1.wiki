@@ -37,7 +37,7 @@ Greetings, my name is Hakan. I am a junior Computer Engineering and double major
 <details> <summary> <b>Week 4</b> </summary>
 <br> Had <a href = 'https://github.com/bounswe/2021SpringGroup1/wiki/Meeting-3'>meeting</a> with group members. (1 hour.)
 <br> Following that we had <a href = 'https://github.com/bounswe/2021SpringGroup1/wiki/Meeting-4'>meeting</a> with our customer (TA Egemen) and I took notse about requirements and clarifications. (2 hours.)
-<br> Met with Berk and Elif to deal with the <a href = 'https://github.com/bounswe/2021SpringGroup1/wiki/Scenario-3'>3rd Scenario</a>. (Approx. 4 hours.)
+<br> Met with Berke and Elif to deal with the <a href = 'https://github.com/bounswe/2021SpringGroup1/wiki/Scenario-3'>3rd Scenario</a>. (Approx. 4 hours.)
 
  </details>
 
