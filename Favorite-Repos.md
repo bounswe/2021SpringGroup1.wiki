@@ -25,3 +25,4 @@ This repository is very popular among developers. If we want to be an expert for
 python, absolutely we should inspect this repository. It will show us the perfect features of python.
 
 * [AlphaPose](https://github.com/MVIG-SJTU/AlphaPose)
+  - This project is a pose estimator where it captures more than one person with a high accuracy. There are a lot of issues in this repository maknig it more dynamic and easy to track. The readme file is perfect. It contains project outputs with various videos and the instructions given to install and run the code is very explanatory. Also there are a lot of tables showing the performance comparison with other similar projects. Lastly the folders and respective files are well-arranged.
