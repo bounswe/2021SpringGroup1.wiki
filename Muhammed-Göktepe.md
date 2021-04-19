@@ -67,6 +67,10 @@
  </details>
 
 <details> <summary> <b>Week3</b> </summary>
+Since there wasn't any assignment I didn't do anything. 
+ </details>
+
+<details> <summary> <b>Week4</b> </summary>
   <table style="width:100%">
   <tr>
     <th>Task</th>
