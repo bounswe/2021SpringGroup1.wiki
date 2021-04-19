@@ -230,7 +230,9 @@ Here are several platforms that features a community system.
     * **1.2.7.6** Users should be able to search for posts with keywords from search bar.
     * **1.2.7.7** Admin users should be able to see join requests for that community.
     * **1.2.7.8** Admin users should be able to remove posts or ban users from that community.
-
+    * **1.2.7.9** Posts must support multiple data field types including text, image, location.
+    * **1.2.7.10** Users must use a pre-defined datatype template for posting.
+    * **1.2.7.11** Users should be able to add existing tags to their posts.
 * **1.2.8 Settings Page**
     * **1.2.8.1** Users should be ablo to change their accounts privacy options.
     * **1.2.8.2** Users should be able to change mode of the app (light and dark mode).
