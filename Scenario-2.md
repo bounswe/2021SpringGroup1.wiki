@@ -16,7 +16,7 @@
 ## Goals
 * He wants to login with his phone.
 * He wants to enter Daniel's profile.
-* He wants to press the "about" button to see Daniel's personal info.
+* He wants to tap the "about" button to see Daniel's personal info.
 ## Acceptance Criteria
 * () Unregistered users shall be able to register either using a username/password or their social media accounts.
 * () Registered users shall be able to login either using their username/password or social media.
@@ -33,12 +33,12 @@
 * () Users shall be able to see the posts that are liked by their friends. 
 
 ## Scenario with Mockups
-* Sebastian Vettel was a user, and using this app for four months.
+* Sebastian Vettel was a user, and he has been using this app for four months.
 * He opened the app on this phone and tapped sign-in, since he was already an active user.
 * He entered his email and password.
 * He tapped continue.
 * He was logged in and directed to his homepage. He used the sidebar to switch to friends view.
-* He saw his friends. They were sorted as date followed: latest.
+* He saw his friends. They were sorted by date followed: latest.
 * He tapped Daniel Ricciardo's page.
 * He saw the posts Daniel sent to different public communities.
 * He tapped the about button to see Daniel's personal information.
