@@ -4,10 +4,10 @@
 * He Is From Heppenheim, West Germany
 * He Is Married and has two children
 ## Story
-* Sebastian Vettel downloaded our our app months ago and using it to follow the news about F1 and F1 communities.
+* Sebastian Vettel downloaded our app months ago and using it to follow the news about F1 and F1 communities.
 * Since he is racing for 15 years, he has lots of friends who are Formula 1 drivers as well.
 * Since F1 drivers travel around the world often, he can only keep in touch with his friends via our app.
-* He wants to buy gifts for his friend Daniel Ricciardo for his birthday but he forgot the exact date.
+* He wants to buy gifts for his friend Daniel Ricciardo for his birthday, but he forgot the exact date.
 * He wants to make sure the date.
 * He also wants to learn more about Daniel's hobbies so that he can buy a better gift for him.
 ## Preconditions
@@ -16,7 +16,7 @@
 * He wants to login with his phone.
 * He wants to enter Daniel's profile.
 ## Acceptance Criteria
-* () Unregistered users shall be able to register either using an username/password or their social media accounts.
+* () Unregistered users shall be able to register either using a username/password or their social media accounts.
 * () Registered users shall be able to login either using their username/password or social media.
 * () Users who forgot their password shall be able to reset their passwords by clicking "Forgot Password?".
 * () Users shall be initially directed to their homepages. 
@@ -41,6 +41,6 @@
 * He saw the posts Daniel sended to different public communities.
 * He tapped the about button to see Daniel's personal information.
 * He saw Daniel's bio and see his birthday and hometown.
-* He also see the hobbies of Daniel and choose a gift based on these.
+* He also sees the hobbies of Daniel and choose a gift based on these.
 
 ![Ekran görüntüsü 2021-04-17 201120](https://user-images.githubusercontent.com/48605634/115121084-7a075880-9fb9-11eb-9851-ce52710341a0.png)
