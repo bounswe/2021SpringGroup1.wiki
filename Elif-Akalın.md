@@ -4,6 +4,8 @@ I'm Elif Akalın. I'm a Computer Engineering student in Boğaziçi University. T
 I'm a part time tutor in [Hub21](https://www.thehub21.com/) where I give coding lessons in English on Scratch and Unity to children aging between 7-11.
 I have internship experience in iOS app development, frontend and backend development. In addition, I'm interested in game development.
 
+I'm into sailing and running. In my free time, I play video games, explore for some new music and try to improve my electric guitar skills.
+
 ## Contact
 
 * [LinkedIn](https://www.linkedin.com/in/elifakalin/)
