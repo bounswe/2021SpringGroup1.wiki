@@ -21,14 +21,14 @@
 * She wishes to find a tournament which fits her schedule.
 
 ## Acceptance Criteria
-* Users should be able to stay logged-in after closing the app or browser.
-* Posts must support multiple data field types including text, image, location.
-* For several types of data fields used in posts, there must be some pre-defined comparison methods and queries to be used in filtering posts.
-* Users must use a pre-defined datatype template for posting.
-* Users should be able to add existing tags to their posts.
-* Post datatypes must support some text formatting including dropdown texts and hyperlinks.
-* Users should be able to browse posts in groups based on their datatypes.
-* Users should be search and filter specific types of posts with some pre-defined comparison methods and queries based on the data fields of the post.
+* (1.1.1.2.2) Users should be able to stay logged-in after closing the app or browser.
+* (1.2.7.9) Posts must support multiple data field types including text, image, location.
+* (1.2.4) For several types of data fields used in posts, there must be some pre-defined comparison -methods and queries to be used in filtering posts.
+* (1.2.7.10) Users must use a pre-defined datatype template for posting.
+* (1.2.4) Users should be able to add existing tags to their posts.
+* (1.2.7.9) Post datatypes must support some text formatting including dropdown texts and hyperlinks.
+* (1.2.3.3) Users should be able to browse posts in groups based on their datatypes.
+* (1.2.7.11) Users should be search and filter specific types of posts with some pre-defined comparison methods and queries
 
 
 ## Scenario with Mockups
