@@ -18,19 +18,19 @@
 * He wants to enter Daniel's profile.
 * He wants to tap the "about" button to see Daniel's personal info.
 ## Acceptance Criteria
-* () Unregistered users shall be able to register either using a username/password or their social media accounts.
-* () Registered users shall be able to login either using their username/password or social media.
-* () Users who forgot their password shall be able to reset their passwords by clicking "Forgot Password?".
-* () Users shall be initially directed to their homepages. 
-* () Users shall be able to switch to their homepage, communities, friends and liked posts. 
-* () Users shall be able to search and filter posts according to several criteria.
-* () Users shall be able to configure privacy options as well as app options from the settings menu.
-* () Users shall be able to search for and sort friends by several criteria.
-* () Users shall be able to post on communities they belong to.
-* () Users shall be able to see information about their friends.
-* () Users shall be able to see the public posts their friends shared.
-* () Users shall be able to see the communities followed by their friends.
-* () Users shall be able to see the posts that are liked by their friends. 
+* (1.1.1.1.1 and 1.1.1.1.6) Unregistered users shall be able to register either using a username/password or their social media accounts.
+* (1.1.1.2.1) Registered users shall be able to login either using their username/password or social media.
+* (1.1.1.3.2) Users who forgot their password shall be able to reset their passwords by clicking "Forgot Password?".
+* (1.1.1.2.4) Users shall be initially directed to their homepages.
+* (1.2.5.3) Users shall be able to switch to their homepage, communities, friends and liked posts.
+* (1.2.3 and 1.2.4) Users shall be able to search and filter posts according to several criteria.
+* (1.1.1.4) Users shall be able to configure privacy options as well as app options from the settings menu.
+* (1.2.6.4 and 1.2.7.5) Users shall be able to search for and sort friends by several criteria.
+* (1.1.2.2) Users shall be able to post on communities they belong to.
+* (1.1.1.4) Users shall be able to see information about their friends.
+* (1.1.1.4.1) Users shall be able to see the public posts their friends shared.
+* (1.1.1.4) Users shall be able to see the communities followed by their friends.
+* (1.1.2.3) Users shall be able to see the posts that are liked by their friends.
 
 ## Scenario with Mockups
 * Sebastian Vettel was a user, and he has been using this app for four months.
