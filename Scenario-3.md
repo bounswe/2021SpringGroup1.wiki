@@ -41,4 +41,19 @@
 * She presses the create new post button.
 * She fills the pre-determined fields of the tournament datatype and posts it.
 
+## Mockup
 
+* Beth views the "Chess Lovers" page.
+![01](https://user-images.githubusercontent.com/56560206/115218483-450d1a00-a10f-11eb-83e5-7911d6ff8302.png)
+
+* She selects "Tournament" tab.
+<br>![02](https://user-images.githubusercontent.com/56560206/115218523-4fc7af00-a10f-11eb-8b8a-40d0a5ed3346.png)
+
+* She filters the posts on her preferences.
+![03](https://user-images.githubusercontent.com/56560206/115218552-57875380-a10f-11eb-9d7d-acc5707f8228.png)
+
+* There is no tournament fitting her.
+![04](https://user-images.githubusercontent.com/56560206/115218572-5d7d3480-a10f-11eb-8f7e-03ce5468c0b4.png)
+
+* She creates a new Tournament post.
+![05](https://user-images.githubusercontent.com/56560206/115218593-63731580-a10f-11eb-8b33-3b93252fcff4.png)
