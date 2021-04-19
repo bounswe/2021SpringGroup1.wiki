@@ -59,7 +59,7 @@ I have more than 50 repositories and 19 of them which are good projects are priv
 * Creating discord server and channels 
 * Creating <a href="https://github.com/bounswe/2021SpringGroup1/wiki/Meeting-3" target="_blank">Meeting 3</a> page
 * Updating <a href="https://github.com/bounswe/2021SpringGroup1/wiki/Questions">Questions Page</a>
-
+* Grouping <a href="https://github.com/bounswe/2021SpringGroup1/wiki/Scenario-2">Scenario 2</a> of Acceptance Criteria for Mockup Asssignment with <a href="https://github.com/bounswe/2021SpringGroup1/wiki/Emrah-Do%C4%9Fan" >Emrah Doğan</a>
 </details>
 
 <details>
