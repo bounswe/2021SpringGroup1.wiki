@@ -1,3 +1,5 @@
+![Sebastian Bettel](https://pbs.twimg.com/profile_images/1367132645050757121/RJA_cCQR.jpg)
+<br>_Sebastian Bettel_
 ## Persona
 * Sebastian Vettel
 * 33 years old
