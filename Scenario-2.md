@@ -1,11 +1,12 @@
 ## Persona
 * Sebastian Vettel
-* 33 Years Old
-* He Is From Heppenheim, West Germany
-* He Is Married and has two children
+* 33 years old
+* He is from Heppenheim, West Germany
+* He is married and has two children
+* He is a Formula 1 driver for Aston Martin
 ## Story
-* Sebastian Vettel downloaded our app months ago and using it to follow the news about F1 and F1 communities.
-* Since he is racing for 15 years, he has lots of friends who are Formula 1 drivers as well.
+* Sebastian Vettel downloaded our app months ago and uses it to follow the news about F1 and F1 communities.
+* Since he has been racing for 15 years, he has lots of friends who are Formula 1 drivers as well.
 * Since F1 drivers travel around the world often, he can only keep in touch with his friends via our app.
 * He wants to buy gifts for his friend Daniel Ricciardo for his birthday, but he forgot the exact date.
 * He wants to make sure the date.
@@ -15,6 +16,7 @@
 ## Goals
 * He wants to login with his phone.
 * He wants to enter Daniel's profile.
+* He wants to press the "about" button to see Daniel's personal info.
 ## Acceptance Criteria
 * () Unregistered users shall be able to register either using a username/password or their social media accounts.
 * () Registered users shall be able to login either using their username/password or social media.
@@ -38,10 +40,10 @@
 * He was logged in and directed to his homepage. He used the sidebar to switch to friends view.
 * He saw his friends. They were sorted as date followed: latest.
 * He tapped Daniel Ricciardo's page.
-* He saw the posts Daniel sended to different public communities.
+* He saw the posts Daniel sent to different public communities.
 * He tapped the about button to see Daniel's personal information.
-* He saw Daniel's bio and see his birthday and hometown.
-* He also sees the hobbies of Daniel and choose a gift based on these.
+* He saw Daniel's bio and saw his birthday and hometown.
+* He also saw the hobbies of Daniel and chose a gift based on these.
 
 ![Ekran görüntüsü 2021-04-19 213729](https://user-images.githubusercontent.com/48605634/115286288-94773880-a157-11eb-9e70-10b2d8ea4d0d.png)
 ![Ekran görüntüsü 2021-04-19 213758](https://user-images.githubusercontent.com/48605634/115286370-abb62600-a157-11eb-8b66-6b342888970b.png)
