@@ -1,9 +1,69 @@
 Hello,
 I'm Elif Akalın. I'm a Computer Engineering student in Boğaziçi University. This is my personal page for CMPE 352.
 
+I'm a part time tutor in Hub21 where I give coding lessons in English on Scratch and Unity to children aging between 7-11.
+I have internship experience in iOS app development, frontend and backend development. In addition, I'm interested in game development.
+
 ## Contact
 
 * [LinkedIn](https://www.linkedin.com/in/elifakalin/)
 * [GitHub](https://github.com/elxif)
 * [email](mailto:elifnurakalin@gmail.com)
 
+# Time Tracking
+
+<details>
+<summary>Week 1</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Scheduled and attended our first meeting. | 1h | Meeting |
+| Edited this personal page, added personal information. | 30m | Documentation |
+| Researched for Github repositories. | 1h | Research |
+
+We conducted our first meeting on 28th of March. We decided on the time and places of our meetings and the communication portal.
+
+ ### Issues 
+- [x] [Favorite Repositories](https://github.com/bounswe/2021SpringGroup1/issues/3)
+- [x] [Creating Personal Wiki Pages](https://github.com/bounswe/2021SpringGroup1/issues/2)
+- [X] [Adding explanation on favorite github repos](https://github.com/bounswe/2021SpringGroup1/issues/6)
+</details>
+
+<details>
+<summary>Week 2</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Researched for some similar projects and their applications. | 1h | Research |
+
+
+ ### Issues
+- [x] [Populate the wiki pages!](https://github.com/bounswe/2021SpringGroup1/issues/14)
+
+</details>
+
+<details>
+<summary>Week 3</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| There wasn't much to do but research. | 1h | Research |
+
+</details>
+
+<details>
+<summary>Week 4</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Scheduled a meeting with the group and the TA. | 1h | Meeting |
+| Attended the group meeting. | 1h | Meeting |
+| Attended the customer meeting to clarify the project. | 1h | Meeting |
+| Met with Berke and Hakan to create our third scenario and mockups. | 4h | Documentation |
+| Reviewed the other 2 scenario and mockups of our group. | 1h | Documentation |
+
+</details>
