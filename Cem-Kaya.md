@@ -88,7 +88,7 @@ This was the second week of the course CMPE352. We received our project details 
 <details> <summary> <b>Week3</b> </summary>
   <table style="width:100%">
   <tr>
-    <td>Customer Meering(PS)</td>
+    <td>Customer Meeting(PS)</td>
     <td> 2h</td>
     <td>Meeting</td>
   </tr>
@@ -102,6 +102,38 @@ This was the second week of the course CMPE352. We received our project details 
 This was the third week of the course CMPE352. We inspected our project details and tried to determine requirements based on the information given to us. The unscheduled PS on tuesday was very informative. We tried and updated our project requirements and project related questions accordingly. I think we require a face-to-face meeting with our customer to better determine the project requirements.</par> 
  </details>
 
+<details> <summary> <b>Week4</b> </summary>
+  <table style="width:100%">
+  <tr>
+    <td>Customer Meeting</td>
+    <td>1h</td>
+    <td>Meeting</td>
+  </tr>
+  <tr>
+    <td>Weekly Meetings</td>
+    <td>1h</td>
+    <td>Meeting</td>
+  </tr>
+  <tr>
+    <td>Researching Mockup UI Creation</td>
+    <td>1h</td>
+    <td>Research</td>
+  </tr>
+  <tr>
+    <td>Designing the UI</td>
+    <td>2h</td>
+    <td>Assignment</td>
+  </tr>
+  <tr>
+    <td>Creating Scenario I(With Yunus)</td>
+    <td>1h 15min</td>
+    <td>Assignment</td>
+  </tr>
 
+
+</table>
+<par>
+This was the fourth week of the course CMPE352. We were assigned the task of creating mockup scenarios for the project. After having our weekly meeting and the customer meeting, we split the assignment among the group members. I was assigned creating <a href="https://github.com/bounswe/2021SpringGroup1/wiki/Scenario-1">Scenario I: Moderating a Community</a> with Yunus. I researched tools to create mock UIs and created one for our scenario. We met with Yunus and created Scenario I on the following day. We used the meeting notes from the customer meeting and created the Persona 'John Doe'. While doing this, we realized there were a lot of requirements missing on our current project requirements page. We made a note of the requirements we have realized, and added them to the project requirements after discussing them with the project group.</par> 
+ </details>
 
 
