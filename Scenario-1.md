@@ -1,4 +1,6 @@
 ## Persona
+<img src="https://yt3.ggpht.com/a/AATXAJwxLw8NzAyt6CNq8V7jSy3RmzeZDfiFzq0OLA=s900-c-k-c0xffffffff-no-rj-mo" width="200px"></img>
+
 * John Doe
 * 23 Years Old
 * Boğaziçi University Junior Student
