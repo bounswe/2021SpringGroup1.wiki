@@ -132,6 +132,11 @@ To be honest i didnt do much this week because there wasn't any task we need to 
     <td>Meeting</td>
   </tr>
   <tr>
+    <td>Making Mockup Scenario 1 (with <a href="https://github.com/bounswe/2021SpringGroup1/wiki/Cem-Kaya">Cem</a>)</td>
+    <td>1 hour</td>
+    <td>Meeting</td>
+  </tr>
+  <tr>
     <td>Editing 1st Scenario</td>
     <td>30 mins</td>
     <td>Documentation</td>
