@@ -46,3 +46,92 @@
 </table>
 
 </details>
+
+<details>
+  <summary>Week 2</summary>
+  <table style="width:100%">
+  <tr>
+    <th>Task</th>
+    <th>Duration</th>
+    <th>Type of Work</th>
+  </tr>
+  <tr>
+    <td>Attended our  meeting</td>
+    <td>1 hour</td>
+    <td>Meeting</td>
+  </tr>
+<tr>
+    <td> Wrote privacy requirements of our project </td>
+    <td>1.5 hours</td>
+    <td>Documentation</td>
+  </tr>
+<tr>
+    <td> Researched some similar projects, like reddit, twitter, facebook, etc.</td>
+    <td> 30 minutes</td>
+    <td>Research</td>
+  </tr>
+<tr>
+</table>
+
+</details>
+
+
+<details>
+  <summary>Week 3</summary>
+  <table style="width:100%">
+  <tr>
+    <th>Task</th>
+    <th>Duration</th>
+    <th>Type of Work</th>
+  </tr>
+  
+<tr>
+    <td> Spent time on similar apps like reddit, facebook, etc. to get some user experience  </td>
+    <td> 2 hours </td>
+    <td> Research </td>
+  </tr>
+
+<tr>
+</table>
+
+</details>
+
+<details>
+  <summary>Week 4</summary>
+  <table style="width:100%">
+  <tr>
+    <th>Task</th>
+    <th>Duration</th>
+    <th>Type of Work</th>
+  </tr>
+  
+<tr>
+    <td> Attended the group meeting  </td>
+    <td> 1 hour </td>
+    <td> Meeting </td>
+  </tr>
+<tr>
+    <td> Attended the customer meeting with our TA</td>
+    <td> 1 hour </td>
+    <td> Meeting </td>
+  </tr>
+<tr>
+    <td> Created mockup pictures w/Muhammed </td>
+    <td> 2 hours </td>
+    <td> Research and Documentation </td>
+  </tr>
+<tr>
+    <td> Wrote mockup story and edited the github page w/Muhammed </td>
+    <td> 2 hours </td>
+    <td> Documentation </td>
+  </tr>
+<tr>
+    <td> Reviewed Scenario 1 and Scenario 3 </td>
+    <td> 30 minutes </td>
+    <td> Documentation </td>
+  </tr>
+
+<tr>
+</table>
+
+</details>
