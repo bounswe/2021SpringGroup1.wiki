@@ -23,7 +23,7 @@
     <td>Meeting</td>
   </tr>
 <tr>
-    <td>Watched [Git For Ages 4 and Up](https://www.youtube.com/watch?v=1ffBJ4sVUb4) </td>
+    <td>Watched Git For Ages 4 and Up video </td>
     <td>1.5 hours</td>
     <td>Research</td>
   </tr>
@@ -33,7 +33,7 @@
     <td>Documentation</td>
   </tr>
 <tr>
-    <td>Discovered a really cool github repo named [First Contributions](https://github.com/firstcontributions/first-contributions)</td>
+    <td>Discovered a really cool github repo named "First Contributions"</td>
     <td>15 minutes</td>
     <td>Research</td>
   </tr>
