@@ -137,3 +137,30 @@ This was the fourth week of the course CMPE352. We were assigned the task of cre
  </details>
 
 
+<details> <summary> <b>Week5</b> </summary>
+  <table style="width:100%">
+  <tr>
+    <td>Weekly Meeting</td>
+    <td>1h</td>
+    <td>Meeting</td>
+  </tr>
+  <tr>
+    <td>Learning UML</td>
+    <td>1h</td>
+    <td>Research</td>
+  </tr>
+  <tr>
+    <td>Designing use cases</td>
+    <td>1h 30min</td>
+    <td>Assignment</td>
+  </tr>
+  <tr>
+    <td>Coloring The Use Case Diagram</td>
+    <td>30min</td>
+    <td>Assignment</td>
+  </tr>
+</table>
+<par>
+This was the fifth week of the course CMPE352. We were assigned the task of creating use case scenarios, class diagrams and sequence diagrams. After having our weekly meeting, we decided to learn more about UML, use cases, class diagrams and sequence diagrams. We split the assignment among the group members. I was in the group that mostly worked on use cases. We used lucid.io to create our diagrams. On tuesday, I attended the PS and made a note of the constructive critisizm from our teaching assistant, and we tried to modify our diagram accordingly.</par> 
+ </details>
+
