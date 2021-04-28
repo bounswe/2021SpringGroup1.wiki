@@ -160,3 +160,41 @@ Also, i opened 1 issue this week.
 </par> 
  </details>
 
+
+<details> <summary> <b>Week5</b> </summary>
+  <table style="width:100%">
+  <tr>
+    <th>Task</th>
+    <th>Duration</th>
+    <th>Type of Work</th>
+  </tr>
+  <tr>
+    <td>Group Meeting</td>
+    <td>1 hour</td>
+    <td>Meeting</td>
+  </tr>
+  <tr>
+    <td>Research about Use Case and Class Diagram</td>
+    <td>1 hour</td>
+    <td>Research</td>
+  </tr>
+  <tr>
+    <td>Making Use Case Diagram Version 1</td>
+    <td>1.5 hour</td>
+    <td>Documentation</td>
+  </tr>
+  <tr>
+    <td>Editing Class Diagram (with <a href="https://github.com/bounswe/2021SpringGroup1/wiki/Berke-Argın">Berke</a>)</td>
+    <td>45 mins</td>
+    <td>Documentation</td>
+  </tr>
+</table>
+
+<par>
+At the start of this week we meet up as a group and realized the task ahead is not simple so everyone should study before doing anything.
+So i try to understand how to build a use case and class diagram. I admit i didn't look up for sequence diagram this week.
+Anyway, i created Use Case Scenario version 1. My group members organized it a bit and colored afterwards.
+Also, i meet with Berke and we discussed about class diagram and i filled up user, moderator, community creator functions.
+</par> 
+ </details>
+
