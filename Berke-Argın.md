@@ -81,4 +81,35 @@ This week we made significant steps in project planning. Customer meeting we mad
 
 
 </details>
+<details>
+<summary>Week 5</summary>
+<br>
 
+| Task | Duration | Type |
+| --- | --- | --- |
+| Attended to weekly PS where we discussed on previous and current assignment.| 1 hour | Meeting |
+| Attended to weekly team meeting to discuss the task at hand and work share.| 1 hour | Meeting|
+| Researched UML documentation and examples.| 1.5 hour | Research |
+| Researched older repositiories.| 30 min | Research |
+| Sketched an initial outline for the class diagram.| 1 hour | Research|
+| Realized a [class diagram](https://github.com/bounswe/2021SpringGroup1/wiki/Design-Documents-Class) with one of my teammates through [Lucidchart.](https://lucid.app/lucidchart/497b4409-0e1f-4c76-b5d4-faf3bbf76b08/edit?page=0_0#) | 2 hours | Documentation |
+| Reviewed the use case diagram and gave feedback to my teammates | 30 min | Research |
+
+This week, we realized the first phase of the Desing Documents assignment. I was responsible for creating a class diagram. I have learned many things on both UML and overall software design process. At the end of the week, we managed to form use case diagram and class diagram.
+
+</details>
+<details>
+<summary>Week 6</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Attended to weekly PS where we recieved feedback on our use case and class diagram.| 1 hour | Meeting |
+| Researched UML sequence diagrams through documentations.| 30 min| Research|
+| Researched older repositiories for sequence diagrams.| 30 min | Research |
+| Realized sequence diagrams [1](https://github.com/bounswe/2021SpringGroup1/wiki/Design-Documents-Sequence#1-creating-post-in-a-community), [2](https://github.com/bounswe/2021SpringGroup1/wiki/Design-Documents-Sequence#2-creating-post-templates-in-a-community) and [3](https://github.com/bounswe/2021SpringGroup1/wiki/Design-Documents-Sequence#3-filtering-and-searching-in-feeds) with one of my teammates through [Lucidchart.](https://lucid.app/lucidchart/497b4409-0e1f-4c76-b5d4-faf3bbf76b08/edit?page=0_0#) | 2.5 hours | Documentation |
+| Reviewed all design diagrams and gave a brief feedback. | 30 min | Research |
+
+This week we completed Design Documents assignment.
+
+</details>
