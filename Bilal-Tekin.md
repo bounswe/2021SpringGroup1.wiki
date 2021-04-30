@@ -73,3 +73,12 @@ I have more than 50 repositories and 19 of them which are good projects are priv
 * Grouping <a href="https://github.com/bounswe/2021SpringGroup1/wiki/Scenario-2">Scenario 2</a> of Acceptance Criteria for Mockup Asssignment with <a href="https://github.com/bounswe/2021SpringGroup1/wiki/Emrah-Do%C4%9Fan" >Emrah Doğan</a>
 * Grouping <a href="https://github.com/bounswe/2021SpringGroup1/wiki/Scenario-3">Scenario 3</a> of Acceptance Criteria for Mockup Asssignment with <a href="https://github.com/bounswe/2021SpringGroup1/wiki/Emrah-Do%C4%9Fan" >Emrah Doğan</a>
 </details>
+
+<details>
+<summary><strong> The Week 5 </strong></summary>
+
+* Attendding Team Meeting.
+* Taking notes until <a href="https://github.com/bounswe/2021SpringGroup1/wiki/Meeting-5">meeting 5</a> is completed
+* Creating and completing <a href="https://github.com/bounswe/2021SpringGroup1/wiki/Meeting-5" target="_blank">User Sequence Diagrams</a>
+* Creating <a href="https://github.com/bounswe/2021SpringGroup1/wiki/Questions">UserSequence</a>, <a href="https://github.com/bounswe/2021SpringGroup1/wiki/Questions">Classes</a>, and <a href="https://github.com/bounswe/2021SpringGroup1/wiki/Questions">UseCases</a> pages in Github.
+</details>
