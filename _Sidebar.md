@@ -52,8 +52,16 @@
 ###  📃 Mockup Scenarios
 * [Mockup Scenarios](https://github.com/bounswe/2021SpringGroup1/wiki/Mockup-Scenarios)
 
-###  📃 Mockup Scenarios
-* [Design Documents](https://github.com/bounswe/2021SpringGroup1/wiki/Design-Documents)
+
+<details>
+ <summary>:heavy_check_mark: Design Documents</summary>  
+
+* [Class](https://github.com/bounswe/2021SpringGroup1/wiki/Design-Documents-Class)
+* [Use Case](https://github.com/bounswe/2021SpringGroup1/wiki/Design-Documents-UseCase)
+* [Sequence](https://github.com/bounswe/2021SpringGroup1/wiki/Design-Documents-Sequence)
+
+</details>
+
 
 ### ❓ Questions
 * [Questions](https://github.com/bounswe/2021SpringGroup1/wiki/Questions)
