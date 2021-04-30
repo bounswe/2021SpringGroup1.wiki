@@ -52,6 +52,10 @@
 ###  📃 Mockup Scenarios
 * [Mockup Scenarios](https://github.com/bounswe/2021SpringGroup1/wiki/Mockup-Scenarios)
 
+### Diagrams
+* [Class Diagram](https://github.com/bounswe/2021SpringGroup1/wiki/Design-Documents-Class)
+* [Use Case Diagram](https://github.com/bounswe/2021SpringGroup1/wiki/Design-Documents-UseCase)
+* [Sequence Diagram](https://github.com/bounswe/2021SpringGroup1/wiki/Design-Documents-Sequence)
 
 ###  📃 Design Documents
 * [Design Documents](https://github.com/bounswe/2021SpringGroup1/wiki/Design-Documents)
