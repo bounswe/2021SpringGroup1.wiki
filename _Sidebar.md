@@ -51,6 +51,10 @@
 
 ###  📃 Mockup Scenarios
 * [Mockup Scenarios](https://github.com/bounswe/2021SpringGroup1/wiki/Mockup-Scenarios)
+
+###  📃 Mockup Scenarios
+* [Design Documents](https://github.com/bounswe/2021SpringGroup1/wiki/Design-Documents)
+
 ### ❓ Questions
 * [Questions](https://github.com/bounswe/2021SpringGroup1/wiki/Questions)
 
