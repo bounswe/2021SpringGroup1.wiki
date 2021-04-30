@@ -79,6 +79,6 @@ I have more than 50 repositories and 19 of them which are good projects are priv
 
 * Attendding Team Meeting.
 * Taking notes until <a href="https://github.com/bounswe/2021SpringGroup1/wiki/Meeting-5">meeting 5</a> is completed
-* Creating and completing <a href="https://github.com/bounswe/2021SpringGroup1/wiki/Meeting-5" target="_blank">User Sequence Diagrams</a>
-* Creating <a href="https://github.com/bounswe/2021SpringGroup1/wiki/Questions">UserSequence</a>, <a href="https://github.com/bounswe/2021SpringGroup1/wiki/Questions">Classes</a>, and <a href="https://github.com/bounswe/2021SpringGroup1/wiki/Questions">UseCases</a> pages in Github.
+* Creating and completing <a href="https://github.com/bounswe/2021SpringGroup1/wiki/Design-Documents-Sequence" target="_blank">User Sequence Diagrams</a> in LucidChart
+* Creating <a href="https://github.com/bounswe/2021SpringGroup1/wiki/Design-Documents-Sequence">UserSequence</a>, <a href="https://github.com/bounswe/2021SpringGroup1/wiki/Design-Documents-Class">Classes</a>, and <a href="https://github.com/bounswe/2021SpringGroup1/wiki/Design-Documents-UseCase">UseCases</a> pages in Github.
 </details>
