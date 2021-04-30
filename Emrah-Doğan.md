@@ -12,45 +12,181 @@ My name is Emrah.  I'm a Computer Engineering student at Bogazici University. Th
 ## Time Tracking
 
 <details>
-
 <summary><strong> Week 1 </strong></summary>
-<b> Total time taken : 2.5 hours </b>  <br>
-1. Creating my <a href="https://github.com/bounswe/2021SpringGroup1/wiki/Emrah-Do%C4%9Fan/" >Personal Wiki Page</a> <br>
-2. Creating <a href="https://github.com/bounswe/2021SpringGroup1/wiki/Schedule" > Communication Plan </a> <br>
-3. Liked Repository Research and adding to <a href="https://github.com/bounswe/2021SpringGroup1/wiki/Favorite-Repos" > Pillow </a> <br>
- The part which impress me is that this library provides extensive file format support, an efficient internal representation, and fairly powerful image processing capabilities to Python interpreter. <br>
-4. Looking at the some part of <a href="https://www.youtube.com/watch?v=1ffBJ4sVUb4" > suggested video </a> <br>
+<table style="width:100%">
+  <tr>
+    <th>Task</th>
+    <th>Duration</th>
+    <th>Type of Work</th>
+  </tr>
+  <tr>
+    <td>Weekly Meeting</td>
+    <td>1h 15min</td>
+    <td>Meeting</td>
+  </tr>
+  <tr>
+    <td>Creating my <a href="https://github.com/bounswe/2021SpringGroup1/wiki/Emrah-Do%C4%9Fan/" >Personal Wiki Page</a></td>
+    <td>1h</td>
+    <td>Documentation</td>
+  </tr>
+  <tr>
+    <td>Creating <a href="https://github.com/bounswe/2021SpringGroup1/wiki/Schedule" > Communication Plan </a></td>
+    <td>1h</td>
+    <td>Meeting and Documentation</td>
+  </tr>
+  <tr>
+    <td>Liked Repository Research</td>
+    <td>30min</td>
+    <td>Research and Documentation</td>
+  </tr>
+  <tr>
+    <td>Looking at the some part of <a href="https://www.youtube.com/watch?v=1ffBJ4sVUb4" > suggested video </a></td>
+    <td>30min</td>
+    <td>Research</td>
+  </tr>
+</table>
+<br>
 
+I met my friends in my group and created my personal page. What is wiki, how to use them, I learned. I made a favorite repo search and added it to the favorite repo page with its explanation. <br>
+Liked Repository Research and adding to <a href="https://github.com/bounswe/2021SpringGroup1/wiki/Favorite-Repos" > Pillow </a> : <br>
+ The part which impress me is that this library provides extensive file format support, an efficient internal representation, and fairly powerful image processing capabilities to Python interpreter. <br>
 </details>
+
 
 <details>
 <summary><strong> Week 2 </strong></summary>
-<b> Total time taken : 4 hours </b>  <br>
+<table style="width:100%">
+  <tr>
+    <th>Task</th>
+    <th>Duration</th>
+    <th>Type of Work</th>
+  </tr>
+  <tr>
+    <td>Weekly Meeting</td>
+    <td>40min</td>
+    <td>Meeting</td>
+  </tr>
+  <tr>
+    <td>Updating System Requirements</td>
+    <td>4h</td>
+    <td>Research and Documentation</td>
+  </tr>
+</table>
+The main importance of this week was to choose the project we were going to implement and to consider the requests of the candidate projects.
+After our project was determined, I determined the project requirements and added the necessary items. <br>
 <b>Created tabs</b> <br>
 1.2.1, 1.2.1.1, 1.2.1.2, 1.2.1.3, 1.2.1.4, 1.2.1.5, 1.2.1.6, 1.2.1.7, 1.2.1.7.1,  1.2.1.7.2,  1.2.1.7.3,  1.2.1.7.4 <br>
 1.2.2, 1.2.2.1, 1.2.2.2, 1.2.2.3, 1.2.2.4, 1.2.2.5, 1.2.2.6 <br>
 1.2.3.4 <br>
 1.2.4, 1.2.4.1, 1.2.4.1.1, 1.2.4.1.2, 1.2.4.1.3, 1.2.4.1.4, 1.2.4.1.5, 1.2.4.1.6, 1.2.4.1.7 <br>
 1.2.5, 1.2.5.1, 1.2.5.2, 1.2.5.3, 1.2.5.4, 1.2.5.5 <br>
- 
 </details>
+
 
 <details>
 <summary><strong> Week 3 </strong></summary>
-<b> Total time taken : 1 hours </b>  <br>
-1. Analyzing and updating the System Requirements
+<table style="width:100%">
+  <tr>
+    <th>Task</th>
+    <th>Duration</th>
+    <th>Type of Work</th>
+  </tr>
+  <tr>
+    <td>Analyzing and updating the System Requirements</td>
+    <td>1h</td>
+    <td>Research and Documentation</td>
+  </tr>
+  <tr>
+    <td>Customer Meeting (PS)</td>
+    <td>2h</td>
+    <td>Meeting</td>
+  </tr>
+</table>
+There are not many assignments this week.
+The only thing that matters these weeks is Customer meeting Ps. It is a good introduction to what customer expect from us.
 </details>
 
 
 <details>
 <summary><strong> Week 4 </strong></summary>
-<b> Total time taken : 6 hours </b>  <br>
-1. Customer Meeting  <br>
-2. Grouping Scenario 2 of Acceptance Criteria for Mockup Asssignment with <a href="https://github.com/bounswe/2021SpringGroup1/wiki/Bilal-Tekin" >Bilal Tekin</a> <br>
-3. Grouping Scenario 3 of Acceptance Criteria for Mockup Asssignment with <a href="https://github.com/bounswe/2021SpringGroup1/wiki/Bilal-Tekin" >Bilal Tekin</a> <br>
-4. Investigate and think about System Requirements
-5. Thinking Questions for Questions Page
+<table style="width:100%">
+  <tr>
+    <th>Task</th>
+    <th>Duration</th>
+    <th>Type of Work</th>
+  </tr>
+  <tr>
+    <td>Customer Meeting</td>
+    <td>2h</td>
+    <td>Meeting</td>
+  </tr>
+  <tr>
+    <td>Weekly Meeting</td>
+    <td>1h</td>
+    <td>Meeting</td>
+  </tr>
+  <tr>
+    <td>Grouping Scenario 2 of Acceptance Criteria for <br> Mockup Asssignment with <a href="https://github.com/bounswe/2021SpringGroup1/wiki/Bilal-Tekin" >Bilal Tekin</a></td>
+    <td>1h</td>
+    <td>Research and Documentation</td>
+  </tr>
+  <tr>
+    <td>Grouping Scenario 3 of Acceptance Criteria for <br> Mockup Asssignment with <a href="https://github.com/bounswe/2021SpringGroup1/wiki/Bilal-Tekin" >Bilal Tekin</a> <br> </td>
+    <td>1h</td>
+    <td>Research and Documentation</td>
+  </tr>
+  <tr>
+    <td>Investigate and think about System Requirements</td>
+    <td>1h 30min</td>
+    <td>Research</td>
+  </tr>
+  <tr>
+    <td>Thinking Questions for Questions Page</td>
+    <td>30min</td>
+    <td>Research</td>
+  </tr>
+</table>
+Before our first meeting with our customer, we decide which questions we should ask him. On friday, we make a meet up with our customer(teaching assistant) and talked about the project. It's was very benifical and removed some uncertainties in the project description. Moreover, this week we create mockup of our system. While doing these, we realized that we need to add new system requirements. I do this adding operations with Bilal. 
 </details>
 
+
+<details>
+<summary><strong> Week 5 - 6 </strong></summary>
+<table style="width:100%">
+  <tr>
+    <th>Task</th>
+    <th>Duration</th>
+    <th>Type of Work</th>
+  </tr>
+  <tr>
+    <td>Weekly Meeting</td>
+    <td>1h</td>
+    <td>Meeting</td>
+  </tr>
+  <tr>
+    <td>Research on UML design</td>
+    <td>1h 30min</td>
+    <td>Research</td>
+  </tr>
+  <tr>
+    <td>Designing Use Cases Diagram</td>
+    <td>3h</td>
+    <td> Assignment </td>
+  </tr>
+  <tr>
+    <td>Customer Meeting (PS)</td>
+    <td>1h 30min</td>
+    <td>Meeting</td>
+  </tr>
+  <tr>
+    <td>Redesign my personal efforts page</td>
+    <td>2h</td>
+    <td>Documentation</td>
+  </tr>
+</table>
+In our weekly meeting, we decided to learn more about UML, use cases, class diagrams and sequence diagrams. We split the assignment among the group members. I worked mostly worked on use cases with Cem, Hakan and Muhammet. <br>
+In this week's PS, we analyze the current process with diagrams and how we can improve it. It was very informative. <br>
+I also redesigned my personal page. I made it look more detailed and better
+</details>
 
 
