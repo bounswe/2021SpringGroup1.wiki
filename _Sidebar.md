@@ -53,14 +53,9 @@
 * [Mockup Scenarios](https://github.com/bounswe/2021SpringGroup1/wiki/Mockup-Scenarios)
 
 
-<details>
- <summary>:heavy_check_mark: Design Documents</summary>  
+###  📃 Design Documents
+* [Design Documents](https://github.com/bounswe/2021SpringGroup1/wiki/Design-Documents)
 
-* [Class](https://github.com/bounswe/2021SpringGroup1/wiki/Design-Documents-Class)
-* [Use Case](https://github.com/bounswe/2021SpringGroup1/wiki/Design-Documents-UseCase)
-* [Sequence](https://github.com/bounswe/2021SpringGroup1/wiki/Design-Documents-Sequence)
-
-</details>
 
 
 ### ❓ Questions
