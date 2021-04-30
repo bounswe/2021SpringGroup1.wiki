@@ -107,3 +107,42 @@ Since there wasn't any assignment I didn't do anything.
 * Emir and I wrote second scenario and designed the UI for this scenario. First we inspect the features of the mockup creation site. Then we designed the UI. Lastly, we wrote the scenario and added all of them to [Scenario 2](https://github.com/bounswe/2021SpringGroup1/wiki/Scenario-2)
 * I also created one [issue](https://github.com/bounswe/2021SpringGroup1/issues/27) about what we did while making mockup.
  </details>
+
+<details> <summary> <b>Week5-6</b> </summary>
+  <table style="width:100%">
+  <tr>
+    <th>Task</th>
+    <th>Duration</th>
+    <th>Type of Work</th>
+  </tr>
+  <tr>
+    <td>Weekly Meeting</td>
+    <td>1h 10 min</td>
+    <td>Meeting</td>
+  </tr>
+  <tr>
+    <td>Research on UML design</td>
+    <td>2h</td>
+    <td>Research and documentation</td>
+  </tr>
+  <tr>
+    <td>Creating scenarios and designing sequence diagrams w/Berke </td>
+    <td>2h</td>
+    <td>Documentation</td>
+  </tr>
+  <tr>
+    <td>Designing basic template of class diagram and reviewing use case diagram</td>
+    <td>1h</td>
+    <td>Documentation</td>
+  </tr>
+  <tr>
+    <td>Updating Personal Page</td>
+    <td>30min</td>
+    <td>Documentation</td>
+  </tr>
+</table>
+
+* Berke and I designed three different sequence diagram and I also created the basic template of sequence diagram. 
+* Also with Emrah and Cem we reviewed use case diagram and make some changes based on the feedback that we got from PS session on Thursday.
+* I also created one [issue](https://github.com/bounswe/2021SpringGroup1/issues/34) about sequence diagram.
+ </details>
