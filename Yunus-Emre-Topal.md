@@ -174,6 +174,11 @@ Also, i opened 1 issue this week.
     <td>Meeting</td>
   </tr>
   <tr>
+    <td>Presenting our work to TA</td>
+    <td>40 mins</td>
+    <td>Meeting</td>
+  </tr>
+  <tr>
     <td>Research about Use Case and Class Diagram</td>
     <td>1 hour</td>
     <td>Research</td>
