@@ -36,6 +36,7 @@
 * [Meeting Notes 3 (10.04.2021)](https://github.com/bounswe/2021SpringGroup1/wiki/Meeting-3)
 * [Meeting Notes 4 (16.04.2021)](https://github.com/bounswe/2021SpringGroup1/wiki/Meeting-4)
 * [Meeting Notes 5 (22.04.2021)](https://github.com/bounswe/2021SpringGroup1/wiki/Meeting-5)
+* [Meeting Notes 6 (02.05.2021)](https://github.com/bounswe/2021SpringGroup1/wiki/Meeting-6)
 
 </details>
 
