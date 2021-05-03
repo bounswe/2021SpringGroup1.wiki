@@ -82,3 +82,16 @@ I have more than 50 repositories and 19 of them which are good projects are priv
 * Creating and completing <a href="https://github.com/bounswe/2021SpringGroup1/wiki/Design-Documents-Sequence" target="_blank">User Sequence Diagrams</a> in LucidChart
 * Creating <a href="https://github.com/bounswe/2021SpringGroup1/wiki/Design-Documents-Sequence">UserSequence</a>, <a href="https://github.com/bounswe/2021SpringGroup1/wiki/Design-Documents-Class">Classes</a>, and <a href="https://github.com/bounswe/2021SpringGroup1/wiki/Design-Documents-UseCase">UseCases</a> pages in Github.
 </details>
+
+<details>
+<summary><strong> The Week 6 </strong></summary>
+
+* Attendding Team Meeting.
+* Taking notes until <a href="https://github.com/bounswe/2021SpringGroup1/wiki/Meeting-6">meeting 6</a> is completed
+* Searching a free timeline tool and updating information there.
+* Creating and arranging workspaces (Jira and Google Documents) to work together
+* Filling Responsibility Matrix for the "First Milestsone Assignment".
+* Create Table of Work for the "First Milestsone Assignment".
+* Creating issues to do before everything else for the assignment.
+
+</details>
