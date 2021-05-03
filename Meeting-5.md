@@ -31,6 +31,6 @@ We had a meeting to make some plans and arrangements about "Design documents - U
 | - | ------------- | ------------- | ------------- |
 | 1 |  Taking notes during the meeting | Bilal Tekin | Until the meeting is over. |
 | 2 | Creating meeting page | Bilal Tekin | 23.04.2021 23.59 |
-| 4 | Learning Lucidchart | Everyone | 23.04.2021 23.59  |
-| 5 | Thinking about classes, sequence and use cases | Everyone  | 23.04.2021 23.59  |
+| 3 | Learning Lucidchart | Everyone | 23.04.2021 23.59  |
+| 4 | Thinking about classes, sequence and use cases | Everyone  | 23.04.2021 23.59  |
 
