@@ -164,3 +164,26 @@ This was the fourth week of the course CMPE352. We were assigned the task of cre
 This was the fifth week of the course CMPE352. We were assigned the task of creating use case scenarios, class diagrams and sequence diagrams. After having our weekly meeting, we decided to learn more about UML, use cases, class diagrams and sequence diagrams. We split the assignment among the group members. I was in the group that mostly worked on use cases. We used lucid.io to create our diagrams. On Tuesday, I attended the PS and made a note of the constructive criticism from our teaching assistant, and we tried to modify our diagram accordingly.</par> 
  </details>
 
+
+<details> <summary> <b>Week6</b> </summary>
+  <table style="width:100%">
+  <tr>
+    <td>Weekly Meeting</td>
+    <td>1h</td>
+    <td>Meeting</td>
+  </tr>
+  <tr>
+    <td>Further work on previous assignment</td>
+    <td>1h</td>
+    <td>Assignment</td>
+  </tr>
+  <tr>
+    <td>Working on the Milestone report</td>
+    <td>1h</td>
+    <td>Assignment</td>
+  </tr>
+</table>
+<par>
+This was the sixth week of the course CMPE352. We were assigned the task of creating our first milestone report. After completing the work on use case diagrams, class diagrams and sequence diagrams, I started working on the milestone report. During our weekly meeting, we decided on what tools to use and how to communicate while creating our first report.</par> 
+ </details>
+
