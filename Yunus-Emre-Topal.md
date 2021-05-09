@@ -203,3 +203,30 @@ Also, i meet with Berke and we discussed about class diagram and i filled up use
 </par> 
  </details>
 
+
+<details> <summary> <b>Week6</b> </summary>
+  <table style="width:100%">
+  <tr>
+    <th>Task</th>
+    <th>Duration</th>
+    <th>Type of Work</th>
+  </tr>
+  <tr>
+    <td>Group Meeting</td>
+    <td>1 hour</td>
+    <td>Meeting</td>
+  </tr>
+  <tr>
+    <td>Filling Personal Parts of Milestone Report</td>
+    <td>30 mins</td>
+    <td>Documentation</td>
+  </tr>
+  <tr>
+    <td>Making Roadmap for Milestone Report</td>
+    <td>1 hour</td>
+    <td>Documentation</td>
+  </tr>
+</table>
+ 
+ </details>
+
