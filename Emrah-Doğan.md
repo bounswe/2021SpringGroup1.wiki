@@ -190,3 +190,42 @@ I also redesigned my personal page. I made it look more detailed and better
 </details>
 
 
+<details>
+<summary><strong> Week 7 </strong></summary>
+<table style="width:100%">
+  <tr>
+    <th>Task</th>
+    <th>Duration</th>
+    <th>Type of Work</th>
+  </tr>
+  <tr>
+    <td>Weekly Meeting</td>
+    <td>1h</td>
+    <td>Meeting</td>
+  </tr>
+  <tr>
+    <td>Reviewed almost all of the work done until Week 7</td>
+    <td>1h</td>
+    <td>Research</td>
+  </tr>
+  <tr>
+    <td>Working on the Gantt chart with teammates</td>
+    <td>2h 30min</td>
+    <td>Assignment</td>
+  </tr>
+  <tr>
+    <td>Reviewed the milestone report and gave feedback to my team</td>
+    <td>30min</td>
+    <td>Assignment </td>
+  </tr>
+  <tr>
+    <td>Filled out my personal column in the RAM</td>
+    <td>1h 30min</td>
+    <td> Documentation </td>
+  </tr>
+</table>
+In weekly meeting, we determined what and how to do it. We have compiled all the work we have done so far in the milestone project. We filled in the personally reserved column in the RAM matrix. <br>
+We also created a Gantt chart using ProjectLibre with all of our teammates.
+</details>
+
+
