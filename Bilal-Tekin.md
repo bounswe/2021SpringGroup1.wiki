@@ -87,11 +87,26 @@ I have more than 50 repositories and 19 of them which are good projects are priv
 <summary><strong> The Week 6 </strong></summary>
 
 * Attendding Team Meeting.
-* Taking notes until <a href="https://github.com/bounswe/2021SpringGroup1/wiki/Meeting-6">meeting 6</a> is completed
+* Taking notes until <a href="https://github.com/bounswe/2021SpringGroup1/wiki/Meeting-6">Meeting 6</a> is completed
 * Searching a free timeline tool and updating information there.
 * Creating and arranging workspaces (Jira and Google Documents) to work together
 * Filling Responsibility Matrix for the "First Milestsone Assignment".
 * Create Table of Work for the "First Milestsone Assignment".
 * Creating issues to do before everything else for the assignment.
+* Creating <a href="https://github.com/bounswe/2021SpringGroup1/wiki/Meeting-6">Meeting Notes 6</a> page
+
+</details>
+
+<details>
+<summary><strong> The Week 7 </strong></summary>
+
+* Attendding Discord and then Zoom Meeting of my team.
+* Taking notes until <a href="https://github.com/bounswe/2021SpringGroup1/wiki/Meeting-6">Meeting 7</a> is completed
+* Because of disadvantages of Jira, we search for another tool for RoadMap (Project Libre)
+* Creating Personal work details for First Milestsone Assignment.
+* Updating Responsibility Matrix according to new labels.
+* Putting some work from Github to the Google Docs.
+* Communicating with my team via discord and zoom frequently during this assignment.
+* Creating <a href="https://github.com/bounswe/2021SpringGroup1/wiki/Meeting-7">Meeting Notes 7</a> page
 
 </details>
