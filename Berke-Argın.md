@@ -113,3 +113,19 @@ This week, we realized the first phase of the Desing Documents assignment. I was
 This week we completed Design Documents assignment.
 
 </details>
+<details>
+<summary>Week 7</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Attended to weekly meeting.| 1 hour | Meeting |
+| Reviewed almost all of the work done until Week 7.| 1 hour | Research|
+| Wrote Executive Summary in Milestone 1.| 1 hour | Documentation|
+| Filled in the personal work summary in the milestone report| 15 min | Documentation |
+| Filled out my personal collumn in the RAM | 30 min | Documentation |
+| Worked on the Gantt chart with teammates | 2.5 hours | Documentation |
+| Reviewed the milestone report and gave feedback to my team | 30 min | Meeting |
+
+This week, I spent most of my time reflecting on the current project status and previous tasks we completed until now.  Our weekly task was on creating a milestone report, which was a great oppurtunity to reflect on the efforts I made and things I have learned until now. I've also learned how to create a Gantt chart using ProjectLibre.
+</details>
