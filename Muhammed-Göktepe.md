@@ -146,3 +146,38 @@ Since there wasn't any assignment I didn't do anything.
 * Also with Emrah and Cem we reviewed use case diagram and make some changes based on the feedback that we got from PS session on Thursday.
 * I also created one [issue](https://github.com/bounswe/2021SpringGroup1/issues/34) about sequence diagram.
  </details>
+
+<details> <summary> <b>Week6</b> </summary>
+  <table style="width:100%">
+  <tr>
+    <th>Task</th>
+    <th>Duration</th>
+    <th>Type of Work</th>
+  </tr>
+  <tr>
+    <td>Weekly Meeting</td>
+    <td>1h</td>
+    <td>Meeting</td>
+  </tr>
+  <tr>
+    <td>Revision of Previous Assignment</td>
+    <td>1h</td>
+    <td>Documentation</td>
+  </tr>
+  <tr>
+    <td>Adding some content to RAM created by Cem</td>
+    <td>1h</td>
+    <td>Documentation</td>
+  </tr>
+  <tr>
+    <td>Creating roadmap Gantt Chart for 1th and 6th week and combine all weeks</td>
+    <td>2h</td>
+    <td>Documentation</td>
+  </tr>
+  <tr>
+    <td>Final Revision of Milestone Report</td>
+    <td>1h</td>
+    <td>Documentation</td>
+  </tr>
+</table>
+ </details>
