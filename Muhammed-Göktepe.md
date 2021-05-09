@@ -108,7 +108,7 @@ Since there wasn't any assignment I didn't do anything.
 * I also created one [issue](https://github.com/bounswe/2021SpringGroup1/issues/27) about what we did while making mockup.
  </details>
 
-<details> <summary> <b>Week5</b> </summary>
+<details> <summary> <b>Week5-6</b> </summary>
   <table style="width:100%">
   <tr>
     <th>Task</th>
@@ -147,7 +147,7 @@ Since there wasn't any assignment I didn't do anything.
 * I also created one [issue](https://github.com/bounswe/2021SpringGroup1/issues/34) about sequence diagram.
  </details>
 
-<details> <summary> <b>Week6</b> </summary>
+<details> <summary> <b>Week7</b> </summary>
   <table style="width:100%">
   <tr>
     <th>Task</th>
