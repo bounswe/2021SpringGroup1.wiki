@@ -103,8 +103,9 @@ I have more than 50 repositories and 19 of them which are good projects are priv
 * Attendding Discord and then Zoom Meeting of my team.
 * Taking notes until <a href="https://github.com/bounswe/2021SpringGroup1/wiki/Meeting-6">Meeting 7</a> is completed
 * Because of disadvantages of Jira, we search for another tool for RoadMap (Project Libre)
+* Completing a part of <a href="https://github.com/bounswe/2021SpringGroup1/wiki/Project-Plan">Timeline (Road Map)</a>
 * Creating Personal work details for First Milestsone Assignment.
-* Updating Responsibility Matrix according to new labels.
+* Updating <a href="https://github.com/bounswe/2021SpringGroup1/wiki/RAM">Responsibility Matrix</a> according to new labels.
 * Putting some work from Github to the Google Docs.
 * Communicating with my team via discord and zoom frequently during this assignment.
 * Creating <a href="https://github.com/bounswe/2021SpringGroup1/wiki/Meeting-7">Meeting Notes 7</a> page
