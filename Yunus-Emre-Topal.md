@@ -217,16 +217,64 @@ Also, i meet with Berke and we discussed about class diagram and i filled up use
     <td>Meeting</td>
   </tr>
   <tr>
+    <td>Studying UML Diagrams</td>
+    <td>1 hour</td>
+    <td>Research</td>
+  </tr>
+  <tr>
+    <td>Reviewing final designs</td>
+    <td>30 mins</td>
+    <td>Review</td>
+  </tr>
+</table>
+ 
+ </details>
+
+
+<details> <summary> <b>Week7</b> </summary>
+  <table style="width:100%">
+  <tr>
+    <th>Task</th>
+    <th>Duration</th>
+    <th>Type of Work</th>
+  </tr>
+  <tr>
+    <td>Group Meeting</td>
+    <td>3 hours</td>
+    <td>Meeting</td>
+  </tr>
+  <tr>
     <td>Filling Personal Parts of Milestone Report</td>
     <td>30 mins</td>
     <td>Documentation</td>
   </tr>
   <tr>
-    <td>Making Roadmap for Milestone Report</td>
+    <td>Making initial Roadmap for Milestone Report</td>
     <td>1 hour</td>
+    <td>Documentation</td>
+  </tr>
+    <tr>
+    <td>Rearranging RoadMap with Group</td>
+    <td>1.5 hour</td>
     <td>Documentation</td>
   </tr>
 </table>
  
  </details>
 
+
+<details> <summary> <b>Week8</b> </summary>
+  <table style="width:100%">
+  <tr>
+    <th>Task</th>
+    <th>Duration</th>
+    <th>Type of Work</th>
+  </tr>
+  <tr>
+    <td>Spring Break</td>
+    <td>1 week</td>
+    <td>Break</td>
+  </tr>
+</table>
+ 
+ </details>
