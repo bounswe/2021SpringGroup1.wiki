@@ -187,3 +187,35 @@ This was the fifth week of the course CMPE352. We were assigned the task of crea
 This was the sixth week of the course CMPE352. We were assigned the task of creating our first milestone report. After completing the work on use case diagrams, class diagrams and sequence diagrams, I started working on the milestone report. During our weekly meeting, we decided on what tools to use and how to communicate while creating our first report.</par> 
  </details>
 
+<details> <summary> <b>Week7</b> </summary>
+  <table style="width:100%">
+  <tr>
+    <td>Weekly Meeting</td>
+    <td>1h</td>
+    <td>Meeting</td>
+  </tr>
+  <tr>
+    <td>Creating the RAM</td>
+    <td>2h</td>
+    <td>Assignment</td>
+  </tr>
+  <tr>
+    <td>Creating Week3 of Gantt Chart, working together to combine weeks.</td>
+    <td>1h</td>
+    <td>Assignment</td>
+  </tr>
+  <tr>
+    <td>Creating and editing several sections of the Milestone report</td>
+    <td>1h</td>
+    <td>Assignment</td>
+  </tr>
+  <tr>
+    <td>Final Revision of the Milestone report</td>
+    <td>1h</td>
+    <td>Assignment</td>
+  </tr>
+</table>
+<par>
+This was the seventh week of the course CMPE352. We were assigned the task of creating our first milestone report. We continued our work from last week. We had several meetings and completed the first report.</par> 
+ </details>
+
