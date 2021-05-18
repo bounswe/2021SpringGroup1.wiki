@@ -32,8 +32,8 @@ We had a meeting to complete about "First Milestsone Assignment - Group Submissi
 | - | ------------- | ------------- | ------------- |
 | 1 | Completing Timeline (Road Map) | Everyone | Until meeting ends |
 | 2 | Executive Summary | *** | Until meeting ends |
-| 3 | Evaluation of the Status of Deliverables | *** | Until meeting ends  |
-| 4 | Evaluation of Tools and Processes Used  | *** | Until meeting ends  |
+| 3 | Evaluation of the Status of Deliverables | Cem | Until meeting ends  |
+| 4 | Evaluation of Tools and Processes Used  | Cem | Until meeting ends  |
 | 5 | Summary of Work Done  | Everyone | Until meeting ends  |
 | 7 | Some works from Github  | Everyone | Until meeting ends  |
 | 8 | Project plan and RAM  | Everyone | Until meeting ends  |
