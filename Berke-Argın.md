@@ -129,3 +129,14 @@ This week we completed Design Documents assignment.
 
 This week, I spent most of my time reflecting on the current project status and previous tasks we completed until now.  Our weekly task was on creating a milestone report, which was a great oppurtunity to reflect on the efforts I made and things I have learned until now. I've also learned how to create a Gantt chart using ProjectLibre.
 </details>
+<details>
+<summary>Week 8</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Fixed some errors in the class diagram.| 15 min | Documentation |
+
+This week was the spring break week, so we took a week off from work as a team. However, I noticed some errors in our class diagram and made some corrections.
+
+</details>
