@@ -219,3 +219,20 @@ This was the sixth week of the course CMPE352. We were assigned the task of crea
 This was the seventh week of the course CMPE352. We were assigned the task of creating our first milestone report. We continued our work from last week. We had several meetings and completed the first report.</par> 
  </details>
 
+
+<details> <summary> <b>Week8</b> </summary>
+  <table style="width:100%">
+  <tr>
+    <td>Weekly Meeting(s)</td>
+    <td>1h 30 min</td>
+    <td>Meeting</td>
+  </tr>
+  <tr>
+    <td>Research on APIs, frameworks etc.</td>
+    <td>-</td>
+    <td>Research</td>
+  </tr>
+</table>
+<par>
+This was the eighth week of the course CMPE352. We were assigned the task of creating an API for a demo application. Since most of us did not have experience in this field, we decided to research APIs, frameworks, docker and so on to make an informed decision and proceed with the design.</par> 
+ </details>
