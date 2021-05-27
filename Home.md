@@ -43,6 +43,7 @@ You can access our meeting details and notes below.
 * [Meeting Notes 6 (02.05.2021)](https://github.com/bounswe/2021SpringGroup1/wiki/Meeting-6)
 * [Meeting Notes 7 (09.05.2021)](https://github.com/bounswe/2021SpringGroup1/wiki/Meeting-7)
 * [Meeting Notes 8 (21.05.2021)](https://github.com/bounswe/2021SpringGroup1/wiki/Meeting-8)
+* [Meeting Notes 9 (23.05.2021)](https://github.com/bounswe/2021SpringGroup1/wiki/Meeting-9)
 
 ##  🔍 Favorite Github Repositories
 [These](https://github.com/bounswe/2021SpringGroup1/wiki/Favorite-Repos) are some of the github repos that we liked.
