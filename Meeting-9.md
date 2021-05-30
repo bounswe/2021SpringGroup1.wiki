@@ -38,4 +38,4 @@ We had a meeting to discuss about "Implementation assignment". In this meeting w
 | 3 | Searching for necessary and purposeful APIs | Everyone | 28.05.2021 23.59  |
 | 4 | Searching and sharing with team some resources about Django, MongoDB, pip, Python etc. | Bilal Tekin | 24.05.2021 23.59  |
 | 5 | Watching tutorials and creating very simple project with Django  | Everyone | 28.05.2021 23.59  |
-| 6 | Creating meeting notes 7 page | Bilal Tekin | 27.05.2021 23.59  |
+| 6 | Creating meeting notes 9 page | Bilal Tekin | 27.05.2021 23.59  |
