@@ -236,3 +236,25 @@ This was the seventh week of the course CMPE352. We were assigned the task of cr
 <par>
 This was the eighth week of the course CMPE352. We were assigned the task of creating an API for a demo application. Since most of us did not have experience in this field, we decided to research APIs, frameworks, docker and so on to make an informed decision and proceed with the design.</par> 
  </details>
+
+<details> <summary> <b>Week9</b> </summary>
+  <table style="width:100%">
+  <tr>
+    <td>Weekly Meeting(s)</td>
+    <td>1h</td>
+    <td>Meeting</td>
+  </tr>
+  <tr>
+    <td>Meeting with Berke</td>
+    <td>1h</td>
+    <td>Meeting</td>
+  </tr>
+  <tr>
+    <td>Working on the main app</td>
+    <td>6h</td>
+    <td>-</td>
+  </tr>
+</table>
+<par>
+This was the ninth week of the course CMPE352. This was a fairly busy week, where I initially implemented a simple Community model using django. After most os us implemented simple apps, we started the work on [putting all the features together](https://github.com/bounswe/2021SpringGroup1/issues/62) with Berke. After successfully merging Berke's and my apps in my branch, we created the new MainApp branch and started integrating them together. In addition to working on this app, adding a number of frontend pages and fixing bugs, I also wrote some unit tests. After a number of unit tests were constructed, by me and other team members, I merged the testing branch into the MainApp branch. </par> 
+ </details>
