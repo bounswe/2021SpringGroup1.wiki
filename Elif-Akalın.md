@@ -78,6 +78,7 @@ We conducted our first meeting on 28th of March. We decided on the time and plac
 | --- | --- | --- |
 | Attended the group meeting to discuss the homework. | 1h | Meeting |
 | Made research on UML design. | 2h | Research |
+| Team brainstorm on the use case diagram. | 2h | Assignment |
 | Reviewed the finalized versions of our designs. | 1h | Documentation |
 
 </details>
