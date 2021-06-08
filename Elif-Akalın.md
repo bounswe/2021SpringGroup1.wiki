@@ -69,3 +69,29 @@ We conducted our first meeting on 28th of March. We decided on the time and plac
 | Reviewed the other 2 scenario and mockups of our group. | 1h | Documentation |
 
 </details>
+
+<details>
+<summary>Week 5-6</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Attended the group meeting to discuss the homework. | 1h | Meeting |
+| Made research on UML design. | 2h | Research |
+| Reviewed the finalized versions of our designs. | 1h | Documentation |
+
+</details>
+
+
+<details>
+<summary>Week 7</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Attended the group meeting. | 1h | Meeting |
+| Searched for tools to create our milestone report. | 1h | Research |
+| Worked on the Gantt chart with my team, filled my RAM column. | 1h | Assignment |
+| Reviewed the final version of our milestone report, made some fixes and submitted it. | 1h | Assignment |
+
+</details>
