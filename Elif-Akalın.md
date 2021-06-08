@@ -96,3 +96,14 @@ We conducted our first meeting on 28th of March. We decided on the time and plac
 | Reviewed the final version of our milestone report, made some fixes and submitted it. | 1h | Assignment |
 
 </details>
+
+<details>
+<summary>Week 8</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Made research on APIs, frameworks like Django. | 1h | Research |
+
+This was our spring break week so we did not do much other than research.
+</details>
