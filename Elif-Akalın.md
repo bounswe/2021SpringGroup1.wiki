@@ -90,8 +90,8 @@ We conducted our first meeting on 28th of March. We decided on the time and plac
 | Task | Duration | Type |
 | --- | --- | --- |
 | Attended the group meeting. | 1h | Meeting |
-| Searched for tools to create our milestone report. | 1h | Research |
-| Worked on the Gantt chart with my team, filled my RAM column. | 1h | Assignment |
+| Researched for tools to create our milestone report. | 1h | Research |
+| Worked on the milestone report, specifically Gantt chart with my team, filled my RAM column. | 1h | Assignment |
 | Reviewed the final version of our milestone report, made some fixes and submitted it. | 1h | Assignment |
 
 </details>
