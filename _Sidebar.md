@@ -67,7 +67,7 @@
 * [Project Plan](https://github.com/bounswe/2021SpringGroup1/wiki/Project-Plan)
 * [RAM](https://github.com/bounswe/2021SpringGroup1/wiki/RAM)
 * [Milestone Report #1](https://github.com/bounswe/2021SpringGroup1/blob/master/Milestone%20Report/352%20-%20Milestone%20Assignment.pdf)
-* [Milestone Report #2]()
+* [Milestone Report #2](https://github.com/bounswe/2021SpringGroup1/blob/master/deliverables/Milestone%20Report%202/CmpE352_Spring_2021_Milestone%202.pdf)
 
 ### Templates
 * [Personel Wiki Page Template](https://github.com/bounswe/2021SpringGroup1/wiki/Personel-Wiki-Page-Template)
