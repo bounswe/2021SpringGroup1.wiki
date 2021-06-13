@@ -229,3 +229,98 @@ We also created a Gantt chart using ProjectLibre with all of our teammates.
 </details>
 
 
+
+<details>
+<summary><strong> Week 8 </strong></summary>
+<table style="width:100%">
+  <tr>
+    <th>Task</th>
+    <th>Duration</th>
+    <th>Type of Work</th>
+  </tr>
+  <tr>
+    <td>Spring Break</td>
+    <td>-</td>
+    <td>-</td>
+  </tr>
+</table>
+This week was the spring break week, so we took a week off from work as a team. 
+</details>
+
+
+
+<details>
+<summary><strong> Week 9 </strong></summary>
+<table style="width:100%">
+  <tr>
+    <th>Task</th>
+    <th>Duration</th>
+    <th>Type of Work</th>
+  </tr>
+  <tr>
+    <td>Weekly Meeting</td>
+    <td>2h</td>
+    <td>Meeting</td>
+  </tr>
+  <tr>
+    <td>Identifying what needs to be learned </td>
+    <td>1h</td>
+    <td>Research</td>
+  </tr>
+  <tr>
+    <td>Learning Effective Github Usage </td>
+    <td>4h</td>
+    <td>Research</td>
+  </tr>
+</table>
+This week I outlined what we will learn for our new assignment. This assignment is quite large compared to other assignments. Therefore, determining what to learn is very important. <br>
+There is a lot to learn in PS as well.
+</details>
+
+<details>
+<summary><strong> Week 10 </strong></summary>
+<table style="width:100%">
+  <tr>
+    <th>Task</th>
+    <th>Duration</th>
+    <th>Type of Work</th>
+  </tr>
+  <tr>
+    <td>Weekly Meeting</td>
+    <td>4h</td>
+    <td>Meeting</td>
+  </tr>
+  <tr>
+    <td>Learning Django, Docker and EC2 </td>
+    <td>12h</td>
+    <td>Research</td>
+  </tr>
+  <tr>
+    <td>Customer Meeting</td>
+    <td>1h</td>
+    <td>Meeting</td>
+  </tr>
+  <tr>
+    <td>Researching Third Party APIs</td>
+    <td>1h</td>
+    <td>Research</td>
+  </tr>
+  <tr>
+    <td>Implementing News API</td>
+    <td>4h</td>
+    <td>Assignment</td>
+  </tr>
+  <tr>
+    <td>Implementing Other Parts in the project</td>
+    <td>4h</td>
+    <td>Assignment</td>
+  </tr>
+  <tr>
+    <td>Filling Documents</td>
+    <td>4h</td>
+    <td>Assignment, Documentation </td>
+  </tr>
+
+</table>
+This week very busy. I've spent a lot of time on practice-app this week. It took a lot of time to learn new things and put them into practice. I also learned what it is like to work with teammates at the same time. Deploying the application is a very different event that everyone should learn. The homework was indeed very, very long.
+</details>
