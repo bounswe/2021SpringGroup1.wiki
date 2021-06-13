@@ -278,3 +278,24 @@ Also, i meet with Berke and we discussed about class diagram and i filled up use
 </table>
  
  </details>
+
+
+<details> <summary> <b>Week9-10-11</b> </summary>
+  <table style="width:100%">
+  <tr>
+    <th>Task</th>
+    <th>Duration</th>
+    <th>Type of Work</th>
+  </tr>
+  <tr>
+    <td>Django App Creation</td>
+    <td>3 week</td>
+    <td>Project Implementation</td>
+  </tr>
+</table>
+ 
+ </details>
+
+<par>
+These last 3 weeks was quite busy and i completely forgot to update this personal page. But i saved everything in my personal report.
+</par> 
