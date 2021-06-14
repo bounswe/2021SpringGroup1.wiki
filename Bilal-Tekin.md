@@ -111,3 +111,46 @@ I have more than 50 repositories and 19 of them which are good projects are priv
 * Creating <a href="https://github.com/bounswe/2021SpringGroup1/wiki/Meeting-7">Meeting Notes 7</a> page
 
 </details>
+
+<details>
+<summary><strong> The Week 8 </strong></summary>
+
+SPRING BREAK
+
+</details>
+
+<details>
+<summary><strong> The Week 9 </strong></summary>
+
+* Weekly Meeting
+* Searching some sources such as Udemy, Youtube, official documentations to learn Django, external API usage.
+* Customer Meeting
+* Searching some sources such as Udemy, Youtube, official documentations to learn Docker, DockerHub.
+* Searching some sources such as Udemy, Youtube, official documentations to learn AWS, EC2.
+
+</details>
+
+<details>
+<summary><strong> The Week 10 </strong></summary>
+
+* Weekly Meeting
+* Creating Django starting project for my team to continue on it
+* By using external API, Creating a Person app in our django project to use it for other functionalities.
+* Creating issues about the project
+
+</details>
+
+<details>
+<summary><strong> The Week 11 </strong></summary>
+
+* Weekly Meeting
+* Dockerizing our django project
+* Creating an AWS account, and buy an EC2 ubuntu machine
+* Deploying our dockerized django project to EC2 instance
+* Creating Deliverables report
+* Creating individual milestone report
+* Creating Group Milestone Report
+* Creating many issues about the project
+* Comment on some issues about the project
+
+</details>
