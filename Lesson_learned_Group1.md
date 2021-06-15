@@ -12,11 +12,10 @@ Individually, I initially had some problems expressing opinions, but it resolved
 - Could not attend some lectures due to conflicts
 - Could not spend enough time on some assignments due to the workload from other classes, which have almost doubled compared to a normal semester.
 * Time manegament was awful on my side. This class takes a lot more time than all other classes.
-* Preparing document reports was like repeating same things over and over again.
 * While the internal communication in our group was successful, in my opinion, we couldn't manage to set up a healty communication between our team and TA, which was an error on our end. Due to this reason, we had some misunderstanding related to several assingments which caused some problems.
 ## 1.3 Actions to improve your process
 - Have less conflicts
-* Instead of going this fast, maybe we can eliminate some subjects or we can reduce some documentation burden.
+* We can share the works in assignments much better way. So everyone can show their part in the project.
 * This communication error could have been solved by scheduling weekly or biweekly meetings with our TA. This meetings would have helped us working on more clear objectives and requirements.
 ## 1.4 What have I learned
 - Importance of communication, planning and testing.
