@@ -270,9 +270,10 @@ tl;dr I wrote API Functions (both GET and POST), used a third party API(google c
   <tr>
     <td>Meeting Deadlines</td>
     <td>?h</td>
-    <td>Assignment<td>
+    <td>Assignment</td>
   </tr>
 </table>
+
 <par>
 This was the tenth week of the course CMPE352. We tried and met the deadline for many of our deliverables such as the individual and personal milestone reports. Inspecting and documenting the status of our project, the tools and processes used and so on for the group report, as well as creating my personal report took most of my time this week. </par> 
  </details>
