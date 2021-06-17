@@ -165,3 +165,33 @@
 </table>
 
 </details>
+
+<details>
+  <summary>Week 7</summary>
+  <table style="width:100%">
+  <tr>
+    <th>Task</th>
+    <th>Duration</th>
+    <th>Type of Work</th>
+  </tr>
+  
+<tr>
+    <td> Attended the group meeting  </td>
+    <td> 1 hour </td>
+    <td> Meeting </td>
+  </tr>
+<tr>
+    <td> Edited RAM in the milestone assignment</td>
+    <td> 1 hour </td>
+    <td> Documentation </td>
+  </tr>
+<tr>
+    <td> Learned about Project Libre and helped my teammates fill the Gantt Chart </td>
+    <td> 1.5 hours </td>
+    <td> Research + Documentation </td>
+  </tr>
+
+<tr>
+</table>
+
+</details>
