@@ -259,3 +259,20 @@ This was the eighth week of the course CMPE352. We were assigned the task of cre
 This was the ninth week of the course CMPE352. This was a fairly busy week, where I initially implemented a simple Community model using django. After most os us implemented simple apps, we started the work on <a href="https://github.com/bounswe/2021SpringGroup1/issues/62">putting all the features together<a> with Berke. After successfully merging Berke's and my apps in my branch, we created the new MainApp branch and started integrating them together. In addition to working on this app, adding a number of frontend pages and fixing bugs, I also wrote some unit tests. After a number of unit tests were constructed, by me and other team members, I merged the testing branch into the MainApp branch.
 tl;dr I wrote API Functions (both GET and POST), used a third party API(google custom image search), contributed to the frontend and backend, and the integration effort on the MainApp branch, including code reviews and pull requests. </par> 
  </details>
+
+<details> <summary> <b>Week10</b> </summary>
+  <table style="width:100%">
+  <tr>
+    <td>Weekly Meeting(s)</td>
+    <td>1h</td>
+    <td>Meeting</td>
+  </tr>
+  <tr>
+    <td>Meeting Deadlines</td>
+    <td>?h</td>
+    <td>Assignment<td>
+  </tr>
+</table>
+<par>
+This was the tenth week of the course CMPE352. We tried and met the deadline for many of our deliverables such as the individual and personal milestone reports. Inspecting and documenting the status of our project, the tools and processes used and so on for the group report, as well as creating my personal report took most of my time this week. </par> 
+ </details>
