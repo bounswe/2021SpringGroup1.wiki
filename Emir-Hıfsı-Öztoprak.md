@@ -195,3 +195,75 @@
 </table>
 
 </details>
+
+
+<details>
+  <summary>Week 9-11</summary>
+  <table style="width:100%">
+  <tr>
+    <th>Task</th>
+    <th>Duration</th>
+    <th>Type of Work</th>
+  </tr>
+  
+<tr>
+    <td> Attended the group meetings  </td>
+    <td> 3-4 hours </td>
+    <td> Meeting </td>
+  </tr>
+<tr>
+    <td> Researched 3rd party APIs that is related to our project and found Detect Language API </td>
+    <td> 1 hour </td>
+    <td> Research </td>
+  </tr>
+<tr>
+    <td> Implemented the Detect Language API in createPost method </td>
+    <td> 2.5 hours </td>
+    <td> Implementation </td>
+  </tr>
+<tr>
+    <td>  Reviewed the 3rd party APIs my teammates implemented </td>
+    <td> 1 hour </td>
+    <td> Research </td>
+</tr>
+<tr>
+    <td> Did 1 pull request from MainApp-emir to MainApp, and changed my version after change requests from Cem and Berke </td>
+    <td> 1 hour </td>
+    <td> Implementation </td>
+</tr>
+
+<tr>
+    <td> Reviewed the unit tests written by my teammates </td>
+    <td> 1 hour </td>
+    <td> Research </td>
+</tr>
+
+<tr>
+    <td> Attended the PS about Docker </td>
+    <td> 1.5 hours </td>
+    <td> Research </td>
+</tr>
+
+<tr>
+    <td> Did some research about Docker from official Docker website </td>
+    <td> 1 hour </td>
+    <td> Research </td>
+</tr>
+<tr>
+    <td> Attended a meeting with my teammates and dockerized and deployed our application together </td>
+    <td> 1.5 hours </td>
+    <td> Meeting </td>
+</tr>
+
+<tr>
+    <td> Wrote my personal report </td>
+    <td> 2 hours </td>
+    <td> Documentation </td>
+</tr>
+
+
+
+<tr>
+</table>
+
+</details>
