@@ -135,3 +135,33 @@
 </table>
 
 </details>
+
+<details>
+  <summary>Week 5-6</summary>
+  <table style="width:100%">
+  <tr>
+    <th>Task</th>
+    <th>Duration</th>
+    <th>Type of Work</th>
+  </tr>
+  
+<tr>
+    <td> Attended the group meeting  </td>
+    <td> 1 hour </td>
+    <td> Meeting </td>
+  </tr>
+<tr>
+    <td> Did some research on UML documentation and read the lecture notes after the lecture</td>
+    <td> 1.5 hours </td>
+    <td> Research </td>
+  </tr>
+<tr>
+    <td> Reviewing the class diagram, use case diagram and the sequence diagram </td>
+    <td> 1.5 hours </td>
+    <td> Research </td>
+  </tr>
+
+<tr>
+</table>
+
+</details>
