@@ -228,7 +228,7 @@
 </tr>
 <tr>
     <td> Did 1 pull request from MainApp-emir to MainApp, and edited my files after change requests from Cem and Berke </td>
-    <td> 1 hour </td>
+    <td> 0.5 hour </td>
     <td> Implementation </td>
 </tr>
 
