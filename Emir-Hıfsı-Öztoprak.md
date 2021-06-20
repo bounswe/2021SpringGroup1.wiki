@@ -61,7 +61,7 @@
     <td>Meeting</td>
   </tr>
 <tr>
-    <td> Wrote privacy requirements of our project </td>
+    <td> Wrote privacy requirements of our project  (<a href="https://github.com/bounswe/2021SpringGroup1/wiki/System-Requirements" >Link for the requirements</a> ) </td>
     <td>1.5 hours</td>
     <td>Documentation</td>
   </tr>
@@ -116,12 +116,13 @@
     <td> Meeting </td>
   </tr>
 <tr>
-    <td> Created mockup pictures w/Muhammed </td>
+    <td> Created mockup pictures w/Muhammed (<a href="https://github.com/bounswe/2021SpringGroup1/issues/27" >related issue #27</a> )
+(<a href="https://github.com/bounswe/2021SpringGroup1/wiki/Scenario-2" >Link for the mockup 2</a> )</td>
     <td> 2 hours </td>
     <td> Research and Documentation </td>
   </tr>
 <tr>
-    <td> Wrote mockup story and edited the github page w/Muhammed </td>
+    <td> Wrote mockup story and edited the github page w/Muhammed (<a href="https://github.com/bounswe/2021SpringGroup1/issues/48" >related issue #27</a> ) (<a href="https://github.com/bounswe/2021SpringGroup1/wiki/Scenario-2" >Link for the mockup 2</a> )</td>
     <td> 2 hours </td>
     <td> Documentation </td>
   </tr>
