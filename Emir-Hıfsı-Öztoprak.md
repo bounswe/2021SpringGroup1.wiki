@@ -186,7 +186,7 @@
     <td> Documentation </td>
   </tr>
 <tr>
-    <td> Learned about Project Libre and helped my teammates fill the Gantt Chart </td>
+    <td> Learned about Project Libre and filled the Gantt Chart and RAM together with my teammates </td>
     <td> 1.5 hours </td>
     <td> Research + Documentation </td>
   </tr>
@@ -195,7 +195,25 @@
 </table>
 
 </details>
+<details>
+  <summary>Week 8 </summary>
+  <table style="width:100%">
+  <tr>
+    <th>Task</th>
+    <th>Duration</th>
+    <th>Type of Work</th>
+  </tr>
+  
+<tr>
+    <td> Spring Break!  </td>
+    <td> - </td>
+    <td> Holiday </td>
+  </tr>
 
+<tr>
+</table>
+
+</details>
 
 <details>
   <summary>Week 9-11</summary>
@@ -212,17 +230,17 @@
     <td> Meeting </td>
   </tr>
 <tr>
-    <td> Researched 3rd party APIs that is related to our project and found Detect Language API (<a href="https://github.com/bounswe/2021SpringGroup1/issues/83" >related issue #83)</a> </td>
+    <td> Researched 3rd party APIs that are related to our project and found Detect Language API (<a href="https://github.com/bounswe/2021SpringGroup1/issues/48" >related issue #48</a> )</td>
     <td> 1 hour </td>
     <td> Research </td>
   </tr>
 <tr>
-    <td> Implemented the Detect Language API in createPost method </td>
+    <td> Implemented the Detect Language API in createPost method (<a href="https://github.com/bounswe/2021SpringGroup1/issues/83" >related issue #83</a> ) </td>
     <td> 2.5 hours </td>
     <td> Implementation </td>
   </tr>
 <tr>
-    <td>  Reviewed the 3rd party APIs my teammates implemented </td>
+    <td>  Reviewed the 3rd party APIs my teammates implemented (<a href="https://github.com/bounswe/2021SpringGroup1/issues/48" >related issue #48</a> )</td>
     <td> 1 hour </td>
     <td> Research </td>
 </tr>
@@ -245,8 +263,8 @@
 </tr>
 
 <tr>
-    <td> Did some research about Docker from official Docker website </td>
-    <td> 1 hour </td>
+    <td> Did some research about Docker from official Docker website (related links: <a href="https://docs.docker.com/get-started/" >official documentation</a>  and <a href="https://www.katacoda.com/courses/docker/deploying-first-container" >tutorial for deploying your first container</a>) (<a href="https://github.com/bounswe/2021SpringGroup1/pull/86" >pull request #86</a>)</td>
+    <td> 2 hours </td>
     <td> Research </td>
 </tr>
 <tr>
