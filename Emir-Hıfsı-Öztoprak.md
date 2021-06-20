@@ -263,7 +263,7 @@
 </tr>
 
 <tr>
-    <td> Did some research about Docker from official Docker website (related links: <a href="https://docs.docker.com/get-started/" >official documentation</a>  and <a href="https://www.katacoda.com/courses/docker/deploying-first-container" >tutorial for deploying your first container</a>) (<a href="https://github.com/bounswe/2021SpringGroup1/pull/86" >pull request #86</a>)</td>
+    <td> Did some research about Docker from official Docker website (related links: <a href="https://docs.docker.com/get-started/" >official documentation</a>  and <a href="https://www.katacoda.com/courses/docker/deploying-first-container" >tutorial for deploying your first container</a>) (<a href="https://github.com/bounswe/2021SpringGroup1/issues/86" >related issue #86</a>)</td>
     <td> 2 hours </td>
     <td> Research </td>
 </tr>
