@@ -212,7 +212,7 @@
     <td> Meeting </td>
   </tr>
 <tr>
-    <td> Researched 3rd party APIs that is related to our project and found Detect Language API </td>
+    <td> Researched 3rd party APIs that is related to our project and found Detect Language API (<a href="https://github.com/bounswe/2021SpringGroup1/issues/83" >related issue #83)</a> </td>
     <td> 1 hour </td>
     <td> Research </td>
   </tr>
@@ -227,7 +227,7 @@
     <td> Research </td>
 </tr>
 <tr>
-    <td> Did 1 pull request from MainApp-emir to MainApp, and edited my files after change requests from Cem and Berke </td>
+    <td> Did 1 pull request from MainApp-emir to MainApp, and edited my files after change requests from Cem and Berke (<a href="https://github.com/bounswe/2021SpringGroup1/pull/91" >pull request #91</a>)</td>
     <td> 0.5 hour </td>
     <td> Implementation </td>
 </tr>
