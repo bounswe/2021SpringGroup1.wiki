@@ -1,4 +1,4 @@
-![Sebastian Bettel](https://pbs.twimg.com/profile_images/1367132645050757121/RJA_cCQR.jpg)
+![Sebastian Bettel](https://www.formula1.com/content/fom-website/en/drivers/sebastian-vettel/_jcr_content/image.img.640.medium.jpg/1616669052113.jpg)
 <br>_Sebastian Vettel_
 ## Persona
 * Sebastian Vettel
