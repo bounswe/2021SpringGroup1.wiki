@@ -288,6 +288,44 @@
 </details>
 
 
+<details>
+  <summary>Week 12+ </summary>
+  <table style="width:100%">
+  <tr>
+    <th>Task</th>
+    <th>Duration</th>
+    <th>Type of Work</th>
+  </tr>
+  
+<tr>
+    <td> wrote a GET method named detectLanguagesInString  </td>
+    <td> 1.5 hours </td>
+    <td> Implementation </td>
+  </tr>
+<tr>
+    <td> created an html page for the GET method I wrote, detectLanguagesInString.html  </td>
+    <td> 1 hour </td>
+    <td> Implementation </td>
+  </tr>
+<tr>
+    <td> wrote 4 unit tests for detectLanguagesInString GET method </td>
+    <td> 1 hour </td>
+    <td> Implementation - Testing </td>
+ </tr>
+
+<tr>
+    <td> wrote 2 unit tests for createPost POST method </td>
+    <td> 45 minutes </td>
+    <td> Implementation - Testing </td>
+</tr>
+<tr>
+</table>
+
+I have continued working on our project, you can see the implementation tasks above in
+<a href="https://github.com/bounswe/2021SpringGroup1/tree/emir" >my branch</a>.
+
+</details>
+
 
 # API Documentation
 - [Link to the 3rd party API details page ](https://github.com/bounswe/2021SpringGroup1/wiki/Emir-H%C4%B1fs%C4%B1-%C3%96ztoprak-3rd-Party-API-Documentation
