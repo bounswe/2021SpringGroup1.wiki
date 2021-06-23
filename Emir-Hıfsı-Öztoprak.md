@@ -290,7 +290,9 @@
 
 
 # API Documentation
-[Link to my API documentation page](https://github.com/bounswe/2021SpringGroup1/wiki/Emir-H%C4%B1fs%C4%B1-%C3%96ztoprak-API-Documentation)
+- [Link to the 3rd party API details page ](https://github.com/bounswe/2021SpringGroup1/wiki/Emir-H%C4%B1fs%C4%B1-%C3%96ztoprak-3rd-Party-API-Documentation
+)  
 
+- [Link to my API documentation page](https://github.com/bounswe/2021SpringGroup1/wiki/Emir-H%C4%B1fs%C4%B1-%C3%96ztoprak-API-Documentation)
 
 
