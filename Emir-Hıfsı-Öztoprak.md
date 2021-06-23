@@ -298,23 +298,23 @@
   </tr>
   
 <tr>
-    <td> wrote a GET method named detectLanguagesInString  </td>
+    <td> wrote a GET method named detectLanguagesInString (<a href="https://github.com/bounswe/2021SpringGroup1/blob/emir/practice-app/mainapp/views.py" >link</a> to views.py) </td>
     <td> 1.5 hours </td>
     <td> Implementation </td>
   </tr>
 <tr>
-    <td> created an html page for the GET method I wrote, detectLanguagesInString.html  </td>
+    <td> created an html page for the GET method I wrote, detectLanguagesInString.html (<a href="https://github.com/bounswe/2021SpringGroup1/blob/emir/practice-app/mainapp/templates/mainapp/detectLanguagesInString.html" >link</a> to the html file) </td>
     <td> 1 hour </td>
     <td> Implementation </td>
   </tr>
 <tr>
-    <td> wrote 4 unit tests for detectLanguagesInString GET method </td>
+    <td> wrote 4 unit tests for detectLanguagesInString GET method (<a href="https://github.com/bounswe/2021SpringGroup1/blob/emir/practice-app/mainapp/tests.py" >link</a> to tests.py)</td>
     <td> 1 hour </td>
     <td> Implementation - Testing </td>
  </tr>
 
 <tr>
-    <td> wrote 2 unit tests for createPost POST method </td>
+    <td> wrote 2 unit tests for createPost POST method (<a href="https://github.com/bounswe/2021SpringGroup1/blob/emir/practice-app/mainapp/tests.py" >link</a> to tests.py)</td>
     <td> 45 minutes </td>
     <td> Implementation - Testing </td>
 </tr>
@@ -322,7 +322,7 @@
 </table>
 
 I have continued working on our project, you can see my code at 
-<a href="https://github.com/bounswe/2021SpringGroup1/tree/emir" >my branch</a>.
+<a href="https://github.com/bounswe/2021SpringGroup1/tree/emir" >my branch</a>. Also here is the <a href="https://github.com/bounswe/2021SpringGroup1/commit/699ef46aacf33088e8592510d7b7256072a40932" >link</a> to my latest commit. 
 
 </details>
 
