@@ -321,7 +321,7 @@
 <tr>
 </table>
 
-I have continued working on our project, you can see the implementation tasks above in
+I have continued working on our project, you can see my code at 
 <a href="https://github.com/bounswe/2021SpringGroup1/tree/emir" >my branch</a>.
 
 </details>
