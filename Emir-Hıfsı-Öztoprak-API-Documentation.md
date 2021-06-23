@@ -11,7 +11,7 @@ Firstly I wrote a simple GET method named detectLanguagesInString, but then I co
 ## API FUNCTIONS
 
 
-1.  ### Detect Languages in a String  
+  ### 1. Detect Languages in a String  
 This GET method takes a 'text' parameter, then it gets the languages detected by [Detect Language API](https://detectlanguage.com/), and it returns the detected languages in JSON format. If there are more than 1 language detected in the given string, the languages are concatenated, e.g. "tr,en".
 
 
@@ -59,6 +59,83 @@ This GET method takes a 'text' parameter, then it gets the languages detected by
 {"Detected languages": "tr,en"}
 
 ```
+
+* **Example using Postman**
+<img src="https://user-images.githubusercontent.com/65499142/123066960-34339a00-d419-11eb-9710-b07a8a8124e2.PNG" width="800">  
+  
+
+GET request  
+  
+  
+  ### 2. Create Post  
+**NOTE:** I did not create this API function, this function was initially written by Berke. I only edited it to implement a language detection feature to the newly created post objects. He reviewed my pull request and told me it looked okay ([pull request #91](https://github.com/bounswe/2021SpringGroup1/pull/91)). 
+  
+I could not think of a smart way of implementing a POST function that is still related to our project, then I thought all created posts should have their languages detected as well. So I added some code to Berke's function and managed to successfully add this new feature. It concatenates all the text related to the created post, namely its title, description and text DataFields. Then it sends the result string to the 3rd party API with a POST request. And then it stores the detected languages as a text DataField with the name 'Detected languages'. Below I will give further detail about this method.  
+   
+**Endpoint:** `/mainapp/external/createPost`   
+**Method:** `POST`  
+**Authorization:** `None`  
+**Parameters:** 
+* post_template_id: You need to create a PostTemplate object before creating a post and enter the corresponding PostTemplate 'id' to this parameter. This is a required parameter.
+* description: You can enter a relevant description to your post. This is a required parameter.
+* title: You can enter a title to your post. This is a required parameter as well.
+* i_textcontent or i_urlcontent: i is the id of a corresponding DataFieldTemp belonging to the selected PostTemplate. All the DataFieldTemp fields belonging to the selected PostTemplate are required.
+
+**Example Usages and Responses:**
+
+* **Example using Postman**
+    * Info: In this example, before the POST request below, a PostTemplate object (id=2) is created with 1 DataFieldTemp belonging to that template named 'Question' (id=5).  
+  
+    * Request:  
+  
+
+<img src="https://user-images.githubusercontent.com/65499142/123097438-d151fb00-d438-11eb-9b84-066b14efd336.PNG" width="800">    
+  
+   
+*
+    * Response:  
+
+<img src="https://user-images.githubusercontent.com/65499142/123097600-f6df0480-d438-11eb-9e72-93ec4d540795.PNG" width="800">    
+
+   
+Response is showed as raw JSON data in the photo above, below I will put the JSON response in a better looking format:  
+
+```JSON
+
+{
+    "id": 9,
+    "posterid": 0,
+    "title": "İngilizce Türkçe karışık soru",
+    "description": "Bu kısmı Türkçe dolduruyorum.",
+    "date": "2021-06-23T12:18:30.833Z",
+    "dataFields": {
+        "1": {
+            "id": 12,
+            "postid": 9,
+            "name": "question",
+            "type": "text",
+            "content": {
+                "text": "\"This part will be in English. I wonder if our API will detect the correct languages, I am excited.\""
+            }
+        },
+        "2": {
+            "id": 13,
+            "postid": 9,
+            "name": "Detected languages",
+            "type": "text",
+            "content": {
+                "text": "en,tr"
+            }
+        }
+    }
+}
+
+```
+
+
+
+
+
 
 
 
