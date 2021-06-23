@@ -11,10 +11,10 @@
 * Since he has been racing for 15 years, he has lots of friends who are Formula 1 drivers as well.
 * Since F1 drivers travel around the world often, he can only keep in touch with his friends via our app.
 * He wants to buy gifts for his friend Daniel Ricciardo for his birthday, but he forgot the exact date.
-* He wants to make sure the date.
+* He wants to make sure of the date.
 * He also wants to learn more about Daniel's hobbies so that he can buy a better gift for him.
 ## Preconditions
-* He is not a first-time user. He signs in with email and password.
+* He is not a first-time user. He signs in with his email and password.
 ## Goals
 * He wants to login with his phone.
 * He wants to enter Daniel's profile.
