@@ -14,13 +14,29 @@ Now I will talk about the documentation and usage of this API. Detect Language A
 
 ```python
 
-myResponse = requests.post(str(DETECT_LANGUAGE_BASE_URL), auth=(str(DETECT_LANGUAGE_KEY), '12345'), data={'q': text})
+myResponse = requests.post(str(DETECT_LANGUAGE_BASE_URL), auth=(str(DETECT_LANGUAGE_KEY), '12345'), data={'q': 'Hello world'})
 
 ```
 NOTE: The password is trivial, it is not checked so I simply wrote '12345' as a placeholder. You can leave it blank as well using an empty string (""). 
   
  
-To give more detail about the above code, DETECT_LANGUAGE_BASE_URL = "https://ws.detectlanguage.com/0.2/detect/" and  DETECT_LANGUAGE_KEY  is the key you get by registering to the website. And finally 'text' variable is the string you want to detect the languages used in it.
+To give more detail about the above code, DETECT_LANGUAGE_BASE_URL = "https://ws.detectlanguage.com/0.2/detect/" and  DETECT_LANGUAGE_KEY  is the key you get by registering to the website. And I also wrote 'Hello world' as parameter in the POST request in the example. The output of that request will be in JSON format which you can see below:
+
+```JSON
+{
+  "data": {
+    "detections": [
+      {
+        "language": "en",
+        "isReliable": true,
+        "confidence": 11.94
+      }
+    ]
+  }
+}
+```
+
+While writing my own API functions, I ignored the 'isReliable' and 'confidence' variables, I only used the 'language' variables.
 
 
 
