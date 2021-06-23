@@ -29,4 +29,28 @@ To give more detail about the above code, DETECT_LANGUAGE_BASE_URL = "https://ws
 }
 ```
 
-While writing my own API functions, I ignored the 'isReliable' and 'confidence' variables, I only used the 'language' variables.
+While writing my own API functions, I ignored the 'isReliable' and 'confidence' properties, I only used the 'language' property for each language detection. There can be multiple language detections, you can see an example JSON response below:
+
+```JSON
+{
+  "data": {
+    "detections": [
+      {
+        "language": "pt",
+        "isReliable": true,
+        "confidence": 2.82
+      },
+      {
+        "language": "tr",
+        "isReliable": false,
+        "confidence": 2.82
+      },
+      {
+        "language": "it",
+        "isReliable": false,
+        "confidence": 2.82
+      }
+    ]
+  }
+}
+```
