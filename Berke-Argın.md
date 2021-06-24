@@ -140,3 +140,56 @@ This week, I spent most of my time reflecting on the current project status and 
 This week was the spring break week, so we took a week off from work as a team. However, I noticed some errors in our class diagram and made some corrections.
 
 </details>
+<details>
+<summary>Week 9</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Made research on RESTful APIs.| 3 hours | Research|
+| Read documentation of Django Framework.| 3.5 hours | Research|
+| Implemented a small application using Django Framework as an exercise.| 4 hours | Implementation|
+| Attended the PS for the Github tutorial.| 1.5 hours | Research|
+| Attended the PS for the Implementation assignment.| 1.5 hours | Research|
+
+
+In this week, I spent a fair amount of time learning on web development. While it was difficult to comprehend at first due to my inexperience, I managed to learn a lot through research and hands on practice.
+
+</details>
+<details>
+<summary>Week 10</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Research for a public RESTful API to use in the project.| 2.5 hours | Research|
+| Created a small app for our practice app that supported Post Template mechanism.| 4 hours | Implementation|
+| Merged the apps implemented with Cem Kaya.| 4.5 hours | Implementation|
+| Attended the PS on Docker.| 1.5 hours | Research|
+
+In this week we managed to create a base app for our implementation assignment. It was an intense week and I learned a great deal using Github and Django.
+
+</details>
+<details>
+<summary>Week 11</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Added an API call to our app.| 2.5 hours | Research|
+| Made research on Javascript to create frontend pages with customised behaviour.| 4 hours | Implementation|
+| Created HTML templates and added RESTful API functions to our app | 5 hours | Implementation|
+| Wrote unit tests to my code. | 2 hours | Implementation|
+| Reviewed codes of my fellow teammates.| 2-3 hours | Review |
+| Attended the PS.| 1.5 hours | Research|
+| Wrote my individual report for Milestone 2 .| 5 hours | Documentation|
+
+This week was even more intense than the previous as I tackled many challenges in the development. 
+
+</details>
+<details>
+<summary>Week 12</summary>
+<br>
+This was the final week of the semester and I did not made a significant effort on this course in this week. 
+
+</details>
