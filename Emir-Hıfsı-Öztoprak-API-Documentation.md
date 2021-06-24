@@ -4,7 +4,7 @@
 Due to some personal problems (which I informed my teachers about), my API functions wasn't over by the time of the homework deadline and the Milestone Report 2. My teachers thankfully allowed me to continue my work after the deadline, so I pushed my last version of homework in a branch named 'emir'. I used a 3rd party API named [Detect Language API](https://detectlanguage.com/). This API takes a string parameter, detects the languages used in that string and returns the corresponding data in JSON format.
 
 
-Firstly I wrote a simple GET method named detectLanguagesInString, but then I couldn't think of a good POST method that is still relevant to our project, so I edited the createPost POST method written by Berke. Berke wrote that method for adding a new post to a community, then I added the feature where the method concatenates all the text related to the post, namely title, description and all text DataFields, and then the method detects the languages used in that post and stores the output as a DataField. I will give the documentation for the 2 API functions below. I also wrote multiple unit tests for each of these 2 methods. Due to the limited time, I couldn't deploy my project to an AWS EC2 instance, but you can run my code locally and try the API calls at the base url: [http://localhost:8000](http://localhost:8000)
+Firstly I wrote a simple GET method named detectLanguagesInString, but then I couldn't think of a good POST method that is still relevant to our project, so I edited the createPost POST method written by Berke. Berke wrote that method for adding a new post to a community, then I added the feature where the method concatenates all the text related to the post, namely title, description and all text DataFields, and then the method detects the languages used in that post and stores the output as a DataField. I will give the documentation for the 2 API functions below. I also wrote multiple unit tests for each of these 2 methods. Due to the limited time, I couldn't deploy my project to an AWS EC2 instance, but you can run my code locally and try the API calls at the base url: http://localhost:8000 (or if you ran the program using docker: http://localhost:8080) 
 
 ## BASE URL: http://localhost:8000  
   
@@ -21,12 +21,16 @@ This GET method takes a 'text' parameter, then it gets the languages detected by
 **Parameters:**  
 * text: You can write any string you prefer to this parameter. Please keep in mind that the 3rd party API detects languages more consistently if the text is longer.   
 
+**Frontend Page** 
+
+<img src="https://user-images.githubusercontent.com/65499142/123318788-47895700-d538-11eb-987d-9e6b13bdec27.PNG" width="800">  
+
 **Example Usages and Responses:**
 
 * **Example 1**
     * Usage:  
 `http://localhost:8000/mainapp/external/detectLanguagesInString?text=`  
-  
+ 
 
     * Response:
 ```JSON
