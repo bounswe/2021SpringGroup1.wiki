@@ -6,7 +6,6 @@ Due to some personal problems (which I informed my teachers about), my API funct
 
 Firstly I wrote a simple GET method named detectLanguagesInString, but then I couldn't think of a good POST method that is still relevant to our project, so I edited the createPost POST method written by Berke. Berke wrote that method for adding a new post to a community, then I added the feature where the method concatenates all the text related to the post, namely title, description and all text DataFields, and then the method detects the languages used in that post and stores the output as a DataField. I will give the documentation for the 2 API functions below. I also wrote multiple unit tests for each of these 2 methods. Due to the limited time, I couldn't deploy my project to an AWS EC2 instance, but you can run my code locally and try the API calls at the base url: http://localhost:8000 (or if you ran the program using docker: http://localhost:8080) 
 
-## BASE URL: http://localhost:8000  
   
 ## API FUNCTIONS
 
