@@ -1,6 +1,6 @@
 # Welcome to CMPE 451 Group 1 Wiki!
 ## 📷 About Us
-We are a group of 8 students gathered for the course CMPE451: PROJECT DEVELOPMENT IN SOFTWARE ENGINEERING. . In this course, we will learn how to function as a team of software developers and develop software together. (PROJE HAKKINDA SONRADAN AÇIKLAMA EKLENMELİ.)
+We are a group of 8 students gathered for the course CMPE451: PROJECT DEVELOPMENT IN SOFTWARE ENGINEERING. . In this course, we will learn how to function as a team of software developers and develop software together.
 
 ![About Us](https://user-images.githubusercontent.com/60771978/112765004-cb07da80-9013-11eb-9c23-075fbcdc382c.jpeg)
 
@@ -10,13 +10,9 @@ We are a group of 8 students gathered for the course CMPE451: PROJECT DEVELOPMEN
 
 [Berke Argın](https://github.com/bounswe/2021SpringGroup1/wiki/Berke-Arg%C4%B1n)
 
-[Hakan Balık](https://github.com/bounswe/2021SpringGroup1/wiki/Hakan-Bal%C4%B1k)
-
 [Emrah Doğan](https://github.com/bounswe/2021SpringGroup1/wiki/Emrah-Do%C4%9Fan)
 
 [Muhammed Göktepe](https://github.com/bounswe/2021SpringGroup1/wiki/Muhammed-G%C3%B6ktepe)
-
-[Cem Kaya](https://github.com/bounswe/2021SpringGroup1/wiki/Cem-Kaya)
 
 [Emir Hıfsı Öztoprak](https://github.com/bounswe/2021SpringGroup1/wiki/Emir-H%C4%B1fs%C4%B1-%C3%96ztoprak)
 
@@ -26,7 +22,14 @@ We are a group of 8 students gathered for the course CMPE451: PROJECT DEVELOPMEN
 
 [Orkan ]()
 
+## Previous Members
+
 <strike>Osman Aka</strike>
+
+[Cem Kaya](https://github.com/bounswe/2021SpringGroup1/wiki/Cem-Kaya)
+
+[Hakan Balık](https://github.com/bounswe/2021SpringGroup1/wiki/Hakan-Bal%C4%B1k)
+
 
 ## 💯 Personal Efforts
 You can access our weekly personal assessments on our [wiki pages](https://github.com/bounswe/2021SpringGroup1/wiki#-group-members).
