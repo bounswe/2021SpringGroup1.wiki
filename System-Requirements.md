@@ -155,10 +155,9 @@ Here are several platforms that features a community system.
 * **1.1.2 Community Features**
     * **1.1.2.1** Everyone can create a community unless it is already exists.
     * **1.1.2.2** In communities, users can share posts related to that community.
-    * **1.1.2.3** In communities, users can comment and react(like/dislike) on other users posts.
-    * **1.1.2.4** In communities, users can arrange events with details.
-    * **1.1.2.5** In communities, there will be group chat for users to communicate with each other.
-    * **1.1.2.6** Communities can be public or private.
+    * **1.1.2.3** In communities, users can comment and react(like) on other users posts.
+    * **1.1.2.4** In communities, users can arrange events with details
+    * **1.1.2.5** Communities can be public or private.
 
 * **1.1.3 Moderating Features**
     * **1.1.3.1** Communities needs moderators for group chats to prevent ill behaviour(racism, harassing, trolling etc.)
@@ -172,22 +171,22 @@ Here are several platforms that features a community system.
 
 * **1.2.1 Notification**
     * **1.2.1.1** System notifies users when they get direct messages.
-    * **1.2.1.2** System notifies users when there is a new post in their communities
-    * **1.2.1.3** System notifies users when people like/dislike their posts.
+    * **1.2.1.2** System notifies users when there is a new post in their communities.
+    * **1.2.1.3** System notifies users when people like their posts.
     * **1.2.1.4** System notifies users when people comment their posts.
-    * **1.2.1.5** System notifies users when people like/dislike comments.
+    * **1.2.1.5** System notifies users when people like comments.
     * **1.2.1.6** System notifies users when people comment comments.
     * **1.2.1.7** System gives an option to users disallow notifications that come from
         * **1.2.1.7.1** direct messages
         * **1.2.1.7.2** posts
         * **1.2.1.7.3** comments
-        * **1.2.1.7.4** like/dislike
+        * **1.2.1.7.4** likes
 
 * **1.2.2 Recommendation**
-    * **1.2.2.1** System recommends groups to the users according to their groups
-    * **1.2.2.2** System recommends the most followed groups to the users
+    * **1.2.2.1** System recommends communities to the users according to their communities.
+    * **1.2.2.2** System recommends the most followed communities to the users.
     * **1.2.2.3** System recommends posts to the users according to their likes or comments.
-    * **1.2.2.4** System recommends the most followed posts to the users
+    * **1.2.2.4** System recommends the most followed posts to the users.
     * **1.2.2.5** System recommends users according to the users it follows.
     * **1.2.2.6** System recommends users when people comment their posts.
 
@@ -201,7 +200,7 @@ Here are several platforms that features a community system.
     * **1.2.4.1** System allows users to filter communities by
         * **1.2.4.1.1** Name
         * **1.2.4.1.2** Link
-        * **1.2.4.1.3** Number of like/dislike
+        * **1.2.4.1.3** Number of likes
         * **1.2.4.1.4** Number of comments
         * **1.2.4.1.5** Number of members
         * **1.2.4.1.6** Tags
@@ -217,7 +216,7 @@ Here are several platforms that features a community system.
 * **1.2.6 Users Subscribed Communities Page**
     * **1.2.6.1** Users should be able to see communities they subscribed.
     * **1.2.6.2** Users should be able to search for communities.
-    * **1.2.6.3** Users should be able to see their role in that community (admin or normal user)
+    * **1.2.6.3** Users should be able to see their role in that community (moderator or normal user)
     * **1.2.6.4** Users should be able to sort their communities by various criteria (latest activity/most popular/moderated communities first etc.)
     * **1.2.6.5** Users should be able to see how many post shared on that community after their last visit.
 
@@ -228,8 +227,8 @@ Here are several platforms that features a community system.
     * **1.2.7.4** Users should be able to create a new post.
     * **1.2.7.5** Users should be able to sort post by various criteria.
     * **1.2.7.6** Users should be able to search for posts with keywords from search bar.
-    * **1.2.7.7** Admin users should be able to see join requests for that community.
-    * **1.2.7.8** Admin users should be able to remove posts or ban users from that community.
+    * **1.2.7.7** Moderator users should be able to see join requests for that community.
+    * **1.2.7.8** Moderator users should be able to remove posts or ban users from that community.
     * **1.2.7.9** Posts must support multiple data field types including text, image, location.
     * **1.2.7.10** Users must use a pre-defined datatype template for posting.
     * **1.2.7.11** Users should be able to add existing tags to their posts.
@@ -307,7 +306,7 @@ Here are several platforms that features a community system.
   *  React Native
   *  Flutter
   *  Java
-  * Swift
+  *  Swift
 * **2.5.3** Database is important. We have options.
   * MongoDB
   * Mysql 
