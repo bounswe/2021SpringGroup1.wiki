@@ -1,6 +1,6 @@
-# Welcome to CMPE 352 Group 1 Wiki!
+# Welcome to CMPE 451 Group 1 Wiki!
 ## 📷 About Us
-We are a group of 9 students gathered for the course CMPE352: Fundamentals of Software Engineering. In this course, we will learn how to function as a team of software developers and develop software together. 
+We are a group of 8 students gathered for the course CMPE451: PROJECT DEVELOPMENT IN SOFTWARE ENGINEERING. . In this course, we will learn how to function as a team of software developers and develop software together. (PROJE HAKKINDA SONRADAN AÇIKLAMA EKLENMELİ.)
 
 ![About Us](https://user-images.githubusercontent.com/60771978/112765004-cb07da80-9013-11eb-9c23-075fbcdc382c.jpeg)
 
@@ -23,6 +23,8 @@ We are a group of 9 students gathered for the course CMPE352: Fundamentals of So
 [Bilal Tekin](https://github.com/bounswe/2021SpringGroup1/wiki/Bilal-Tekin)
 
 [Yunus Emre Topal](https://github.com/bounswe/2021SpringGroup1/wiki/Yunus-Emre-Topal)
+
+[Orkan ]()
 
 <strike>Osman Aka</strike>
 
