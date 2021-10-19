@@ -1,14 +1,13 @@
 ## About Me
-Hi, i am Yunus Emre.
+Hi, I am Yunus Emre.
 
-I am a computer engineering student from Boğaziçi University and this is my personal page for course CMPE 352. Throughout this semester i will record my contribution to our group on this page. 
+I am a computer engineering student from Boğaziçi University who is interested in deep learning and ai. This is my personal page for course CMPE 352 / 451. Throughout this semester i will record my contribution to our group on this page. 
 
 ## Skills
- * C++
  * Python
- * Java
+ * C++
+ * Android Development
  * HTML
- * A little bit of Unity and C#
 
 ## Contact Me
 You can contact me via:
@@ -17,7 +16,7 @@ You can contact me via:
 * My [LinkedIn](https://www.linkedin.com/in/yunus-emre-topal-a89478194/?locale=en_US) account
 
 
-## Weekly Assessments
+## Weekly Assessments for CMPE 352
  <details> <summary> <b>Week1</b> </summary>
   <table style="width:100%">
   <tr>
@@ -299,3 +298,23 @@ Also, i meet with Berke and we discussed about class diagram and i filled up use
 <par>
 These last 3 weeks was quite busy and i completely forgot to update this personal page. But i saved everything in my personal report.
 </par> 
+
+## Weekly Assessments for CMPE 451
+ <details> <summary> <b>Week1</b> </summary>
+  <table style="width:100%">
+  <tr>
+    <th>Task</th>
+    <th>Duration</th>
+    <th>Type of Work</th>
+  </tr>
+  <tr>
+    <td>Group Meeting</td>
+    <td>2 hour</td>
+    <td>Meeting</td>
+  </tr>
+</table>
+<par>
+This was our first meeting for this semester. We met with our new recruit and talked about project details such as functional requirements, glossary etc.
+</par> 
+</details>
+
