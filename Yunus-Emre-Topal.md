@@ -318,3 +318,21 @@ This was our first meeting for this semester. We met with our new recruit and ta
 </par> 
 </details>
 
+<details> <summary> <b>Week2</b> </summary>
+  <table style="width:100%">
+  <tr>
+    <th>Task</th>
+    <th>Duration</th>
+    <th>Type of Work</th>
+  </tr>
+  <tr>
+    <td>Group Meeting</td>
+    <td>2 hour</td>
+    <td>Meeting</td>
+  </tr>
+</table>
+<par>
+On the second meeting we updated functional and system requirements. I commented some issues opened my groupmates and opened an issue myself.
+</par> 
+</details>
+
