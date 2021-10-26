@@ -1,7 +1,9 @@
 # Welcome to CMPE 451 Group 1 Wiki!
 ## 📷 About Us
-We are a group of 8 students gathered for the course CMPE451: PROJECT DEVELOPMENT IN SOFTWARE ENGINEERING. . In this course, we will learn how to function as a team of software developers and develop software together.
+We are a group of 8 students gathered for the course CMPE451: PROJECT DEVELOPMENT IN SOFTWARE ENGINEERING. In this course, we will learn how to function as a team of software developers and develop software together.
+
 ![About Us](https://user-images.githubusercontent.com/60771978/112765004-cb07da80-9013-11eb-9c23-075fbcdc382c.jpeg)
+
 ## Project Description
 We are designing a social media platform that enables its users to create and
 share information in a community by creating posts in specific formats. Each user
@@ -23,17 +25,23 @@ community.
 
 ## 👤 Group Members
 
-[Elif Akalın](https://github.com/bounswe/2021SpringGroup1/wiki/Elif-Akal%C4%B1n)
+### Backend
 
 [Berke Argın](https://github.com/bounswe/2021SpringGroup1/wiki/Berke-Arg%C4%B1n)
 
 [Emrah Doğan](https://github.com/bounswe/2021SpringGroup1/wiki/Emrah-Do%C4%9Fan)
+
+### Frontend
 
 [Muhammed Göktepe](https://github.com/bounswe/2021SpringGroup1/wiki/Muhammed-G%C3%B6ktepe)
 
 [Emir Hıfsı Öztoprak](https://github.com/bounswe/2021SpringGroup1/wiki/Emir-H%C4%B1fs%C4%B1-%C3%96ztoprak)
 
 [Bilal Tekin](https://github.com/bounswe/2021SpringGroup1/wiki/Bilal-Tekin)
+
+### Android
+
+[Elif Akalın](https://github.com/bounswe/2021SpringGroup1/wiki/Elif-Akal%C4%B1n)
 
 [Yunus Emre Topal](https://github.com/bounswe/2021SpringGroup1/wiki/Yunus-Emre-Topal)
 
