@@ -75,6 +75,7 @@ community.
 </td>
   </tr>
 </table>
+
 ## Previous Members
 
 <strike>Osman Aka</strike>
