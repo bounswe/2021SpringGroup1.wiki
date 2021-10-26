@@ -25,28 +25,56 @@ community.
 
 ## 👤 Group Members
 
-### Backend
+<table>
+  <tr>
+    <td>Backend</td>
+    <td align="center"> 
 
-[Berke Argın](https://github.com/bounswe/2021SpringGroup1/wiki/Berke-Arg%C4%B1n)
+[Berke Argın](https://github.com/bounswe/2021SpringGroup1/wiki/Berke-Arg%C4%B1n) 
 
-[Emrah Doğan](https://github.com/bounswe/2021SpringGroup1/wiki/Emrah-Do%C4%9Fan)
+</td>
+    <td align="center"> 
 
-### Frontend
+[Emrah Doğan](https://github.com/bounswe/2021SpringGroup1/wiki/Emrah-Do%C4%9Fan) 
 
-[Muhammed Göktepe](https://github.com/bounswe/2021SpringGroup1/wiki/Muhammed-G%C3%B6ktepe)
+</td>
+  </tr>
+  <tr>
+    <td>Web</td>
+    <td align="center"> 
 
-[Emir Hıfsı Öztoprak](https://github.com/bounswe/2021SpringGroup1/wiki/Emir-H%C4%B1fs%C4%B1-%C3%96ztoprak)
+[Muhammed Göktepe](https://github.com/bounswe/2021SpringGroup1/wiki/Muhammed-G%C3%B6ktepe) 
 
-[Bilal Tekin](https://github.com/bounswe/2021SpringGroup1/wiki/Bilal-Tekin)
+</td>
+    <td align="center"> 
 
-### Android
+[Emir Hıfsı Öztoprak](https://github.com/bounswe/2021SpringGroup1/wiki/Emir-H%C4%B1fs%C4%B1-%C3%96ztoprak) </td>
+    
+<td align="center"> 
 
-[Elif Akalın](https://github.com/bounswe/2021SpringGroup1/wiki/Elif-Akal%C4%B1n)
+[Bilal Tekin](https://github.com/bounswe/2021SpringGroup1/wiki/Bilal-Tekin) 
 
-[Yunus Emre Topal](https://github.com/bounswe/2021SpringGroup1/wiki/Yunus-Emre-Topal)
+</td>
+  </tr>
+  <tr>
+    <td>Mobile</td>
+    <td align="center"> 
 
-[Orkan ]()
+[Yunus Emre Topal](https://github.com/bounswe/2021SpringGroup1/wiki/Yunus-Emre-Topal) 
 
+</td>
+    <td align="center"> 
+
+[Elif Akalın](https://github.com/bounswe/2021SpringGroup1/wiki/Elif-Akal%C4%B1n) 
+
+</td>
+    <td align="center"> 
+
+[Orkan Akısu]() (?) 
+
+</td>
+  </tr>
+</table>
 ## Previous Members
 
 <strike>Osman Aka</strike>
