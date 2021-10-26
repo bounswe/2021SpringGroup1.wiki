@@ -25,19 +25,9 @@
 * [Communication Plan](https://github.com/bounswe/2021SpringGroup1/wiki/Schedule)
 
 <details>
- <summary>:heavy_check_mark: Meeting Notes</summary>  
+ <summary>:heavy_check_mark: Meeting Notes (CMPE 451)</summary>  
 
-* [Meeting Notes 1 (28.03.2021)](https://github.com/bounswe/2021SpringGroup1/wiki/Meeting-1)
-* [Meeting Notes 2 (3.04.2021)](https://github.com/bounswe/2021SpringGroup1/wiki/Meeting-2)
-* [Meeting Notes 3 (10.04.2021)](https://github.com/bounswe/2021SpringGroup1/wiki/Meeting-3)
-* [Meeting Notes 4 (16.04.2021)](https://github.com/bounswe/2021SpringGroup1/wiki/Meeting-4)
-* [Meeting Notes 5 (22.04.2021)](https://github.com/bounswe/2021SpringGroup1/wiki/Meeting-5)
-* [Meeting Notes 6 (02.05.2021)](https://github.com/bounswe/2021SpringGroup1/wiki/Meeting-6)
-* [Meeting Notes 7 (09.05.2021)](https://github.com/bounswe/2021SpringGroup1/wiki/Meeting-7)
-* [Meeting Notes 8 (21.05.2021)](https://github.com/bounswe/2021SpringGroup1/wiki/Meeting-8)
-* [Meeting Notes 9 (23.05.2021)](https://github.com/bounswe/2021SpringGroup1/wiki/Meeting-9)
-* [Meeting Notes 10 (05.06.2021)](https://github.com/bounswe/2021SpringGroup1/wiki/Meeting-10)
-* [Meeting Notes 11 (06.06.2021)](https://github.com/bounswe/2021SpringGroup1/wiki/Meeting-11)
+* [Meeting Notes 1 (12.10.2021)](https://github.com/bounswe/2021SpringGroup1/wiki/Meeting-Notes-12)
 
 </details>
 
@@ -67,3 +57,20 @@
 
 ### Templates
 * [Personel Wiki Page Template](https://github.com/bounswe/2021SpringGroup1/wiki/Personel-Wiki-Page-Template)
+
+<details>
+ <summary>:heavy_check_mark: Meeting Notes (CMPE 352)</summary>  
+
+* [Meeting Notes 1 (28.03.2021)](https://github.com/bounswe/2021SpringGroup1/wiki/Meeting-1)
+* [Meeting Notes 2 (3.04.2021)](https://github.com/bounswe/2021SpringGroup1/wiki/Meeting-2)
+* [Meeting Notes 3 (10.04.2021)](https://github.com/bounswe/2021SpringGroup1/wiki/Meeting-3)
+* [Meeting Notes 4 (16.04.2021)](https://github.com/bounswe/2021SpringGroup1/wiki/Meeting-4)
+* [Meeting Notes 5 (22.04.2021)](https://github.com/bounswe/2021SpringGroup1/wiki/Meeting-5)
+* [Meeting Notes 6 (02.05.2021)](https://github.com/bounswe/2021SpringGroup1/wiki/Meeting-6)
+* [Meeting Notes 7 (09.05.2021)](https://github.com/bounswe/2021SpringGroup1/wiki/Meeting-7)
+* [Meeting Notes 8 (21.05.2021)](https://github.com/bounswe/2021SpringGroup1/wiki/Meeting-8)
+* [Meeting Notes 9 (23.05.2021)](https://github.com/bounswe/2021SpringGroup1/wiki/Meeting-9)
+* [Meeting Notes 10 (05.06.2021)](https://github.com/bounswe/2021SpringGroup1/wiki/Meeting-10)
+* [Meeting Notes 11 (06.06.2021)](https://github.com/bounswe/2021SpringGroup1/wiki/Meeting-11)
+
+</details>
