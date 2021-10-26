@@ -1,8 +1,25 @@
 # Welcome to CMPE 451 Group 1 Wiki!
 ## 📷 About Us
 We are a group of 8 students gathered for the course CMPE451: PROJECT DEVELOPMENT IN SOFTWARE ENGINEERING. . In this course, we will learn how to function as a team of software developers and develop software together.
-
 ![About Us](https://user-images.githubusercontent.com/60771978/112765004-cb07da80-9013-11eb-9c23-075fbcdc382c.jpeg)
+## Project Description
+We are designing a social media platform that enables its users to create and
+share information in a community by creating posts in specific formats. Each user
+can create or join a community of their liking and create posts in some
+predetermined post format of their community. These predetermined post formats,
+which are called post templates, are created by community moderators and used in
+categorizing posts in that community. Each post template contains several
+compulsory or optional data fields to be filled, which can be of many types including
+location, image, video, text, date or a selection. Users can also filter posts based on
+their post templates and use queries on several data fields on that post template.
+Post template feature aims to provide an effective and accessible information
+sharing by providing a well-defined and characteristic outline for each piece of
+information in that community. Each post must belong to a community and put into
+that community's post feed. Users can also add other users as a friend after mutual
+consent and see their friends posts in their own user feed. Communities can be
+public or private, which in turn, will also define the privacy setting of the posts in that
+community. 
+
 
 ## 👤 Group Members
 
