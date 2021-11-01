@@ -130,33 +130,40 @@ Here are several platforms that features a community system.
 
 * **1.1.1 Account Features**
     * **1.1.1.1** Registration
-        * **1.1.1.1.1** Users shall register to app by their e-mail address and password.
+        * **1.1.1.1.1** A user shall be able to register by providing a valid e-mail address, a username, and a strong password.
         * **1.1.1.1.2** Users enter their password 2 times to prevent typos.
         * **1.1.1.1.3** E-mail addresses of users must be unique.
         * **1.1.1.1.4** Users shall determine a unique username.
         * **1.1.1.1.5** Users must confirm their e-mail adresses.
-        * **1.1.1.1.6** Users should be able to register to app by linking their social media accounts(twitter, facebook etc.).
+        * **1.1.1.1.6** Users shall be able to register by providing their twitter or facebook social media accounts.
 
     * **1.1.1.2** Log in
-        * **1.1.1.2.1** Users can log in to their account with their email/username and password.
+        * **1.1.1.2.1** Users shall be able to log in to their account with their email/username and password.
         * **1.1.1.2.2** If a user logged in to their account with their phone, then the next time they open the app they will be logged in automatically.
-        * **1.1.1.2.3** Users can connect their facebook or twitter accounts to log in our app.
+        * **1.1.1.2.3** Users shall be able to login by providing their social media account which they used during registration.
         * **1.1.1.2.4** When a user log in, they will directed to their homepage.
 
     * **1.1.1.3** Changing password/username
-        * **1.1.1.3.1** Users can change their username if the username they wish to user is available.
-        * **1.1.1.3.2** If users forgot their password or just want to change it they can do it with e mail confirmation.
+        * **1.1.1.3.1** Users shall be able to change their username if the username they wish to use is available.
+        * **1.1.1.3.2** Users shall be able to change their password with e-mail confirmation.
 
     * **1.1.1.4** Account Privacy
-        * **1.1.1.4.1** Users can make their profile public or private.
-        * **1.1.1.4.2** Users can accept follow requests by permission or immediately.
-        * **1.1.1.4.3** Users can block other users so those users can not see their profile/posts.
+        * **1.1.1.4.1** Users shall be able to make their profile public or private.
+        * **1.1.1.4.2** Users shall be able to accept follow requests by permission or immediately.
+        * **1.1.1.4.3** Users shall be able to block other users so those users can not see their profile/posts.
+
+    * **1.1.1.5** User Privacy
+        * **1.1.1.5.1** Users can choose whether their activities are public, private or followers only. (their likes/dislikes,posts, comments, the events they attended, etc.).
+       * **1.1.1.5.2** Users can choose whether the list of groups they are a member of is public, private or followers only.
+       * **1.1.1.5.3** The username and profile picture of a user are both public.
+       * **1.1.1.5.4** Users need to accept the privacy policy before registration.
+       * **1.1.1.5.5** A user can block other users. Blocked users can't see the activities of that user and also can't message them.
     
 * **1.1.2 Community Features**
-    * **1.1.2.1** Everyone can create a community unless it is already exists.
-    * **1.1.2.2** In communities, users can share posts related to that community.
-    * **1.1.2.3** In communities, users can comment and react(like) on other users posts.
-    * **1.1.2.4** In communities, users can arrange events with details
+    * **1.1.2.1** A user shall be able to create a community by specifying a unique name and a description.
+    * **1.1.2.2** In communities, users shall be able to share posts related to that community.
+    * **1.1.2.3** In communities, users shall be able to comment and react(like) on other users posts.
+    * **1.1.2.4** In communities, users shall be able to arrange events with details
     * **1.1.2.5** Communities can be public or private.
 
 * **1.1.3 Moderating Features**
@@ -164,6 +171,20 @@ Here are several platforms that features a community system.
     * **1.1.3.2** Communities can change moderators by using poll when necessary. 
     * **1.1.3.3** Moderators can ban users if the users engage in an ill behaviour.
     * **1.1.3.4** Moderators and community creator should put up some rules for newcomers to behave.
+
+* **1.1.4** Community Privacy
+   * **1.1.4.1** The communities can be public or private (members only).
+   * **1.1.4.2** The join requests of users to private communities must be approved by a community moderator.
+   * **1.1.4.3** Users can join public communities freely.
+   * **1.1.4.4** Only community members can share posts in a community.
+   * **1.1.4.5** Moderators can kick/ban members who engage in an ill behaviour (racism, harassing, trolling, etc.).
+
+* **1.1.5** Event Privacy
+   * **1.1.5.1** The events of a community can be public or private.
+   * **1.1.5.2** The event organisations in a community must be approved by a community moderator.
+   * **1.1.5.3** The users who will attend an event will be updated if there are any changes in the plan of that event.
+   * **1.1.5.4** The private informations of an event (meeting time, exact location, etc.) will only be shared with the attending users.
+   * **1.1.5.5** The event organisers are allowed to choose which members will attend their event.
 
 </details>
 <details>
@@ -209,9 +230,8 @@ Here are several platforms that features a community system.
 * **1.2.5 Home Page**
     * **1.2.5.1** Users should be able to see posts from their communities in their home page.
     * **1.2.5.2** Users should be able to search for posts/users/communities from home pages search bar.
-    * **1.2.5.3** Users should be able to switch to another page from home page.
-    * **1.2.5.4** Users should be able to like or comment to posts on their home page.
-    * **1.2.5.5** Users should be able to filter posts by keyword or tags.
+    * **1.2.5.3** Users should be able to like or comment to posts on their home page.
+    * **1.2.5.4** Users should be able to filter posts by keyword or tags.
 
 * **1.2.6 Users Subscribed Communities Page**
     * **1.2.6.1** Users should be able to see communities they subscribed.
@@ -232,6 +252,7 @@ Here are several platforms that features a community system.
     * **1.2.7.9** Posts must support multiple data field types including text, image, location.
     * **1.2.7.10** Users must use a pre-defined datatype template for posting.
     * **1.2.7.11** Users should be able to add existing tags to their posts.
+
 * **1.2.8 Settings Page**
     * **1.2.8.1** Users should be ablo to change their accounts privacy options.
     * **1.2.8.2** Users should be able to change mode of the app (light and dark mode).
@@ -249,7 +270,7 @@ Here are several platforms that features a community system.
 <summary><strong> 2.1 Availability </strong></summary>
 
 * **2.1.1** Application shall be available on Android based mobile application stores.
-* **2.1.2** Program shall be available on Web Browsers such as Safari and Chrome.
+* **2.1.2** System shall be accessible using modern web browsers.
 
 </details>
 
@@ -263,27 +284,7 @@ Here are several platforms that features a community system.
 <details>
 <summary><strong> 2.3 Privacy </strong></summary>
 
-* **2.3.1** User Privacy
-   * **2.3.1.1** Users can choose whether their activities are public, private or followers only. (their likes/dislikes,posts, comments, the events they attended, etc.).
-   * **2.3.1.2** Users can choose whether the list of groups they are a member of is public, private or followers only.
-   * **2.3.1.3** The username and profile picture of a user are both public.
-   * **2.3.1.4** Users need to accept the privacy policy before registration.
-   * **2.3.1.5** A user can block other users. Blocked users can't see the activities of that user and also can't message them.
-
-* **2.3.2** Community Privacy
-   * **2.3.2.1** The communities can be public or private (members only).
-   * **2.3.2.2** The join requests of users to private communities must be approved by a community moderator.
-   * **2.3.2.3** Users can join public communities freely.
-   * **2.3.2.4** Only community members can share posts in a community.
-   * **2.3.2.5** Moderators can kick/ban members who engage in an ill behaviour (racism, harassing, trolling, etc.).
-
-* **2.3.3** Event Privacy
-   * **2.3.3.1** The events of a community can be public or private.
-   * **2.3.3.2** The event organisations in a community must be approved by a community moderator.
-   * **2.3.3.3** The users who will attend an event will be updated if there are any changes in the plan of that event.
-   * **2.3.3.4** The private informations of an event (meeting time, exact location, etc.) will only be shared with the attending users.
-   * **2.3.3.5** The event organisers are allowed to choose which members will attend their event.
-
+* **2.3.1** Users shall agree to the User Terms & Policy Agreement.
 
 </details>
 
@@ -298,16 +299,10 @@ Here are several platforms that features a community system.
 <details>
 <summary><strong> 2.5 Performance </strong></summary>
 
-* **2.5.1** Backend must be written for applications. There are some options we can choose.
-  * Java: Springboot
-  * Javascript: Nodejs
-  * Python: Django
-* **2.5.2** Frontend must be written for applications. There are some options we can choose.
-  *  React Native
-  *  Flutter
-  *  Java
-  *  Swift
+* **2.5.1** Backend must be written for applications. We choose Python: Django.
+* **2.5.2** Frontend must be written for applications. We choose React.
 * **2.5.3** Database is important. We have options.
   * MongoDB
   * Mysql 
+* **2.5.4** Mobile application will be written usin React Native.
 </details>
