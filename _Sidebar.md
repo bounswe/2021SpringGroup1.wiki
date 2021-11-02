@@ -42,6 +42,8 @@
 * [System Requirements](https://github.com/bounswe/2021SpringGroup1/wiki/System-Requirements)
 * [Questions](https://github.com/bounswe/2021SpringGroup1/wiki/Questions)
 
+### 📃 UI Design Documents
+* [UI Design Sketch for Milestone 1](https://github.com/bounswe/2021SpringGroup1/wiki/Sample-UI-Design-for-Milestone-1)
 ###  📃 Mockup Scenarios
 * [Mockup Scenarios](https://github.com/bounswe/2021SpringGroup1/wiki/Mockup-Scenarios)
 
