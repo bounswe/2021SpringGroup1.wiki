@@ -70,7 +70,7 @@ community.
 </td>
     <td align="center"> 
 
-[Orkan Akısu]() (?) 
+[Orkan Akısu]()  
 
 </td>
   </tr>
