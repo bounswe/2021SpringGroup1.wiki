@@ -107,6 +107,7 @@ You can access our meeting details and notes below.
 * [Meeting Notes 11 (06.06.2021)](https://github.com/bounswe/2021SpringGroup1/wiki/Meeting-11)
 * [Meeting Notes 12 (12.10.2021)](https://github.com/bounswe/2021SpringGroup1/wiki/Meeting-Notes-12)
 * [Meeting Notes 13 (26.10.2021)](https://github.com/bounswe/2021SpringGroup1/wiki/Meeting-Notes-13-(26.10.2021))
+* [Meeting Notes 14 (02.11.2021)](https://github.com/bounswe/2021SpringGroup1/wiki/Meeting-Notes-14-(02.11.2021))
 
 
 ##  🔍 Favorite Github Repositories
