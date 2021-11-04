@@ -1,19 +1,13 @@
 # Requirements
 ## 1. Functional Requirements
 <details>
-<summary><strong>1.1 User Requirements</strong></summary> 
-
-  * **1.1.1** Registration and Log in
+<summary><strong>1.1 User Requirements</strong></summary>
+* **1.1.1** Registration and Log in
      * **1.1.1.1** A user shall be able to register by providing a valid e-mail address, a username, and a strong password.
-     * **1.1.1.2** Users enter their password 2 times to prevent typos.
-     * **1.1.1.3** Users shall determine a unique username.
-     * **1.1.1.4** Users must confirm their e-mail adresses.
-     * **1.1.1.5** Users shall be able to register by providing their twitter or facebook social media accounts.
-     * **1.1.1.6** Users need to accept the privacy policy before registration.
-     * **1.1.1.7** Users shall be able to log in to their account with their email/username and password.
-     * **1.1.1.8** If a user logged in to their account with their phone, then the next time they open the app they will be logged in automatically.
-     * **1.1.1.9** Users shall be able to login by providing their social media account which they used during registration.
-     * **1.1.1.10** Users shall be redirected to their homepage after a successful login.
+     * **1.1.1.2** Users shall be able to register by providing their twitter or facebook social media accounts.
+     * **1.1.1.3** Users shall be able to log in to their account with their email/username and password.
+     * **1.1.1.4** If a user logged in to their account, then the next time they open the app they will be logged in automatically.
+     * **1.1.1.5** Users shall be able to login by providing their social media account which they used during registration.
 * **1.1.2 Home Page**
     * **1.1.2.1** Users should be able to see posts from their communities in their home page.
     * **1.1.2.2** Users should be able to see the communities that they're joined.
@@ -23,7 +17,7 @@
 
 * **1.1.3 Settings Page**
     * **1.1.3.1** Users should be able to change mode of the app (light and dark mode).
-    * **1.1.3.2** Users should be able to disable notifications for direct messages/new posts/pending requests etc.
+    * **1.1.3.2** Users should be able to disable notifications.
     * **1.1.3.3** Users should be able to log out from the app.
     * **1.1.3.4** Users should be able to add profile pictures from settings menu.
     * **1.1.3.5** Changing password/username
@@ -57,10 +51,9 @@
     * **1.1.7.2** Users should be able to create a post in a joined community by selecting a post template and filling out necessary fields.
     * **1.1.7.3** Users should be able to sort post by various criteria in post feeds.
     * **1.1.7.4** Users should be able to add existing tags to their posts.
-    * **1.1.7.5** Users should be able to search for posts with keywords from search bar in both home and community post feed.
+    * **1.1.7.5** Users should be able to search for titles of posts with keywords using search bar in both home and community post feed.
     * **1.1.7.6** Users should be able to filter posts in terms of their communities, post templates, and the query methods defined for the data field types in the post template.
     * **1.1.7.7** Users should be able to like or comment to posts in both home and community post feed.
-    * **1.1.7.8** Users should be able to title search and list posts in both home and community post feed.
 
 
 </details>
@@ -79,8 +72,11 @@
         * **1.2.1.6.3** likes
 * **1.2.2 Users and Communities** 
     * **1.2.2.1** System must ensure uniqueness of the username and e-mail before registration.
-    * **1.2.2.2** System must ensure uniqueness of the name of a community before community creation.
-    * **1.2.2.3** System will not permit usage of priveledged moderator actions by regular users of the community.
+    * **1.2.2.2** Users shall enter their password 2 times to prevent typos in registration.
+    * **1.2.2.3** To register, users must confirm their e-mail adress using a link sent by the system.
+    * **1.2.2.4** System must ensure uniqueness of the name of a community before community creation.
+    * **1.2.2.5** System will not permit usage of priveledged moderator actions by regular users of the community.
+    * **1.2.2.6** Users shall be redirected to their homepage after a successful login.
 
 * **1.2.3 Post Templates and Data Fields**
     * **1.2.3.1** System must support post templates that contain multiple data field types including but not limited to text, image, location.
