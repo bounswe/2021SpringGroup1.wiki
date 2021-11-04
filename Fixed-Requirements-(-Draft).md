@@ -2,6 +2,7 @@
 ## 1. Functional Requirements
 <details>
 <summary><strong>1.1 User Requirements</strong></summary>
+
 * **1.1.1** Registration and Log in
      * **1.1.1.1** A user shall be able to register by providing a valid e-mail address, a username, and a strong password.
      * **1.1.1.2** Users shall be able to register by providing their twitter or facebook social media accounts.
