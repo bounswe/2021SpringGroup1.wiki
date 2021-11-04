@@ -39,7 +39,8 @@
 * [Some information on git](https://github.com/bounswe/2021SpringGroup1/wiki/Git-Guides)
 
 ### ✅ System Requirements
-* [System Requirements](https://github.com/bounswe/2021SpringGroup1/wiki/System-Requirements)
+* [Requirements (Old)](https://github.com/bounswe/2021SpringGroup1/wiki/System-Requirements)
+* [Requirements (New)](https://github.com/bounswe/2021SpringGroup1/wiki/Fixed-Requirements-(-Draft))
 * [Questions](https://github.com/bounswe/2021SpringGroup1/wiki/Questions)
 
 ### 📃 UI Design Documents
