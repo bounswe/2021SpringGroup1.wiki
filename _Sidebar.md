@@ -43,8 +43,9 @@
 * [Requirements (New)](https://github.com/bounswe/2021SpringGroup1/wiki/Fixed-Requirements-(-Draft))
 * [Questions](https://github.com/bounswe/2021SpringGroup1/wiki/Questions)
 
-### 📃 UI Design Documents
+### 📃Milestone 1
 * [UI Design Sketch for Milestone 1](https://github.com/bounswe/2021SpringGroup1/wiki/Sample-UI-Design-for-Milestone-1)
+* [Milestone 1 Requirements](https://github.com/bounswe/2021SpringGroup1/wiki/Milestone-1-Requirements)
 ###  📃 Mockup Scenarios
 * [Mockup Scenarios](https://github.com/bounswe/2021SpringGroup1/wiki/Mockup-Scenarios)
 
@@ -53,7 +54,7 @@
 * [Use Case Diagram](https://github.com/bounswe/2021SpringGroup1/wiki/Design-Documents-UseCase)
 * [Sequence Diagram](https://github.com/bounswe/2021SpringGroup1/wiki/Design-Documents-Sequence)
 
-### 📃 Milestone Report
+### 📃 352 Milestone Reports & Project Plan
 * [Project Plan](https://github.com/bounswe/2021SpringGroup1/wiki/Project-Plan)
 * [RAM](https://github.com/bounswe/2021SpringGroup1/wiki/RAM)
 * [Milestone Report #1](https://github.com/bounswe/2021SpringGroup1/blob/master/Milestone%20Report/352%20-%20Milestone%20Assignment.pdf)
