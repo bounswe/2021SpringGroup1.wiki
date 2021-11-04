@@ -11,7 +11,35 @@ Hello, I'm Berke. I am a senior student majoring in Mathematics and Computer Eng
 * [GitHub](https://github.com/MrLebowski42)
 * berke.argin98@gmail.com
 
-# Weekly Assesments
+# 451 Weekly Assesments
+<details>
+<summary>Week 2</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Inspected our repository to refresh my memory. | 1 hour | Research |
+| Attended to the lab and summarized our previous work to our new team member Orkan. | 4 hours | Meeting |
+| Revisited our requirements document and design documents. | 30 min | Research |
+| Created a doodle to determine weekly meeting schedule. | 30 min | Research |
+
+</details>
+<details>
+<summary>Week 3</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Updated and reviewed the requirements page. | 2.5 hours | Documentation |
+| Sketched a basic UI design during the lab. | 2 hours | Design |
+| Wrote and uploaded Meeting Notes 2 to the wiki. | 2 hours | Documentation |
+| Attended to the weekly meeting and discussed project plan. | 1.5 hours | Meeting |
+
+</details>
+
+<details>
+<summary> 352 Weekly Assesments </summary>
+
 
 <details>
 <summary>Week 1</summary>
@@ -191,5 +219,5 @@ This week was even more intense than the previous as I tackled many challenges i
 <summary>Week 12</summary>
 <br>
 This was the final week of the semester and I did not made a significant effort on this course in this week. 
-
+</details>
 </details>
