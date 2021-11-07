@@ -7,9 +7,30 @@ My name is Emrah.  I'm a Computer Engineering student at Bogazici University. Th
 * [Github](https://github.com/emrahdgn)
 * Email : [doganemrah7@gmail.com](mailto:doganemrah7@gmail.com)
 
+***
+## Time Tracking for CMPE 451
+<details>
+<summary><strong> Week 2 </strong></summary>
+<table style="width:100%">
+  <tr>
+    <th>Task</th>
+    <th>Duration</th>
+    <th>Type of Work</th>
+  </tr>
+  <tr>
+    <td>-----</td>
+    <td>-----</td>
+    <td>Meeting</td>
+  </tr>
+</table>
+
+
+
+</details>
+
 
 ***
-## Time Tracking
+## Time Tracking for CMPE 352
 
 <details>
 <summary><strong> Week 1 </strong></summary>
