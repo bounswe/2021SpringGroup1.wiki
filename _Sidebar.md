@@ -33,12 +33,6 @@
 
 </details>
 
-### 🔍 Favorite Github Repositories
-* [Our Favorites](https://github.com/bounswe/2021SpringGroup1/wiki/Favorite-Repos)
-
-### 🕐 Git as a version management system
-* [Some information on git](https://github.com/bounswe/2021SpringGroup1/wiki/Git-Guides)
-
 ### ✅ System Requirements
 * [Requirements (Old)](https://github.com/bounswe/2021SpringGroup1/wiki/System-Requirements)
 * [Requirements (New)](https://github.com/bounswe/2021SpringGroup1/wiki/Fixed-Requirements-(-Draft))
@@ -47,6 +41,7 @@
 ### 📃Milestone 1
 * [UI Design Sketch for Milestone 1](https://github.com/bounswe/2021SpringGroup1/wiki/Sample-UI-Design-for-Milestone-1)
 * [Milestone 1 Requirements](https://github.com/bounswe/2021SpringGroup1/wiki/Milestone-1-Requirements)
+
 ###  📃 Mockup Scenarios
 * [Mockup Scenarios](https://github.com/bounswe/2021SpringGroup1/wiki/Mockup-Scenarios)
 
@@ -80,3 +75,9 @@
 * [Meeting Notes 11 (06.06.2021)](https://github.com/bounswe/2021SpringGroup1/wiki/Meeting-11)
 
 </details>
+
+### 🔍 Favorite Github Repositories
+* [Our Favorites](https://github.com/bounswe/2021SpringGroup1/wiki/Favorite-Repos)
+
+### 🕐 Git as a version management system
+* [Some information on git](https://github.com/bounswe/2021SpringGroup1/wiki/Git-Guides)
