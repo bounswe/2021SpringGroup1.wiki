@@ -1,0 +1,92 @@
+# Description
+
+This page contains the initial Backend API sketch that we made during Meeting 4. It's made to provide only a rough description and some kind of context for the frontend. This sketch will be replaced with a extensive documentation for the actual API later on. 
+
+
+
+## Register Page
+
+**try_register**
+
+* -> input {username : <string>, password : <string> , e-mail: <string>}
+* -> output {success: <bool>, message: <string>}
+
+**try_login**
+
+* -> input {username_input : string, password_input : string }
+* -> output  {success: <bool>, message: <string>}
+
+## Home Page
+
+**get_user_communtity_posts**
+
+* -> input { username: <string> } ( if NULL, then currently logged user is taken as argument)
+* -> output [ {post_data}-> {title: string, description:string, data_fields: [ {data_field_data} , ..... ] , posted_by: <user>, post_date: <date> , community: <string> } , ... , ...]
+
+**get_user_communities** 
+
+* -> input { username: <string> } ( if NULL, then currently logged user is taken as argument)
+* -> output [ community1_name, community2_name, ... ]
+
+**get_community_data**
+
+* -> input {community_name: <string>}  ( if NULL, then currently viewed community page is taken as argument)
+* -> output {name:string, description:string, isSubscribed:bool , community_png: link}
+
+**get_all_communities**
+
+* -> input {}
+* -> output [ community1_name, community2_name, ... ]
+
+**search_communities**
+
+* -> input ( {keyword: string})
+* -> output [ community1_name, community2_name, ... ]
+
+**get_user_created_posts**
+
+* -> input {username:<string>} ( if NULL, then currently logged user is taken as argument)
+* -> output [ {post_data}-> {title: string, description:string, data_fields: [ {data_field_data} , ..... ] , posted_by: <user>, post_date: <date> , community: <string> } , ... , ...]
+
+## Create Community Page
+
+**try_create_community** 
+
+* -> input {name: <string>, description:<string>, community_png: <URL>, isPrivate : <bool>}
+* -> output {success:<bool>}
+
+
+
+## Settings Page
+
+**logout**
+
+* -> input {}
+* -> output {success:<bool>}
+
+## Communities Page
+
+**get_community_posts**
+
+* -> input {community_name: <string>} ( if NULL, then currently viewed community page is taken as argument)
+* -> output [ {post_data}-> {title: string, description:string, data_fields: [ {data_field_data} , ..... ] , posted_by: <user>, post_date: <date> , community: <string> } , ... , ...]		
+
+**get_community_post_templates**
+
+* -> input {community_name:<string>} ( if NULL, then currently viewed community page is taken as argument)
+* -> output [ {title: string, description:string, data_field_temps: [ {data_field_temp_data} , ..... ] , community: name } , ...]
+
+**try_create_post**
+
+* -> input {template_number, form_values { <data_field_temp.id>_value: <type> ,.. }
+* -> output {success:<bool>}
+
+try_create_post_template
+
+* -> input { title: string, description: string, data_field_temps: [ {field1_name: string, field1_type: <>, field1_formContent:<string>}, ...] }
+* -> output {success:<bool>}
+
+**set_subscription_to_user** 
+
+* -> input (username:<string>, community_name: <string>, subscribe: <bool>)
+* -> output {success:<bool>}
