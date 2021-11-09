@@ -1,5 +1,5 @@
 # About Me
-* I am a junior Computer Engineering student at Boğaziçi University. 
+* I am a senior Computer Engineering student at Boğaziçi University. 
 * I like playing table tenis and watching Formula 1 races. 
 # Skills
 * C/C++
@@ -13,7 +13,7 @@
 * [Github](https://www.github.com/gktpmuhammed)
 * [Linkedin](https://www.linkedin.com/in/muhammed-göktepe-a961b218b/)
 # Time Tracking
-
+<details> <summary> <b>CMPE352</b> </summary>
 <details> <summary> <b>Week1</b> </summary>
 
 * Attanded first group meeting in 28.03.2021
@@ -180,4 +180,83 @@ Since there wasn't any assignment I didn't do anything.
     <td>Documentation</td>
   </tr>
 </table>
+ </details>
+ </details>
+
+<details> <summary> <b>CMPE451</b> </summary>
+<details> <summary> <b>Week1</b> </summary>
+  <table style="width:100%">
+  <tr>
+    <th>Task</th>
+    <th>Duration</th>
+    <th>Type of Work</th>
+  </tr>
+  <tr>
+    <td>Lab Meeting</td>
+    <td>2h</td>
+    <td>Meeting</td>
+  </tr>
+  <tr>
+    <td>Inspecting requirements, mockups and diagrams with Orkan</td>
+    <td>2h</td>
+    <td>Research</td>
+  </tr>
+  <tr>
+    <td>Wrote and uploaded Meeting Notes 12 to the wiki.</td>
+    <td>1h</td>
+    <td>Documentation</td>
+  </tr>
+</table>
+ </details>
+<details> <summary> <b>Week3</b> </summary>
+  <table style="width:100%">
+  <tr>
+    <th>Task</th>
+    <th>Duration</th>
+    <th>Type of Work</th>
+  </tr>
+  <tr>
+    <td>Lab Meeting</td>
+    <td>2h</td>
+    <td>Meeting</td>
+  </tr>
+  <tr>
+    <td>Updated requirements</td>
+    <td>3h</td>
+    <td>Documentation</td>
+  </tr>
+  <tr>
+    <td>Updated sequence diagram</td>
+    <td>1h</td>
+    <td>Documentation</td>
+  </tr>
+</table>
+
+* I have created one issue this week. [This issue](https://github.com/bounswe/2021SpringGroup1/issues/117) was about updating requirements and sequence diagrams.
+ </details>
+<details> <summary> <b>Week4</b> </summary>
+  <table style="width:100%">
+  <tr>
+    <th>Task</th>
+    <th>Duration</th>
+    <th>Type of Work</th>
+  </tr>
+  <tr>
+    <td>Lab Meeting</td>
+    <td>2h</td>
+    <td>Meeting</td>
+  </tr>
+  <tr>
+    <td>Watched ReactJS tutorials</td>
+    <td>4h</td>
+    <td>Research</td>
+  </tr>
+  <tr>
+    <td>Wrote and uploaded Meeting Notes 14 to the wiki.</td>
+    <td>1h</td>
+    <td>Documentation</td>
+  </tr>
+</table>
+* I have created several issues this week. [Issue120](https://github.com/bounswe/2021SpringGroup1/issues/120) was about Frontend react tutorials. And [Issue122](https://github.com/bounswe/2021SpringGroup1/issues/122) was uploading meeting notes to wiki.
+ </details>
  </details>
