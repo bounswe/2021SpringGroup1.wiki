@@ -257,6 +257,8 @@ Since there wasn't any assignment I didn't do anything.
     <td>Documentation</td>
   </tr>
 </table>
-* I have created several issues this week. [Issue120](https://github.com/bounswe/2021SpringGroup1/issues/120) was about Frontend react tutorials. And [Issue122](https://github.com/bounswe/2021SpringGroup1/issues/122) was uploading meeting notes to wiki.
+
+
+* I have created several issues this week. [This issue](https://github.com/bounswe/2021SpringGroup1/issues/120) was about Frontend react tutorials. And [This issue](https://github.com/bounswe/2021SpringGroup1/issues/122) was uploading meeting notes to wiki.
  </details>
  </details>
