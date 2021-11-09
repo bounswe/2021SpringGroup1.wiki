@@ -18,14 +18,12 @@ My name is Emrah.  I'm a Computer Engineering student at Bogazici University. Th
     <th>Type of Work</th>
   </tr>
   <tr>
-    <td>-----</td>
-    <td>-----</td>
-    <td>Meeting</td>
+    <td>Attending to the lab and meeting with new team member Orkan and refreshing our memory about our project</td>
+    <td>4 h</td>
+    <td>Meeting, Research</td>
   </tr>
 </table>
-
-
-
+We met with our new teammate Orkan and explained the summary of our project and what we have done so far. Then, as a team, we revised our requirements page and diagrams (sequence, etc.). We talked about our level of experience with this course and project.
 </details>
 
 
