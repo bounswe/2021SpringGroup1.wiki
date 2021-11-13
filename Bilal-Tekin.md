@@ -34,7 +34,7 @@ I have more than 50 repositories and 19 of them which are good projects are priv
 
 # 451 Weekly Assesments
 <details>
-<summary>Week 2</summary>
+<summary>Week 1</summary>
 <br>
 
 | Task | Duration | Type |
@@ -44,6 +44,20 @@ I have more than 50 repositories and 19 of them which are good projects are priv
 | Revisited all the notes in github and update necessary parts | 1.30 hours | Research |
 
 </details>
+
+<details>
+<summary>Week 2</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Searching to learn details of ReactJS, Hooks, Components etc. | 2 days | Software |
+| Buying a udemy course to deep dive in Web Development | 5 days | Software |
+| Created a demo project to learn better | 3 days | Software |
+| Joined to lab session to talk about the roadmap of the project | 4 hours | Meeting |
+
+</details>
+
 <details>
 <summary>Week 3</summary>
 <br>
@@ -52,9 +66,25 @@ I have more than 50 repositories and 19 of them which are good projects are priv
 | --- | --- | --- |
 | Attended weekly meeting | 1.5 hours | Meeting |
 | Created UI design with our group members for Web and Mobile during lab session | 4 hours | Design |
-| Searching to learn details of ReactJS, Hooks, Components etc. | 2 days | Software |
-| Created a new branch of Web_ReactJS for the initial ReactJS web project. | 5 hours | Software |
+| Meet with Backend team to tell my backend experiences to help them | 1 hours | Software |
 | Meet with Web team and tell them the details about the ReactJS,React Navigation, Redux, Bootstrap etc. | 3 hours | Software |
+
+</details>
+
+<details>
+<summary>Week 4</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Attended weekly meeting | 1.5 hours | Meeting |
+| Created a new branch of Web_ReactJS for the initial ReactJS web project. | 5 hours | Software |
+| Creating folder structure for the project. For example, Assets, screens, store, components etc. | 4 hours | Software |
+| Created ProSideBar | 3 hours | Software |
+| Entegrated React-Bootstrap to project | 3 hours | Software |
+| Implemented React-Navigation | 5 hours | Software |
+| Putting lots of React-Bootstrap component to a screen for Web team to use | 6 hours | Software |
+| Implementation of Redux | 1 day | Software |
 
 </details>
 
