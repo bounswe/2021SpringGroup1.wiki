@@ -1,5 +1,7 @@
 # Description
 
+ This page is now obsolete, dynamic API documentation can be accessed through the app. Link will be here when app is deployed
+
 This page contains the initial Backend API sketch that we made during Meeting 4. It's made to provide only a rough description and some kind of context for the frontend. This sketch will be replaced with a extensive documentation for the actual API later on. 
 
 
