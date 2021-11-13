@@ -1,5 +1,5 @@
 Hello,
-I'm Elif Akalın. I'm a Computer Engineering student in Boğaziçi University. This is my personal page for CMPE 352.
+I'm Elif Akalın. I'm a Computer Engineering student in Boğaziçi University. This is my personal page for CMPE 451.
 
 I'm a part time tutor in [Hub21](https://www.thehub21.com/) where I give coding lessons in English on Scratch and Unity to children aging between 7-11.
 I have internship experience in iOS app development, frontend and backend development. In addition, I'm interested in game development.
@@ -12,7 +12,23 @@ I'm into sailing and running. In my free time, I play video games, explore for s
 * [GitHub](https://github.com/elxif)
 * [email](mailto:elifnurakalin@gmail.com)
 
-# Time Tracking
+
+# CMPE 451 Weekly Work
+
+<details>
+<summary>Week 2</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Researched for some similar projects and their applications. | 1h | Research |
+
+
+ ### Issues
+- [x] [Populate the wiki pages!](https://github.com/bounswe/2021SpringGroup1/issues/14)
+</details>
+
+# CMPE 352 Weekly Work
 
 <details>
 <summary>Week 1</summary>
