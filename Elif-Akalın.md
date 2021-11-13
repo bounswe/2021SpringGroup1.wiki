@@ -21,12 +21,16 @@ I'm into sailing and running. In my free time, I play video games, explore for s
 
 | Task | Duration | Type |
 | --- | --- | --- |
-| Researched for some similar projects and their applications. | 1h | Research |
+| Went through our repository to remind myself of our work. | 1 hour | Research |
+| Attended to the lab and got to know our new teammate Orkan. | 4 hours | Meeting |
 
-
- ### Issues
-- [x] [Populate the wiki pages!](https://github.com/bounswe/2021SpringGroup1/issues/14)
 </details>
+
+
+
+
+
+
 
 # CMPE 352 Weekly Work
 
