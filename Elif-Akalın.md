@@ -26,7 +26,15 @@ I'm into sailing and running. In my free time, I play video games, explore for s
 
 </details>
 
+<details>
+<summary>Week 3</summary>
+<br>
 
+| Task | Duration | Type |
+| --- | --- | --- |
+| Attended to the weekly meeting and discussed project plan. | 1.5 hours | Meeting |
+
+</details>
 
 
 
