@@ -30,6 +30,36 @@ I have more than 50 repositories and 19 of them which are good projects are priv
 
 
 ## Time Tracking
+
+
+# 451 Weekly Assesments
+<details>
+<summary>Week 2</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Inspected our repository to refresh my memory. | 2 hour | Research |
+| Joined to lab session to talk about the project and tell the details to new members | 4 hours | Meeting |
+| Revisited all the notes in github and update necessary parts | 1.30 hours | Research |
+
+</details>
+<details>
+<summary>Week 3</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Attended weekly meeting | 1.5 hours | Meeting |
+| Created UI design with our group members for Web and Mobile during lab session | 4 hours | Design |
+| Searching to learn details of ReactJS, Hooks, Components etc. | 2 days | Software |
+| Created a new branch of Web_ReactJS for the initial ReactJS web project. | 5 hours | Software |
+| Meet with Web team and tell them the details about the ReactJS,React Navigation, Redux, Bootstrap etc. | 3 hours | Software |
+
+</details>
+
+
+# 352 Weekly Assesments
 <details>
 <summary><strong> The Week 1 </strong></summary>
 
