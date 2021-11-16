@@ -336,3 +336,23 @@ On the second meeting we updated functional and system requirements. I commented
 </par> 
 </details>
 
+
+
+<details> <summary> <b>Tasks Accomplished for M1</b> </summary>
+<par>
+Unfortunately, I couldn't have time to report everything in time but i will list what i have done for Milestone 1 here. You can check my commits on mobile branch to verify them.
+</par> 
+<ul>
+  <li>Creating Welcome Screen</li>
+  <li>Creating Login Screen and Login Feature (Elif did some changes on styling)</li>
+  <li>Creating Registeration Screen and Registration Feature</li>
+  <li>Creating Feed Screen with dummy inputs</li>
+  <li>Creating Communities Screen with dummy inputs (later on, Elif add api call here to fetch all communities)</li>
+  <li>Creating User Posts Screen with dummy inputs</li>
+  <li>Creating User Communities Screen with dummy inputs (later on, Elif add api call here to fetch users communities)</li>
+  <li>Creating Navigation Component to change between these screens with drawer feature</li>
+  <li>Creating Post Screen</li>
+  <li>Creating Communities Screen</li>
+</ul>
+</details>
+
