@@ -1,5 +1,5 @@
 # Meeting Details
-In this meeting, how to implement frontend using react. Bilal has some knowledge about react and frontend development. So, he created an [issue](https://github.com/bounswe/2021SpringGroup1/issues/134) and provide us some sources to study on react and frontend development.
+In this meeting, we share the workload between team members. Bilal will responsible from creating basic react app and adding required libraries to project like axios, Creating Create Community page, adding sidebar to each page. Emir will be responsible from My Communities, Community, Feed Page, Post Template Creation pages. Muhammed responsible from login Register page, Create Post Template page, Create Post Page, My Posts page.
 
 # Participants
 
@@ -10,12 +10,4 @@ In this meeting, how to implement frontend using react. Bilal has some knowledge
 
 
 # Tasks
-* Watching tutorials on [React-Bootstrap](https://www.youtube.com/playlist?list=PLC3y8-rFHvwgg3vaYJgHGnModB54rxOk3)
-
-* Learrning React [Hooks](https://reactjs.org/docs/hooks-intro.html).
-
-* Learrning React [Axios](https://www.npmjs.com/package/axios).
-
-* Learning React [Navigation](https://reactnavigation.org/).
-
-* Learning React [Redux-thunk](https://github.com/reduxjs/redux-thunk).
+* Creating listed pages to project determined on group meeting.
