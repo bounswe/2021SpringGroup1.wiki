@@ -1,5 +1,5 @@
 # Meeting Details
-In this meeting, how to implement frontend using react. Bilal has some knowledge about react and frontend development. So, he created an [issue](https://github.com/bounswe/2021SpringGroup1/issues/134) and provide us some sources to study on react and frontend development.
+In this meeting, we discussed how to implement frontend using react. Bilal has some knowledge about react and frontend development. So, he created an [issue](https://github.com/bounswe/2021SpringGroup1/issues/134) and provide us some sources to study on react and frontend development.
 
 # Participants
 
