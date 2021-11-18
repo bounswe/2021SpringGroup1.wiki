@@ -109,7 +109,12 @@ You can access our meeting details and notes below.
 * [Meeting Notes 13 (26.10.2021)](https://github.com/bounswe/2021SpringGroup1/wiki/Meeting-Notes-2-(26.10.2021))
 * [Meeting Notes 14 (02.11.2021)](https://github.com/bounswe/2021SpringGroup1/wiki/Meeting-Notes-14-(02.11.2021))
 * [Meeting Notes 15 (04.11.2021)](https://github.com/bounswe/2021SpringGroup1/wiki/Meeting-Notes-15-(04.11.2021))
-
+* [Meeting Notes 16 (18.11.2021)](https://github.com/bounswe/2021SpringGroup1/wiki/Meeting-Notes-16-(18.11.2021))
+* [Backend Meeting Notes 1 (05.11.2021)](https://github.com/bounswe/2021SpringGroup1/wiki/Backend-Meeting-Notes-1-(5.11.2021))
+* [Backend Meeting Notes 2 (09.11.2021)](https://github.com/bounswe/2021SpringGroup1/wiki/Backend-Meeting-Notes-2-(9.11.2021))
+* [Backend Meeting Notes 3 (12.11.2021)](https://github.com/bounswe/2021SpringGroup1/wiki/Backend-Meeting-Notes-3-(12.11.2021))
+* [Frontend Meeting Notes 1 (08.11.2021)](https://github.com/bounswe/2021SpringGroup1/wiki/Frontend-Meeting-Notes-1-(08.11.2021))
+* [Frontend Meeting Notes 2 (10.11.2021)](https://github.com/bounswe/2021SpringGroup1/wiki/Frontend-Meeting-Notes-2-(10.11.2021))
 
 ##  🔍 Favorite Github Repositories
 [These](https://github.com/bounswe/2021SpringGroup1/wiki/Favorite-Repos) are some of the github repos that we liked.
