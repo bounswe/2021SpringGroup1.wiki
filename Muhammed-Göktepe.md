@@ -261,4 +261,41 @@ Since there wasn't any assignment I didn't do anything.
 
 * I have created several issues this week. [This issue](https://github.com/bounswe/2021SpringGroup1/issues/120) was about Frontend react tutorials. And [This issue](https://github.com/bounswe/2021SpringGroup1/issues/122) was uploading meeting notes to wiki.
  </details>
+<details> <summary> <b>Week5</b> </summary>
+  <table style="width:100%">
+  <tr>
+    <th>Task</th>
+    <th>Duration</th>
+    <th>Type of Work</th>
+  </tr>
+  <tr>
+    <td>Lab Meeting</td>
+    <td>2h</td>
+    <td>Meeting</td>
+  </tr>
+  <tr>
+    <td>Worked on React axios,hooks navigation, redux</td>
+    <td>6h</td>
+    <td>Research</td>
+  </tr>
+  <tr>
+    <td>Wrote and uploaded Frontend Meeting Notes 1 and 2 to the wiki.</td>
+    <td>1h</td>
+    <td>Documentation</td>
+  </tr>
+  <tr>
+    <td>Created Register and Login Page, Feed Page, Create Community Page, My Posts Page, Create Post Page, Create Post Template Page</td>
+    <td>10h</td>
+    <td>Coding</td>
+  </tr>
+</table>
+
+
+* I have created Register and Login pages. You can find related issue and pull request [here.](https://github.com/bounswe/2021SpringGroup1/issues/145)
+* I have created Feed Page. You can find related issue and pull request [here.](https://github.com/bounswe/2021SpringGroup1/issues/147)
+* I have created Create Post Template Page. You can find related issue and pull request [here.](https://github.com/bounswe/2021SpringGroup1/issues/150)
+* I have improved Create Community Page. You can find related issue and pull request [here.](https://github.com/bounswe/2021SpringGroup1/issues/162)
+* I have created My Posts Page. You can find related issue and pull request [here.](https://github.com/bounswe/2021SpringGroup1/issues/172)
+
+ </details>
  </details>
