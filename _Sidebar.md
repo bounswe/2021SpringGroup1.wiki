@@ -50,7 +50,7 @@
 * [UI Design Sketch for Milestone 1](https://github.com/bounswe/2021SpringGroup1/wiki/Sample-UI-Design-for-Milestone-1)
 * [Milestone 1 Requirements](https://github.com/bounswe/2021SpringGroup1/wiki/Milestone-1-Requirements)
 * [Backend API sketch](https://github.com/bounswe/2021SpringGroup1/wiki/Backend-API-Sketch-for-Milestone-1)
-* [Milestone 1](https://github.com/bounswe/2021SpringGroup1/blob/master/deliverables/Cmpe451/Milestone%20Report%201/M1-Group1.pdf)
+* [Milestone 1 Report](https://github.com/bounswe/2021SpringGroup1/blob/master/deliverables/Cmpe451/Milestone%20Report%201/M1-Group1.pdf)
 * [Project Plan](https://github.com/bounswe/2021SpringGroup1/blob/master/deliverables/Cmpe451/Milestone%20Report%201/en_son_hal.pod)
 
 ###  📃 Mockup Scenarios
