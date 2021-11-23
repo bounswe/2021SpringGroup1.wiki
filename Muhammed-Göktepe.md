@@ -298,4 +298,39 @@ Since there wasn't any assignment I didn't do anything.
 * I have created My Posts Page. You can find related issue and pull request [here.](https://github.com/bounswe/2021SpringGroup1/issues/172)
 
  </details>
+<details> <summary> <b>Week6</b> </summary>
+  <table style="width:100%">
+  <tr>
+    <th>Task</th>
+    <th>Duration</th>
+    <th>Type of Work</th>
+  </tr>
+  <tr>
+    <td>Customer Meeting</td>
+    <td>2h</td>
+    <td>Meeting</td>
+  </tr>
+  <tr>
+    <td>I have updated Frontend part for RAM and Project Plan sections.</td>
+    <td>3h</td>
+    <td>Documentation</td>
+  </tr>
+  <tr>
+    <td>I've filled Web Frontend parts for Evaluation of the Status of Deliverables, Moving Forward, Current Status and Evaluation of Tools and Processes Used in Milestone report.</td>
+    <td>3h</td>
+    <td>Documentation</td>
+  </tr>
+  <tr>
+    <td>I have updated project plan in project libre and put screenshots to Milestone report.</td>
+    <td>2h</td>
+    <td>Documentation</td>
+  </tr>
+</table>
+
+
+* I have updated project plan on project libre. You can find related issue. [here.](https://github.com/bounswe/2021SpringGroup1/issues/182)
+* I wrote many parts of the milestone. You can find related issues [here](https://github.com/bounswe/2021SpringGroup1/issues/177) and [here.](https://github.com/bounswe/2021SpringGroup1/issues/180)
+
+
+ </details>
  </details>
