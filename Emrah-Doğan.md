@@ -19,13 +19,46 @@ My name is Emrah.  I'm a Computer Engineering student at Bogazici University. Th
   </tr>
   <tr>
     <td>Attending to the lab and meeting with new team member Orkan and refreshing our memory about our project</td>
-    <td>4 h</td>
+    <td>2h</td>
     <td>Meeting, Research</td>
   </tr>
 </table>
 We met with our new teammate Orkan and explained the summary of our project and what we have done so far. Then, as a team, we revised our requirements page and diagrams (sequence, etc.). We talked about our level of experience with this course and project.
 </details>
+<details>
 
+<summary><strong> Week 3 </strong></summary>
+<table style="width:100%">
+  <tr>
+    <th>Task</th>
+    <th>Duration</th>
+    <th>Type of Work</th>
+  </tr>
+  <tr>
+    <td>Attending to the lab</td>
+    <td>2h</td>
+    <td>Meeting</td>
+  </tr>
+  <tr>
+    <td>Reviewing the requirements page</td>
+    <td>30min</td>
+    <td>Researching</td>
+  </tr>
+ <tr>
+    <td>Reviewing the Sequence Diagrams</td>
+    <td>30min</td>
+    <td>Researching</td>
+  </tr>
+ <tr>
+  <td>Researching and creating detailed issues<a href="https://github.com/bounswe/2021SpringGroup1/issues/114"> Issue 1<\a>, <a href="https://github.com/bounswe/2021SpringGroup1/issues/115"> Issue 2<\a></td>
+    <td>1h 30min</td>
+    <td>Researching</td>
+  </tr>
+
+</table>
+This week, I personally reshaped the project in my mind by checking the new version of The requirements and Sequence diagram page. In this week's team meeting, we decided on team members on the Backend, Front-end mobile and Web side. We also decided which frameworks to use this week. Here I did research for frameworks and deployment options and created the necessary issues. 
+
+</details>
 
 ***
 ## Time Tracking for CMPE 352
