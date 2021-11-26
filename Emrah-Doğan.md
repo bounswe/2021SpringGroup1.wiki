@@ -84,7 +84,7 @@ This week, I personally reshaped the project in my mind by checking the new vers
  <tr>
     <td>Learning Django</td>
     <td>5h</td>
-    <td>Meeting</td>
+    <td>Studying</td>
  </tr>
  <tr>
     <td><a href="https://github.com/bounswe/2021SpringGroup1/wiki/Backend-Meeting-Notes-1-(5.11.2021)"> Meeting<\a> with Berke for creating Backend part of the project</td>
@@ -95,6 +95,72 @@ This week, I personally reshaped the project in my mind by checking the new vers
 This week, I checked the Requirements and Sequence Diagram page for the updated version of the assistant based on feedback. Because I forgot the Django Framework, I started to learn it again. In addition, we met with Berke as a Backend team and created the project and integrated the useful functions in the practice-app we made in Cmpe 352 into our new project. We also made plans with Berke about what we should do on the backend side.
 </details>
 
+<details>
+<summary><strong> Week 5 </strong></summary>
+<table style="width:100%">
+  <tr>
+    <th>Task</th>
+    <th>Duration</th>
+    <th>Type of Work</th>
+  </tr>
+  <tr>
+    <td>Attending to the lab</td>
+    <td>2h</td>
+    <td>Meeting</td>
+  </tr>
+  <tr>
+    <td>Attending Team Meetings</td>
+    <td>1h</td>
+    <td>Meeting</td>
+  </tr>
+ <tr>
+    <td>Learning Django</td>
+    <td>2h</td>
+    <td>Meeting</td>
+ </tr>
+ <tr>
+    <td>Implementing Backend without Django Rest Framework</td>
+    <td>4h</td>
+    <td>Coding</td>
+ </tr>
+ <tr>
+    <td>Trying to add Swagger without Rest Framework</td>
+    <td>4h</td>
+    <td>Researching and Coding</td>
+ </tr> 
+ <tr>
+    <td>Learning Django Rest Framework</td>
+    <td>2h</td>
+    <td>Studying</td>
+ </tr>
+ <tr>
+    <td>Reimplementing Backend functions with Django Rest API</td>
+    <td>3h</td>
+    <td>Coding</td>
+ </tr>
+ <tr>
+    <td>Learning Json-Ld and changing some functions according to them</td>
+    <td>3h</td>
+    <td>Researching and Coding</td>
+ </tr>
+ <tr>
+    <td>Learning Activity Streams</td>
+    <td>1h</td>
+    <td>Researching</td>
+ </tr> 
+ <tr>
+    <td>Learning AWS and deployment of Backend</td>
+    <td>3h</td>
+    <td>Coding</td>
+ </tr> 
+ <tr>
+    <td>Trying to solve bugs about corse, authentication etc. </td>
+    <td>7h</td>
+    <td>Coding</td>
+ </tr>     
+</table>
+This week has been very busy. First of all, I continued to learn Django Framework. Afterwards, I wrote the functions allocated to me as a result of the task sharing with Berke. However, we did not use the Rest API because we left the planning of the Swagger Documentation Tool for later and we realized that this decision was not the right one. We tried to add Swagger without Rest API but Swagger interface was not rendering properly. Then I started learning Django Rest API and wrote some of my functions with Rest API. Then I learned the Json-LD structure and added some functions to the Backend. So I tried to learn what Activity Stream is. Finally, I deployed the Backend side to Amazon AWS and tried to resolve the problems that arose in integrating with the Front End sides.
+</details>
 
 
 
