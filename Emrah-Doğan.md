@@ -1,5 +1,5 @@
 Hi everyone, <br>
-My name is Emrah.  I'm a Computer Engineering student at Bogazici University. This is my personal page for CMPE 352. Here I will post what I do every week.
+My name is Emrah.  I'm a Computer Engineering student at Bogazici University. This is my personal page for CMPE 451 and CMPE 352. Here I will post what I do every week.
 
 ## Contact
 
@@ -54,11 +54,50 @@ We met with our new teammate Orkan and explained the summary of our project and 
     <td>1h 30min</td>
     <td>Researching</td>
   </tr>
-
 </table>
 This week, I personally reshaped the project in my mind by checking the new version of The requirements and Sequence diagram page. In this week's team meeting, we decided on team members on the Backend, Front-end mobile and Web side. We also decided which frameworks to use this week. Here I did research for frameworks and deployment options and created the necessary issues. 
-
 </details>
+
+<details>
+<summary><strong> Week 4 </strong></summary>
+<table style="width:100%">
+  <tr>
+    <th>Task</th>
+    <th>Duration</th>
+    <th>Type of Work</th>
+  </tr>
+  <tr>
+    <td>Attending to the lab</td>
+    <td>2h</td>
+    <td>Meeting</td>
+  </tr>
+  <tr>
+    <td>Attending Team Meetings</td>
+    <td>1h</td>
+    <td>Meeting</td>
+  </tr>
+ <tr>
+    <td>Reviewing new the requirements and Sequence diagram page</td>
+    <td>30min</td>
+    <td>Researching</td>
+ </tr>
+ <tr>
+    <td>Learning Django</td>
+    <td>5h</td>
+    <td>Meeting</td>
+ </tr>
+ <tr>
+    <td><a href="https://github.com/bounswe/2021SpringGroup1/wiki/Backend-Meeting-Notes-1-(5.11.2021)"> Meeting<\a> with Berke for creating Backend part of the project</td>
+    <td>3h</td>
+    <td>Meeting</td>
+ </tr> 
+</table>
+This week, I checked the Requirements and Sequence Diagram page for the updated version of the assistant based on feedback. Because I forgot the Django Framework, I started to learn it again. In addition, we met with Berke as a Backend team and created the project and integrated the useful functions in the practice-app we made in Cmpe 352 into our new project. We also made plans with Berke about what we should do on the backend side.
+</details>
+
+
+
+
 
 ***
 ## Time Tracking for CMPE 352
