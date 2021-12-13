@@ -53,7 +53,8 @@
 * [Backend API sketch](https://github.com/bounswe/2021SpringGroup1/wiki/Backend-API-Sketch-for-Milestone-1)
 * [Milestone 1 Report](https://github.com/bounswe/2021SpringGroup1/blob/master/deliverables/Cmpe451/Milestone%20Report%201/M1-Group1.pdf)
 * [Project Plan](https://github.com/bounswe/2021SpringGroup1/blob/master/deliverables/Cmpe451/Milestone%20Report%201/en_son_hal.pod)
-
+### 📃Milestone 2
+* [Customer Demo 2 Scenario](https://github.com/bounswe/2021SpringGroup1/wiki/Customer-Demo-2-Scenario)
 ###  📃 Mockup Scenarios
 * [Mockup Scenarios](https://github.com/bounswe/2021SpringGroup1/wiki/Mockup-Scenarios)
 
