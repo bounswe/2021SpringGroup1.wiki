@@ -88,6 +88,46 @@ I have more than 50 repositories and 19 of them which are good projects are priv
 
 </details>
 
+<details>
+<summary>Week 5</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Attended weekly meeting | 1.5 hours | Meeting |
+| Researching about docker for our frontend and backend parts | 2 days | Software |
+| Configuring the security group for our application on AWS | 4 hours | Software |
+| Trying to create Post template with backend integration   | 7 hours | Software |
+| Trying to create posts with backend integration | 9 hours | Software |
+
+</details>
+
+<details>
+<summary>Week 5</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Attended weekly meeting | 2 hours | Meeting |
+| Researching about docker for our frontend and backend parts | 2 days | Software |
+| Configuring the security group for our application on AWS | 4 hours | Software |
+| Trying to create Post template with backend integration   | 7 hours | Software |
+| Trying to create posts with backend integration | 9 hours | Software |
+
+</details>
+
+<details>
+<summary>Week 6</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Attended weekly meeting | 1.5 hours | Meeting |
+| Searching style frameworks such as material UI for improving style of frontend | 2 days | Software |
+| Searching about SSL to secure the connection of users and backend on AWS | 1 day | Software |
+| Searching about load balancer to distribute the traffic to machines to decrease the burden on each machines.  | 3 days | Software |
+
+</details>
 
 # 352 Weekly Assesments
 <details>
