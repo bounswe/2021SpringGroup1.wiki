@@ -377,7 +377,9 @@ Since there wasn't any assignment I didn't do anything.
 * I have connected the Post Template Creation page to the backend. You can find related issues. [here.](https://github.com/bounswe/2021SpringGroup1/issues/211)
 * I have made some major changes on the Post Template Creation page and updated the post component using MAterial UI. You can find related issue [here](https://github.com/bounswe/2021SpringGroup1/issues/212)
 * I have added the project name and logo to the web application. Also, I have updated the image display on the post component. You can find related issue [here](https://github.com/bounswe/2021SpringGroup1/issues/213)
-
+* Also, I have opened 5 pull requests and you can find three of them on related issues at the top and two of them are listed as follows.
+* I opened this [PR](https://github.com/bounswe/2021SpringGroup1/pull/222) for merging Frontend to master branch for [release.](https://github.com/bounswe/2021SpringGroup1/releases/tag/untagged-9319fc7618ec44744dad).
+* I opened this [PR](https://github.com/bounswe/2021SpringGroup1/pull/219) and added field names to the post component. 
 
  </details>
  </details>
