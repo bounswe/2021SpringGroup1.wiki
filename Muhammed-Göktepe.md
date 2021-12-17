@@ -333,4 +333,51 @@ Since there wasn't any assignment I didn't do anything.
 
 
  </details>
+
+<details> <summary> <b>Week7-8-9-10</b> </summary>
+  <table style="width:100%">
+  <tr>
+    <th>Task</th>
+    <th>Duration</th>
+    <th>Type of Work</th>
+  </tr>
+  <tr>
+    <td>Customer Meeting</td>
+    <td>4h</td>
+    <td>Meeting</td>
+  </tr>
+  <tr>
+    <td>I have updated Post Template Creation Page.</td>
+    <td>3h</td>
+    <td>Coding</td>
+  </tr>
+  <tr>
+    <td>I have changed the post component and used material UI card for posts.</td>
+    <td>5h</td>
+    <td>Coding</td>
+  </tr>
+  <tr>
+    <td>I have tried to add location to create post and post component.</td>
+    <td>10h</td>
+    <td>Coding</td>
+  </tr>
+<tr>
+    <td>Solved a problem about sending data in correct form to backend.</td>
+    <td>5h</td>
+    <td>Coding</td>
+  </tr>
+<tr>
+    <td>Attending group meetings.</td>
+    <td>6h</td>
+    <td>Meeting</td>
+  </tr>
+</table>
+
+
+* I have connected the Post Template Creation page to the backend. You can find related issues. [here.](https://github.com/bounswe/2021SpringGroup1/issues/211)
+* I have made some major changes on the Post Template Creation page and updated the post component using MAterial UI. You can find related issue [here](https://github.com/bounswe/2021SpringGroup1/issues/212)
+* I have added the project name and logo to the web application. Also, I have updated the image display on the post component. You can find related issue [here](https://github.com/bounswe/2021SpringGroup1/issues/213)
+
+
+ </details>
  </details>
