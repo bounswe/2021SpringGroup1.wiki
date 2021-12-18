@@ -38,6 +38,34 @@ Hello, I'm Berke. I am a senior student majoring in Mathematics and Computer Eng
 | Attended to the weekly meeting and discussed project plan. | 1.5 hours | Meeting |
 
 </details>
+<details>
+<summary>Week 4</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Researched Django Framework. | 2.5 hours | Research |
+| Sketched Backend API structure. | 2 hours | Design |
+| Did research on MySQL. | 2 hours | Documentation |
+| Initialized the Django project with Emrah| 1.5 hours | Implementation |
+| Implemented the initial registration methods of the API| 2 hours | Implementation |
+| Attended to the weekly meeting. | 1.5 hours | Meeting |
+
+</details>
+<summary>Week 4</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Implemented initial methods for creating, listing posts and post templates. | 5 hours | Implementation |
+| Attended a meeting with Emrah on future implementations. | 2 hours | Meeting |
+| Attended a meeting with Emrah on future implementations. | 2 hours | Meeting |
+| Wrote unit tests for the code I wrote | 3 hours | Implementation |
+| Researched Swagger and REST framework |  hours | Research |
+| Attended to the weekly meeting. | 1.5 hours | Meeting |
+
+</details>
+
 </details>
 <details>
 <summary> 352</summary>
