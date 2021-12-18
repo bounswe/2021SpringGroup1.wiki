@@ -11,7 +11,9 @@ Hello, I'm Berke. I am a senior student majoring in Mathematics and Computer Eng
 * [GitHub](https://github.com/MrLebowski42)
 * berke.argin98@gmail.com
 
-# 451 Weekly Assesments
+# Weekly Assesments
+<details>
+<summary>451</summary>
 <details>
 <summary>Week 2</summary>
 <br>
@@ -36,9 +38,9 @@ Hello, I'm Berke. I am a senior student majoring in Mathematics and Computer Eng
 | Attended to the weekly meeting and discussed project plan. | 1.5 hours | Meeting |
 
 </details>
-
+</details>
 <details>
-<summary> 352 Weekly Assesments </summary>
+<summary> 352</summary>
 
 
 <details>
