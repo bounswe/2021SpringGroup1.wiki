@@ -162,7 +162,139 @@ This week, I checked the Requirements and Sequence Diagram page for the updated 
 This week has been very busy. First of all, I continued to learn Django Framework. Afterwards, I wrote the functions allocated to me as a result of the task sharing with Berke. However, we did not use the Rest API because we left the planning of the Swagger Documentation Tool for later and we realized that this decision was not the right one. We tried to add Swagger without Rest API but Swagger interface was not rendering properly. Then I started learning Django Rest API and wrote some of my functions with Rest API. Then I learned the Json-LD structure and added some functions to the Backend. So I tried to learn what Activity Stream is. Finally, I deployed the Backend side to Amazon AWS and tried to resolve the problems that arose in integrating with the Front End sides.
 </details>
 
+<details>
+<summary><strong> Week 6 </strong></summary>
+<table style="width:100%">
+  <tr>
+    <th>Task</th>
+    <th>Duration</th>
+    <th>Type of Work</th>
+  </tr>
+  <tr>
+    <td>Customer Meeting</td>
+    <td>-</td>
+    <td>Meeting</td>
+  </tr>
+  <tr>
+    <td>Dealing with CORS error</td>
+    <td>2h</td>
+    <td>Coding</td>
+  </tr>
+  <tr>
+    <td>Situation assessment with Berke</td>
+    <td>1h</td>
+    <td>Meeting</td>
+  </tr> 
+  <tr>
+    <td>Debugging the existing functions</td>
+    <td>3h</td>
+    <td>Coding</td>
+  </tr>  
+</table>
+This week we made our Milestone presentation. We had to present it here as problematic due to CORS and authorization. Again I tried to resolve the CORS error. Then we evaluated the situation of the Backend side with Berke. I've debugged it as the existing functions also work fine and to better understand the REST framework.
+</details>
 
+<details>
+<summary><strong> Week 7 </strong></summary>
+<table style="width:100%">
+  <tr>
+    <th>Task</th>
+    <th>Duration</th>
+    <th>Type of Work</th>
+  </tr>
+  <tr>
+    <td>Group Meeting & Backend-Frontend connection </td>
+    <td>2h</td>
+    <td>Meeting-Coding</td>
+  </tr>
+</table>
+This week, we connected with frontend-web with CORS and Authentication errors resolved. We verified that many functions are working. We received feedback from Frontend for endpoints.
+</details>
+
+<details>
+<summary><strong> Week 8 </strong></summary>
+<table style="width:100%">
+  <tr>
+    <th>Task</th>
+    <th>Duration</th>
+    <th>Type of Work</th>
+  </tr>
+  <tr>
+    <td>Attending to the lab</td>
+    <td>2h</td>
+    <td>Meeting</td>
+  </tr>
+  <tr>
+    <td>Adding new endpoints to the Backend</td>
+    <td>6h</td>
+    <td>Coding</td>
+  </tr>
+  <tr>
+    <td>Reconfiguring the endpoints</td>
+    <td>2h</td>
+    <td>Coding</td>
+  </tr>
+  <tr>
+    <td>Adding changes on the existing Unit Tests</td>
+    <td>2h</td>
+    <td>Coding</td>
+  </tr>
+  <tr>
+    <td>Adding new Unit Tests</td>
+    <td>2h</td>
+    <td>Coding</td>
+  </tr>
+</table>
+This week I added a new function to the backend side. I also made various changes in some of the endpoints according to the requests of the frontend. Also, interestingly, I solved the id mismatch errors in the existing unit tests. I added unit test to the functions I just wrote.
+</details>
+
+<details>
+<summary><strong> Week 9 </strong></summary>
+<table style="width:100%">
+  <tr>
+    <th>Task</th>
+    <th>Duration</th>
+    <th>Type of Work</th>
+  </tr>
+  <tr>
+    <td>Attending to the lab</td>
+    <td>2h</td>
+    <td>Meeting</td>
+  </tr>
+<tr>
+    <td>Attending to Group Meeting</td>
+    <td>1h</td>
+    <td>Meeting</td>
+  </tr>
+  <tr>
+    <td>Doing preliminary research for advanced filtering implementation</td>
+    <td>1h</td>
+    <td>Researching</td>
+  </tr>
+  <tr>
+    <td>Doing preliminary research for privacy features</td>
+    <td>1h</td>
+    <td>Researching</td>
+  </tr>
+  <tr>
+    <td>Researching APIs for geocoding</td>
+    <td>1h</td>
+    <td>Researching</td>
+  </tr>
+  <tr>
+    <td>Preparing Json-LD headings</td>
+    <td>1h</td>
+    <td>Coding</td>
+  </tr>
+  <tr>
+    <td>Adding definitions to the Swagger documentation</td>
+    <td>1h</td>
+    <td>Coding</td>
+  </tr>
+</table>
+This week has passed with more research. I did the necessary research for new features and missing ones(How should we add the missing features due to our database selection, what difficulties will we face).
+I prepared the JsonLD headings in a branch. I also added definitions to the endpoints for the Swagger documentation.
+</details>
 
 
 ***
