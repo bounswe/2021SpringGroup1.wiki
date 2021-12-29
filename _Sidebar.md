@@ -39,6 +39,7 @@
 * [Backend Meeting Notes 3 (12.11.2021)](https://github.com/bounswe/2021SpringGroup1/wiki/Backend-Meeting-Notes-3-(12.11.2021))
 * [Backend Meeting Notes 4 (19.11.2021)](https://github.com/bounswe/2021SpringGroup1/wiki/Backend-Meeting-Notes-4-(19.11.2021))
 * [Backend Meeting Notes 5 (09.12.2021)](https://github.com/bounswe/2021SpringGroup1/wiki/Backend-Meeting-Notes-5-(09.12.2021))
+* [Backend Meeting Notes 6 (27.12.2021)](https://github.com/bounswe/2021SpringGroup1/wiki/Backend-Meeting-Notes-6-(27.12.2021))
 * [Frontend Meeting Notes 1 (08.11.2021)](https://github.com/bounswe/2021SpringGroup1/wiki/Frontend-Meeting-Notes-1-(08.11.2021))
 * [Frontend Meeting Notes 2 (10.11.2021)](https://github.com/bounswe/2021SpringGroup1/wiki/Frontend-Meeting-Notes-2-(10.11.2021))
 
