@@ -3,6 +3,10 @@
 We are a group of 8 students gathered for the course CMPE451: PROJECT DEVELOPMENT IN SOFTWARE ENGINEERING. In this course, we will learn how to function as a team of software developers and develop software together.
 
 ![About Us](https://user-images.githubusercontent.com/60771978/112765004-cb07da80-9013-11eb-9c23-075fbcdc382c.jpeg)
+## Project Name
+Protopost
+## Logo 
+<img src="https://user-images.githubusercontent.com/48605634/147824787-d4e8415e-d0b5-4f8f-b876-1d6e6e03ee82.png" width="300" height="300" />
 
 ## Project Description
 We are designing a social media platform that enables its users to create and
