@@ -129,6 +129,41 @@ I have more than 50 repositories and 19 of them which are good projects are priv
 
 </details>
 
+<details>
+<summary>Week 7</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Attended weekly meeting | 2 hours | Meeting |
+| Integration of Frontend with backend was improvement. We integrated token system for authentication, and put this token to all requests | 2 hours | Software |
+
+</details>
+
+<details>
+<summary>Week 8</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Attending to the lab | 2 hours | Meeting |
+| Integrating Frontend with backend for new endpoints | 2 days | Software |
+| Implementing of AdvancedSearch for filtering Posts in communities | 3 days | Software |
+
+</details>
+
+<details>
+<summary>Week 8</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Attending to the lab | 2 hours | Meeting |
+| Implementing the Profile Page for My profile and other user profiles. | 2 days | Software |
+| Fixing bugs for AdvancedSearch and ProfilePages | 1 days | Software |
+
+</details>
+
 # 352 Weekly Assesments
 <details>
 <summary><strong> The Week 1 </strong></summary>
