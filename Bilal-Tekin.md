@@ -164,6 +164,18 @@ I have more than 50 repositories and 19 of them which are good projects are priv
 
 </details>
 
+<details>
+<summary>Week 10</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Attending to the lab | 2 hours | Meeting |
+| Creating issues for some bugs and improvements. Additionally, checking the code for errors and problems | 1 day | Software |
+| Deployment of Frontend code to AWS | 5 hours | Software |
+
+</details>
+
 # 352 Weekly Assesments
 <details>
 <summary><strong> The Week 1 </strong></summary>
