@@ -356,6 +356,16 @@ Unfortunately, I couldn't have time to report everything in time but i will list
 </ul>
 </details>
 
+<details> <summary> <b>Tasks Accomplished for M2</b> </summary>
+<ul>
+  <li>Create Community page for android</li>
+  <li>Create Post Template page for android</li>
+  <li>Converted fetch requests to axios requests in Log in and Register Pages</li>
+  <li>Post page was showing just the title. Changed Post Page to show poster name, posting date, image and text fields.</li>
+  <li>Added search community feature to Community Page</li>
+  <li>Fixed subscribe to community button in Communty Page.</li>
+</ul>
+</details>
 
 <details> <summary> <b>Tasks Accomplished for M3</b> </summary>
 <ul>
