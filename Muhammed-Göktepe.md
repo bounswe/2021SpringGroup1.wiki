@@ -382,4 +382,48 @@ Since there wasn't any assignment I didn't do anything.
 * I opened this [PR](https://github.com/bounswe/2021SpringGroup1/pull/219) and added field names to the post component. 
 
  </details>
+<details> <summary> <b>Week11-End of Semester</b> </summary>
+  <table style="width:100%">
+  <tr>
+    <th>Task</th>
+    <th>Duration</th>
+    <th>Type of Work</th>
+  </tr>
+  <tr>
+    <td>Customer Meeting</td>
+    <td>2h</td>
+    <td>Meeting</td>
+  </tr>
+  <tr>
+    <td>Implementing Google Maps API.</td>
+    <td>10h</td>
+    <td>Coding</td>
+  </tr>
+  <tr>
+    <td>Implementing selection, video, number fields.</td>
+    <td>5h</td>
+    <td>Coding</td>
+  </tr>
+  <tr>
+    <td>Implementing commenting functionality.</td>
+    <td>10h</td>
+    <td>Coding</td>
+  </tr>
+<tr>
+    <td>Fixed location and selection field rendering.</td>
+    <td>1h</td>
+    <td>Coding</td>
+  </tr>
+<tr>
+    <td>Attending group meetings.</td>
+    <td>6h</td>
+    <td>Meeting</td>
+  </tr>
+<tr>
+    <td>Attending all labs.</td>
+    <td>6h</td>
+    <td>Meeting</td>
+  </tr>
+</table>
+ </details>
  </details>
