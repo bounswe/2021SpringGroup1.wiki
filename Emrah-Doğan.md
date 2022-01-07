@@ -345,6 +345,56 @@ This week we present our 2nd Demo of the app. It was a very good presentation. A
 This week, we talked about the features that should definitely be in the latest version of the application. In our meeting as a backend, we determined the Advanced Search design, its current progress and what may change in the future.
 </details>
 
+<details>
+<summary><strong> Week 12 </strong></summary>
+<table style="width:100%">
+  <tr>
+    <th>Task</th>
+    <th>Duration</th>
+    <th>Type of Work</th>
+  </tr>
+  <tr>
+    <td>Attending the weekly meeting</td>
+    <td>2h</td>
+    <td>Meeting</td>
+  </tr>
+  <tr>
+    <td>Backend Meeting</td>
+    <td>2.5h</td>
+    <td>Meeting</td>
+  </tr>
+  <tr>
+    <td>Group Meetings</td>
+    <td>9.5h</td>
+    <td>Meeting</td>
+  </tr>
+  <tr>
+    <td>Adding new endpoints</td>
+    <td>8h</td>
+    <td>Coding</td>
+  </tr>
+  <tr>
+    <td>Adding JSON-LD and Activity Streams</td>
+    <td>5h</td>
+    <td>Codind and Documentation</td>
+  </tr>
+  <tr>
+    <td>Adding Tests</td>
+    <td>1.5h</td>
+    <td>Coding</td>
+  </tr>
+  <tr>
+    <td>Adding Meeting notes on the wiki</td>
+    <td>1h</td>
+    <td>Documentation</td>
+  </tr>
+</table>
+We talked about what features will be in the final presentation at the weekly PS meeting. We have also listed the features to be implemented in this meeting in order of importance. <br>
+We also held many group meetings this week before the final presentation. Details have been added to the Meeting Notes. This week, I made edits to the new endpoints as well as the ones that are. <br>
+In addition, I implemented the deficiencies related to Json-LD and Activity Streams. We have finished writing the backend code by writing the test functions. <br>
+I'm not talking about the details of the meetings here, as I've added the Meeting Notes to the Wiki.<br>
+
+</details>
 
 ***
 ## Time Tracking for CMPE 352
