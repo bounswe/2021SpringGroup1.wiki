@@ -424,6 +424,16 @@ Since there wasn't any assignment I didn't do anything.
     <td>6h</td>
     <td>Meeting</td>
   </tr>
+<tr>
+    <td>Prepared project plan</td>
+    <td>1h</td>
+    <td>Documenting</td>
+  </tr>
+<tr>
+    <td>Prepared customer demo script.</td>
+    <td>2h</td>
+    <td>Documenting</td>
+  </tr>
 </table>
  </details>
  </details>
