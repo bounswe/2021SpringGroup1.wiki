@@ -296,6 +296,55 @@ This week has passed with more research. I did the necessary research for new fe
 I prepared the JsonLD headings in a branch. I also added definitions to the endpoints for the Swagger documentation.
 </details>
 
+<details>
+<summary><strong> Week 10 </strong></summary>
+<table style="width:100%">
+  <tr>
+    <th>Task</th>
+    <th>Duration</th>
+    <th>Type of Work</th>
+  </tr>
+  <tr>
+    <td>Customer Demo 2</td>
+    <td>3h</td>
+    <td>Presentation</td>
+  </tr>
+  <tr>
+    <td>Contributing to the Group Report</td>
+    <td>3h</td>
+    <td>Documentation</td>
+  </tr>
+  <tr>
+    <td>Attending the weekly meeting  </td>
+    <td>2h</td>
+    <td>Meeting</td>
+  </tr>
+</table>
+This week we present our 2nd Demo of the app. It was a very good presentation. Afterwards, I finished this tiring week by filling out the Group Report.
+</details>
+
+<details>
+<summary><strong> Week 11 </strong></summary>
+<table style="width:100%">
+  <tr>
+    <th>Task</th>
+    <th>Duration</th>
+    <th>Type of Work</th>
+  </tr>
+  <tr>
+    <td>Attending the weekly meeting</td>
+    <td>2h</td>
+    <td>Meeting</td>
+  </tr>
+  <tr>
+    <td>Backend Meeting meeting</td>
+    <td>45m</td>
+    <td>Meeting</td>
+  </tr>
+</table>
+This week, we talked about the features that should definitely be in the latest version of the application. In our meeting as a backend, we determined the Advanced Search design, its current progress and what may change in the future.
+</details>
+
 
 ***
 ## Time Tracking for CMPE 352
