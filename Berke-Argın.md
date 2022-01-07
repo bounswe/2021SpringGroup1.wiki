@@ -121,6 +121,19 @@ Hello, I'm Berke. I am a senior student majoring in Mathematics and Computer Eng
 | Attended to the weekly meeting | 2 hours | Meeting |
 
 </details>
+<details>
+<summary>Week 11</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Attended weekly meeting | 2 hours | Meeting |
+| Implemented the core filtering API functionality | 5 hours | Implementation |
+| Participated in Backend Meeting | 45 min| Meeting |
+| Implemented number based query methods | 1 hour | Implementation |
+| Implemented data validation methods | 2 hours | Implementation |
+
+</details>
 </details>
 <details>
 <summary> 352</summary>
