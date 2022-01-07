@@ -356,3 +356,16 @@ Unfortunately, I couldn't have time to report everything in time but i will list
 </ul>
 </details>
 
+
+<details> <summary> <b>Tasks Accomplished for M3</b> </summary>
+<ul>
+  <li>Updating styles for mobile</li>
+  <li>Adding refresh option to pages that contain posts and communities.</li>
+  <li>Making Community buttons responsive</li>
+  <li>Adding filtering to community by title name and template type</li>
+  <li>Updating post viewing screen for mobile</li>
+  <li>Adding edit profile screen to the mobile</li>
+  <li>Implementing Create Post Feature</li>
+</ul>
+</details>
+
