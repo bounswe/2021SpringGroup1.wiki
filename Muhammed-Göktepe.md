@@ -435,5 +435,6 @@ Since there wasn't any assignment I didn't do anything.
     <td>Documenting</td>
   </tr>
 </table>
+* I took the notes while preparing customer demo. You can access the notes [here.](https://github.com/bounswe/2021SpringGroup1/wiki/Final-Presentation-Scenario-Notes)
  </details>
  </details>
